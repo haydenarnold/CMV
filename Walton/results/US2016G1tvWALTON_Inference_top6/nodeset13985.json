@@ -1,0 +1,84 @@
+[
+    {
+        "premises": [
+            "TRUMP wouldn't pay what the architect needed to be paid, what he was charging TRUMP to do"
+        ],
+        "claim": "CLINTON can only say that she's certainly relieved that her late father never did business with TRUMP",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:58:18",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP calls himself the King of Debt",
+            "TRUMP even at one time suggested that he would try to negotiate down the national debt of the United States"
+        ],
+        "claim": "CLINTON can only say that she's certainly relieved that her late father never did business with TRUMP",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-21 17:58:18",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP bulit some of the greatest assets anywhere in the world"
+        ],
+        "claim": "TRUMP built an unbelievable company",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:58:28",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP built some of the greatest real etate assets beyond the United States, in Europe, lots of different places"
+        ],
+        "claim": "TRUMP built an unbelievable company",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:58:28",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "on occasion, four times, TRUMP used certain laws that are there"
+        ],
+        "claim": "when CLINTON talks about people that didn't get paid, they did get paid a lot, but taken advantage of the laws of the nation",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:58:32",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP is running a company",
+            "TRUMP's obligation right now is to do well for himself, his family, his employees, and for his companies"
+        ],
+        "claim": "TRUMP takes advantage of the laws of the nation",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-12-21 17:58:34",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we don't have people that know what they're doing"
+        ],
+        "claim": "products for military come in at costs that are so far above what they were supposed to be",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-21 17:58:44",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we have people that have no idea as to what to do and how to buy"
+        ],
+        "claim": "when we look at the budget, the budget is bad to a large extent",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-21 17:58:45",
+        "answer": "Argument from example",
+        "correct": false
+    }
+]

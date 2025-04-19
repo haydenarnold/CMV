@@ -1,0 +1,112 @@
+[
+    {
+        "premises": [
+            "USA don't know what they're doing when it comes to devaluations and all of these countries all over the world, especially China"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Default Inference",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from bias",
+        "correct": false
+    },
+    {
+        "premises": [
+            "what these countries, especially China, are doing to the USA is a very, very sad thing"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "these countries, especially China, are taking Americans' jobs"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "these countries, especially China, are giving incentives"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "these countries, especially China, are doing things that USA don't do"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "The NAFTA agreement is defective"
+        ],
+        "claim": "USA is in deep trouble",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-22 13:06:48",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "these countries, especially China, are the best"
+        ],
+        "claim": "USA don't know what they're doing when it comes to devaluations and all of these countries all over the world, especially China",
+        "scheme_text": "Default Inference",
+        "timestamp": "2016-12-22 13:06:49",
+        "answer": "Argument from popular opinion",
+        "correct": false
+    },
+    {
+        "premises": [
+            "when Mexico sells into USA, there's no tax"
+        ],
+        "claim": "it's a defective agreement",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-22 13:06:58",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "when USA sell into Mexico, there's a tax"
+        ],
+        "claim": "it's a defective agreement",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-22 13:06:58",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has been doing this for 30 years"
+        ],
+        "claim": "CLINTON could make the agreements better",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-12-22 13:07:02",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "just because of the tax and many other reasons"
+        ],
+        "claim": "The NAFTA agreement is defective",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-22 13:07:03",
+        "answer": "Default Inference",
+        "correct": false
+    }
+]

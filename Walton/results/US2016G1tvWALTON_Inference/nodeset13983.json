@@ -1,0 +1,256 @@
+[
+    {
+        "premises": [
+            "It got us into the mess we were in , in 2008 and 2009"
+        ],
+        "claim": "Trickle-down did not work",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:20",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "a lot of really smart , wealthy people know that"
+        ],
+        "claim": "Slashing taxes on the wealthy has n't worked",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-09 15:41:22",
+        "answer": "Argument from popular opinion",
+        "correct": true
+    },
+    {
+        "premises": [
+            "Slashing taxes on the wealthy has n't worked"
+        ],
+        "claim": "they are saying , hey , we need to do more to make the contributions we should be making to rebuild the middle class",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-09 15:41:23",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "All talk , no action"
+        ],
+        "claim": "Typical politician",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:41:27",
+        "answer": "Argument from verbal classification",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Sounds good , does n't work"
+        ],
+        "claim": "Typical politician",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:41:27",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Never going to happen"
+        ],
+        "claim": "Sounds good , does n't work",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:41:28",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "believe TRUMP : We 're in a bubble right now"
+        ],
+        "claim": "we have the worst revival of an economy since the Great Depression",
+        "scheme_text": "Argument from analogy",
+        "timestamp": "2016-11-09 15:41:30",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the only thing that looks good is the stock market , but if you raise interest rates even a little bit , that 's going to come crashing down"
+        ],
+        "claim": "believe TRUMP : We 're in a bubble right now",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:31",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the only thing that looks good is the stock market , but if you raise interest rates even a little bit , that 's going to come crashing down"
+        ],
+        "claim": "We are in a big , fat , ugly bubble",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:32",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "We are in a big , fat , ugly bubble"
+        ],
+        "claim": "we better be awfully careful",
+        "scheme_text": "Pragmatic argument from alternatives",
+        "timestamp": "2016-11-09 15:41:33",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "This Janet Yellen of the Fed"
+        ],
+        "claim": "we have a Fed that 's doing political things",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:34",
+        "answer": "Circumstantial ad hominem",
+        "correct": false
+    },
+    {
+        "premises": [
+            "by keeping the interest rates at this level",
+            "believe TRUMP : The day Obama goes off , and OBAMA leaves , and goes out to the golf course for the rest of OBAMA's life to play golf , when they raise interest rates , you 're going to see some very bad things happen"
+        ],
+        "claim": "The Fed is doing political",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:35",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the Fed is not doing their job"
+        ],
+        "claim": "believe TRUMP : The day Obama goes off , and OBAMA leaves , and goes out to the golf course for the rest of OBAMA's life to play golf , when they raise interest rates , you 're going to see some very bad things happen",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:41:37",
+        "answer": "Argument from popular opinion",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the reason nominees have released their returns for decades is so that voters will know if their potential president owes money to—who he owes it to and any business conflicts"
+        ],
+        "claim": "Americans have a right to know if there are any conflicts of interest",
+        "scheme_text": "Argument from popular practice",
+        "timestamp": "2016-11-09 15:41:40",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "It shows income—in fact , the income—I just looked today—the income is filed at $ 694 million for this past year , $ 694 million"
+        ],
+        "claim": "you will learn more about Donald Trump by going down to the federal elections , where TRUMP filed a 104-page essentially financial statement of sorts , the forms that they have",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:43",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "that 's being ripped off by every single country in the world"
+        ],
+        "claim": "we have a country that 's doing so badly",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:46",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a country that 's doing so badly"
+        ],
+        "claim": "it 's the kind of thinking that our country needs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:47",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a trade deficit with all of the countries that we do business with , of almost $ 800 billion a year"
+        ],
+        "claim": "it 's the kind of thinking that our country needs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:47",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP gets audited almost every year",
+            "TRUMP knows a lot of wealthy people that have never been audited",
+            "TRUMP has been under audit almost for 15 years"
+        ],
+        "claim": "in a way , TRUMP should be complaining",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:57",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP does n't mind it"
+        ],
+        "claim": "TRUMP 's not even complaining",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:41:57",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "It 's almost become a way of life"
+        ],
+        "claim": "TRUMP does n't mind it",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:41:58",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "But other people don't",
+            "TRUMP gets audited by the IRS"
+        ],
+        "claim": "We have a situation in this country that has to be taken care of",
+        "scheme_text": "Pragmatic argument from alternatives",
+        "timestamp": "2016-11-09 15:42:01",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Almost every lawyer says , you do n't release your returns until the audit 's complete"
+        ],
+        "claim": "When the audit 's complete , TRUMP 'll do it",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-09 15:42:07",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP would go against TRUMP_LAWYERS if CLINTON releases CLINTON's e-mails"
+        ],
+        "claim": "it 's negotiable",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:42:09",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON should not have deleted 33,000"
+        ],
+        "claim": "Let CLINTON release the e-mails",
+        "scheme_text": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:42:10",
+        "answer": "Default Inference",
+        "correct": false
+    }
+]

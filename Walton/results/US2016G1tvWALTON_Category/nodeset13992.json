@@ -1,0 +1,561 @@
+[
+    {
+        "premises": [
+            "TRUMP is unfit to be the commander- in-chief"
+        ],
+        "claim": "comments like that really worry people who understand the threats that we face",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:01:39",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from danger appeal",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "many of admirals and generals here endorsed TRUMP to lead this country"
+        ],
+        "claim": "TRUMP was just endorsed",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:01:42",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from popular opinion",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "TRUMP was just endorsed by ICE"
+        ],
+        "claim": "TRUMP was just endorsed",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:01:42",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "TRUMP was just recently endorsed by 16,500 Border Patrol agents"
+        ],
+        "claim": "TRUMP was just endorsed",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:01:42",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "it will be over 200 admirals"
+        ],
+        "claim": "more endorsements are coming next week",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:01:43",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "TRUMP was just endorsed"
+        ],
+        "claim": "when CLINTON talks about this, TRUMP will take the admirals and the generals any day over the political hacks that TRUMP sees that have led our country so brilliantly over the last 10 years with their knowledge",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 16:01:50",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "we're in a mess"
+        ],
+        "claim": "when CLINTON talks about this, TRUMP will take the admirals and the generals any day over the political hacks that TRUMP sees that have led our country so brilliantly over the last 10 years with their knowledge",
+        "scheme": "Pragmatic argument from alternatives",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:01:50",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "we should be better than anybody else"
+        ],
+        "claim": "as far as the cyber attacks, TRUMP agrees to parts of what CLINTON said",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:01:52",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "perhaps we 're not better than anybody else"
+        ],
+        "claim": "as far as the cyber attacks, TRUMP agrees to parts of what CLINTON said",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:01:52",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "TRUMP doesn't think anybody knows it was Russia that broke into the DNC"
+        ],
+        "claim": "perhaps we 're not better than anybody else",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 16:01:53",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it could also be China"
+        ],
+        "claim": "TRUMP doesn't claim that Rusia is for sure responsible for cyber attacks",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:01:55",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it could also be lots of other people"
+        ],
+        "claim": "TRUMP doesn't claim that Rusia is for sure responsible for cyber attacks",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:01:55",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it also could be somebody sitting on their bed that weighs 400 pounds"
+        ],
+        "claim": "TRUMP doesn't claim that Rusia is for sure responsible for cyber attacks",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:01:55",
+        "category_answer": "Default Category",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "he truth is , under President Obama we 've lost control of things that we used to have control over"
+        ],
+        "claim": "whether that was Russia , whether that was China , whether it was another country , we do n't know",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 16:02:04",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "ISIS are beating USA at their own game"
+        ],
+        "claim": "CLINTON and TRUMP would agree very much when you look at what ISIS is doing with the Internet",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 16:02:07",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from analogy",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "ISIS are beating USA at their own game"
+        ],
+        "claim": "we have to get very tough on cyber and cyber warfare",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 16:02:09",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "ISIS are beating USA at their own game"
+        ],
+        "claim": "it is a huge problem",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 16:02:09",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from danger appeal",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "we are not doing the job we should be doing with the security aspect of cyber"
+        ],
+        "claim": "we have so many things that we have to do better",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:15",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA need to do much more with their tech companies to prevent ISIS and their operatives from being able to use the Internet to radicalize , even direct people in the USA and Europe and elsewhere"
+        ],
+        "claim": "CLINTON's plan to defeat ISIS does involve going after ISIS online",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:17",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA military is assisting in Iraq"
+        ],
+        "claim": "USA is making progress",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:20",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA is hoping that within the year USA will be able to push ISIS out of Iraq"
+        ],
+        "claim": "USA is making progress",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:20",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA is hoping that within the year USA will be able to really squeeze ISIS in Syria"
+        ],
+        "claim": "USA is making progress",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:20",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA have to be cognizant of the fact that ISIS has had foreign money"
+        ],
+        "claim": "we have to make this the top priority",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:24",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA have to be cognizant of the fact that ISIS has had foreign fighters coming to volunteer for them"
+        ],
+        "claim": "we have to make this the top priority",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:24",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA have to be cognizant of the fact that ISIS has had foreign weapons"
+        ],
+        "claim": "we have to make this the top priority",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:24",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "CLINTON was involved in a number of efforts to take out Al Qaida leadership when CLINTON was secretary of state"
+        ],
+        "claim": "CLINTON would also do everything possible to take out ISIS' leadership",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 16:02:26",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from analogy",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "CLINTON was involved in taking out bin Laden"
+        ],
+        "claim": "CLINTON would also do everything possible to take out ISIS' leadership",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 16:02:26",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from analogy",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "CLINTON would also do everything possible to take out ISIS' leadership"
+        ],
+        "claim": "USA need to go after Baghdadi as well",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:28",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Pragmatic argument from alternatives",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA have got to defeat ISIS"
+        ],
+        "claim": "USA need to make going after Baghdadi one of their organizing principles",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:28",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "USA have got to defeat ISIS"
+        ],
+        "claim": "USA have got to do everything they can to disrupt ISIS' propaganda efforts online",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 16:02:30",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "the latest incident was the bombings we just saw in New York and New Jersey"
+        ],
+        "claim": "there are American citizens who have been inspired to commit acts of terror on American soil",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:32",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "there was the knife attack at a mall in Minnesota"
+        ],
+        "claim": "there are American citizens who have been inspired to commit acts of terror on American soil",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:32",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "in the last year there were deadly attacks in San Bernardino and Orlando"
+        ],
+        "claim": "there are American citizens who have been inspired to commit acts of terror on American soil",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:32",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "OBAMA and CLINTON got out what they shouldn't have been in"
+        ],
+        "claim": "OBAMA and CLINTON created a vacuum the way they got out of Iraq",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:38",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from analogy",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "once OBAMA and CLINTON got in Iraq, the way they got out was a disaster"
+        ],
+        "claim": "OBAMA and CLINTON created a vacuum the way they got out of Iraq",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:38",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "OBAMA and CLINTON created a vacuum the way they got out of Iraq"
+        ],
+        "claim": "ISIS was formed",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:40",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Argument from sign",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has been trying to take ISIS out for a long time"
+        ],
+        "claim": "CLINTON has been taking out ISIS a long time",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:41",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "OBAMA and CLINTON created a vacuum the way they got out of Iraq"
+        ],
+        "claim": "ISIS would n't have even been formed if OBAMA and CLINTON left some troops behind , like 10,000 or maybe something more than that",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:43",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "the oil was their primary source of income"
+        ],
+        "claim": "had USA taken the oil, ISIS would not have been able to form either",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:46",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "it is absolutely proved over and over again that TRUMP supported the invasion of Iraq"
+        ],
+        "claim": "TRUMP supported the invasion of Iraq",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:50",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "TRUMP actually advocated for the actions OBAMA and CLINTON took in Libya"
+        ],
+        "claim": "TRUMP supported the invasion of Iraq",
+        "scheme": "Argument from analogy",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:50",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from analogy",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "TRUMP urged that Gadhafi be taken out"
+        ],
+        "claim": "TRUMP supported the invasion of Iraq",
+        "scheme": "Argument from analogy",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 16:02:50",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "the larger point—and he says this constantly—is George W. Bush made the agreement about when American troops would leave Iraq , not Barack Obama"
+        ],
+        "claim": "the only way that American troops could have stayed in Iraq is to get an agreement from the then-Iraqi government that would have protected the US troops",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 16:02:55",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    }
+]

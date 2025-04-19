@@ -1,0 +1,3666 @@
+{
+    "nodes": [
+        {
+            "nodeID": "253883",
+            "text": "CLINTON : We have an architect in the audience who designed one of your clubhouses at one of your golf courses",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:13"
+        },
+        {
+            "nodeID": "253885",
+            "text": "there is an architect in the audience who designed one of TRUMP's clubhouses at one of TRUMP's golf courses",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:13"
+        },
+        {
+            "nodeID": "253886",
+            "text": "M: CLINTON : We have an architect in the audience who designed one of your clubhouses at one of your golf courses",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:13"
+        },
+        {
+            "nodeID": "253887",
+            "text": "CLINTON : It's a beautiful facility",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:13"
+        },
+        {
+            "nodeID": "253889",
+            "text": "TRUMP's clubhouse is a beautiful facility",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:14"
+        },
+        {
+            "nodeID": "253890",
+            "text": "M: CLINTON : It's a beautiful facility",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:14"
+        },
+        {
+            "nodeID": "253892",
+            "text": "CLINTON : It immediately was put to use",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:14"
+        },
+        {
+            "nodeID": "253894",
+            "text": "TRUMP's clubhouse was immediately put to use",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:14"
+        },
+        {
+            "nodeID": "253895",
+            "text": "M: CLINTON : It immediately was put to use",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:14"
+        },
+        {
+            "nodeID": "253897",
+            "text": "CLINTON : you wouldn't pay what the man needed to be paid, what he was charging you to do",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253899",
+            "text": "TRUMP wouldn't pay what the architect needed to be paid, what he was charging TRUMP to do",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253900",
+            "text": "M: CLINTON : you wouldn't pay what the man needed to be paid, what he was charging you to do",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253902",
+            "text": "TRUMP : Maybe he didn't do a good job",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253904",
+            "text": "maybe the architect didn't do a good job",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253905",
+            "text": "M: TRUMP : Maybe he didn't do a good job",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:15"
+        },
+        {
+            "nodeID": "253907",
+            "text": "TRUMP : I was unsatisfied with his work",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:16"
+        },
+        {
+            "nodeID": "253909",
+            "text": "maybe TRUMP was unsatisfied with the architect's work",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:16"
+        },
+        {
+            "nodeID": "253910",
+            "text": "M: TRUMP : I was unsatisfied with his work",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:16"
+        },
+        {
+            "nodeID": "253912",
+            "text": "TRUMP : Which our country should do, too",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:16"
+        },
+        {
+            "nodeID": "253914",
+            "text": "which our country should do, too",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253915",
+            "text": "M: TRUMP : Which our country should do, too",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253917",
+            "text": "CLINTON : Do the thousands of people that you have stiffed over the course of your business not deserve some kind of apology from someone who has taken their labor, taken the goods that they produced, and then refused to pay them?",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253919",
+            "text": "the thousands of people that TRUMP has stiffed over the course of his business deserve some kind of apology from someone who has taken their labor, taken the goods that they produced, and then refused to pay them",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253920",
+            "text": "M: CLINTON : Do the thousands of people that you have stiffed over the course of your business not deserve some kind of apology from someone who has taken their labor, taken the goods that they produced, and then refused to pay them?",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253922",
+            "text": "CLINTON : I can only say that I'm certainly relieved that my late father never did business with you",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:17"
+        },
+        {
+            "nodeID": "253924",
+            "text": "CLINTON can only say that she's certainly relieved that her late father never did business with TRUMP",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253925",
+            "text": "M: CLINTON : I can only say that I'm certainly relieved that my late father never did business with you",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253927",
+            "text": "CLINTON : He provided a good middle-class life for us",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253929",
+            "text": "CLINTON's late father provided a good middle-class life for his family",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253930",
+            "text": "M: CLINTON : He provided a good middle-class life for us",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253932",
+            "text": "CLINTON : the people he worked for, he expected the bargain to be kept on both sides",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:18"
+        },
+        {
+            "nodeID": "253934",
+            "text": "as for the people CLINTON's late father worked for, CLINTON's late father expected the bargain to be kept on both sides",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:19"
+        },
+        {
+            "nodeID": "253935",
+            "text": "M: CLINTON : the people he worked for, he expected the bargain to be kept on both sides",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:19"
+        },
+        {
+            "nodeID": "253937",
+            "text": "when we talk about your business, you've taken business bankruptcy six times",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:19"
+        },
+        {
+            "nodeID": "253938",
+            "text": "CLINTON : when we talk about your business, you've taken business bankruptcy six times",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:19"
+        },
+        {
+            "nodeID": "253940",
+            "text": "TRUMP has taken business bankruptcy six times",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:19"
+        },
+        {
+            "nodeID": "253941",
+            "text": "M: CLINTON : when we talk about your business, you've taken business bankruptcy six times",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:20"
+        },
+        {
+            "nodeID": "253950",
+            "text": "CLINTON : There are a lot of great businesspeople that have never taken bankruptcy once",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:21"
+        },
+        {
+            "nodeID": "253952",
+            "text": "there are a lot of great businesspeople that have never taken bankruptcy once",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:21"
+        },
+        {
+            "nodeID": "253953",
+            "text": "M: CLINTON : There are a lot of great businesspeople that have never taken bankruptcy once",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:21"
+        },
+        {
+            "nodeID": "253954",
+            "text": "CLINTON : You call yourself the King of Debt",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:21"
+        },
+        {
+            "nodeID": "253956",
+            "text": "TRUMP calls himself the King of Debt",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:21"
+        },
+        {
+            "nodeID": "253957",
+            "text": "M: CLINTON : You call yourself the King of Debt",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:22"
+        },
+        {
+            "nodeID": "253959",
+            "text": "CLINTON : You talk about leverage",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:22"
+        },
+        {
+            "nodeID": "253961",
+            "text": "TRUMP talks about leverage",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:22"
+        },
+        {
+            "nodeID": "253962",
+            "text": "M: CLINTON : You talk about leverage",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:22"
+        },
+        {
+            "nodeID": "253963",
+            "text": "CLINTON : You even at one time suggested that you would try to negotiate down the national debt of the United States",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:22"
+        },
+        {
+            "nodeID": "253965",
+            "text": "TRUMP even at one time suggested that he would try to negotiate down the national debt of the United States",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:23"
+        },
+        {
+            "nodeID": "253966",
+            "text": "M: CLINTON : You even at one time suggested that you would try to negotiate down the national debt of the United States",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:23"
+        },
+        {
+            "nodeID": "253970",
+            "text": "TRUMP : Wrong. Wrong",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:23"
+        },
+        {
+            "nodeID": "253972",
+            "text": "it's not true that TRUMP at one time suggested that he would try to negotiate down the national debt of the United States",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:23"
+        },
+        {
+            "nodeID": "253973",
+            "text": "M: TRUMP : Wrong. Wrong",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:23"
+        },
+        {
+            "nodeID": "253977",
+            "text": "CLINTON : sometimes there's not a direct transfer of skills from business to government",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:24"
+        },
+        {
+            "nodeID": "253979",
+            "text": "sometimes there's not a direct transfer of skills from business to government",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:24"
+        },
+        {
+            "nodeID": "253980",
+            "text": "M: CLINTON : sometimes there's not a direct transfer of skills from business to government",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:24"
+        },
+        {
+            "nodeID": "253984",
+            "text": "CLINTON : sometimes what happened in business would be really bad for government",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:25"
+        },
+        {
+            "nodeID": "253986",
+            "text": "sometimes what happened in business would be really bad for government",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:25"
+        },
+        {
+            "nodeID": "253987",
+            "text": "M: CLINTON : sometimes what happened in business would be really bad for government",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:25"
+        },
+        {
+            "nodeID": "253989",
+            "text": "CLINTON : we need to be very clear about that",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:25"
+        },
+        {
+            "nodeID": "253991",
+            "text": "we need to be very clear about that",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:25"
+        },
+        {
+            "nodeID": "253992",
+            "text": "M: CLINTON : we need to be very clear about that",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:26"
+        },
+        {
+            "nodeID": "253994",
+            "text": "TRUMP : I do think it's time",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:26"
+        },
+        {
+            "nodeID": "253996",
+            "text": "TRUMP does think it's time",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:26"
+        },
+        {
+            "nodeID": "253997",
+            "text": "M: TRUMP : I do think it's time",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:26"
+        },
+        {
+            "nodeID": "253999",
+            "text": "TRUMP : it's all words",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:26"
+        },
+        {
+            "nodeID": "254001",
+            "text": "it's all words",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:27"
+        },
+        {
+            "nodeID": "254002",
+            "text": "M: TRUMP : it's all words",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:27"
+        },
+        {
+            "nodeID": "254004",
+            "text": "TRUMP : it's all sound bites",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:27"
+        },
+        {
+            "nodeID": "254006",
+            "text": "it's all sound bites",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:27"
+        },
+        {
+            "nodeID": "254007",
+            "text": "M: TRUMP : it's all sound bites",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:27"
+        },
+        {
+            "nodeID": "254009",
+            "text": "TRUMP : I built an unbelievable company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254011",
+            "text": "TRUMP built an unbelievable company",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254012",
+            "text": "M: TRUMP : I built an unbelievable company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254014",
+            "text": "TRUMP : Some of the greatest assets anywhere in the world",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254016",
+            "text": "TRUMP bulit some of the greatest assets anywhere in the world",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254017",
+            "text": "M: TRUMP : Some of the greatest assets anywhere in the world",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:28"
+        },
+        {
+            "nodeID": "254021",
+            "text": "TRUMP : real estate assets anywhere in the world",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:29"
+        },
+        {
+            "nodeID": "254023",
+            "text": "TRUMP built some of the greatest real estate assets anywhere in the world",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:29"
+        },
+        {
+            "nodeID": "254024",
+            "text": "M: TRUMP : real estate assets anywhere in the world",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:29"
+        },
+        {
+            "nodeID": "254028",
+            "text": "TRUMP : beyond the United States, in Europe, lots of different places",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:30"
+        },
+        {
+            "nodeID": "254030",
+            "text": "TRUMP built some of the greatest real etate assets beyond the United States, in Europe, lots of different places",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:30"
+        },
+        {
+            "nodeID": "254031",
+            "text": "M: TRUMP : beyond the United States, in Europe, lots of different places",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:30"
+        },
+        {
+            "nodeID": "254035",
+            "text": "TRUMP : It's an unbelievable company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:30"
+        },
+        {
+            "nodeID": "254037",
+            "text": "It's an unbelievable company",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:31"
+        },
+        {
+            "nodeID": "254038",
+            "text": "M: TRUMP : It's an unbelievable company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:31"
+        },
+        {
+            "nodeID": "254042",
+            "text": "TRUMP : on occasion, four times, we used certain laws that are there",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:31"
+        },
+        {
+            "nodeID": "254044",
+            "text": "on occasion, four times, TRUMP used certain laws that are there",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:31"
+        },
+        {
+            "nodeID": "254045",
+            "text": "M: TRUMP : on occasion, four times, we used certain laws that are there",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:32"
+        },
+        {
+            "nodeID": "254047",
+            "text": "when CLINTON talks about people that didn't get paid, they did get paid a lot, but taken advantage of the laws of the nation",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:32"
+        },
+        {
+            "nodeID": "254050",
+            "text": "TRUMP : when Secretary Clinton talks about people that didn't get paid, first of all, they did get paid a lot, but taken advantage of the laws of the nation",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:32"
+        },
+        {
+            "nodeID": "254051",
+            "text": "M: TRUMP : when Secretary Clinton talks about people that didn't get paid, first of all, they did get paid a lot, but taken advantage of the laws of the nation",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:32"
+        },
+        {
+            "nodeID": "254054",
+            "text": "TRUMP : if you want to change the laws, you've been there a long time, change the laws",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254056",
+            "text": "if CLINTON wants to change the laws she can change the laws",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254057",
+            "text": "M: TRUMP : if you want to change the laws, you've been there a long time, change the laws",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254058",
+            "text": "TRUMP : you've been there a long time,",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254060",
+            "text": "CLINTON has been there a long time",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254061",
+            "text": "M: TRUMP : you've been there a long time,",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:33"
+        },
+        {
+            "nodeID": "254066",
+            "text": "TRUMP : I take advantage of the laws of the nation",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:34"
+        },
+        {
+            "nodeID": "254068",
+            "text": "TRUMP takes advantage of the laws of the nation",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:34"
+        },
+        {
+            "nodeID": "254069",
+            "text": "M: TRUMP : I take advantage of the laws of the nation",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:34"
+        },
+        {
+            "nodeID": "254071",
+            "text": "TRUMP : I'm running a company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254073",
+            "text": "TRUMP is running a company",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254074",
+            "text": "M: TRUMP : I'm running a company",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254076",
+            "text": "TRUMP : My obligation right now is to do well for myself, my family, my employees, for my companies",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254078",
+            "text": "TRUMP's obligation right now is to do well for himself, his family, his employees, and for his companies",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254079",
+            "text": "M: TRUMP : My obligation right now is to do well for myself, my family, my employees, for my companies",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:35"
+        },
+        {
+            "nodeID": "254082",
+            "text": "TRUMP : that's what I do",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:36"
+        },
+        {
+            "nodeID": "254084",
+            "text": "that's what TRUMP does",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:36"
+        },
+        {
+            "nodeID": "254085",
+            "text": "M: TRUMP : that's what I do",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:36"
+        },
+        {
+            "nodeID": "254087",
+            "text": "TRUMP : what she doesn't say is that tens of thousands of people that are unbelievably happy and that love me",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:36"
+        },
+        {
+            "nodeID": "254089",
+            "text": "what CLINTON doesn't say is that there are tens of thousands of people that are unbelievably happy and that love TRUMP",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254090",
+            "text": "M: TRUMP : what she doesn't say is that tens of thousands of people that are unbelievably happy and that love me",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254092",
+            "text": "TRUMP : I'll give you an example",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254094",
+            "text": "TRUMP will give an example",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254095",
+            "text": "M: TRUMP : I'll give you an example",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254097",
+            "text": "TRUMP : We're just opening up on Pennsylvania Avenue right next to the White House",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:37"
+        },
+        {
+            "nodeID": "254099",
+            "text": "we're just opening up on Pennsylvania Avenue right next to the White House",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254100",
+            "text": "M: TRUMP : We're just opening up on Pennsylvania Avenue right next to the White House",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254102",
+            "text": "unbelievably",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254103",
+            "text": "TRUMP : if I don't get there one way, I'm going to get to Pennsylvania Avenue another",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254105",
+            "text": "if TRUMP donesn't get there one way, he's going to get to Pennsylvania Avenue another",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254106",
+            "text": "M: TRUMP : if I don't get there one way, I'm going to get to Pennsylvania Avenue another",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:38"
+        },
+        {
+            "nodeID": "254110",
+            "text": "TRUMP : we're opening the Old Post Office",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:39"
+        },
+        {
+            "nodeID": "254112",
+            "text": "we're opening the Old Post Office",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:39"
+        },
+        {
+            "nodeID": "254113",
+            "text": "M: TRUMP : we're opening the Old Post Office",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:40"
+        },
+        {
+            "nodeID": "254115",
+            "text": "TRUMP : TRUMP : Under budget, ahead of schedule, saved tremendous money",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:40"
+        },
+        {
+            "nodeID": "254117",
+            "text": "under budget, ahead of schedule we saved tremendous money",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:40"
+        },
+        {
+            "nodeID": "254118",
+            "text": "M: TRUMP : Under budget, ahead of schedule, saved tremendous money",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:40"
+        },
+        {
+            "nodeID": "254120",
+            "text": "TRUMP : I'm a year ahead of schedule",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254122",
+            "text": "TRUMP is a year ahead of schedule",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254123",
+            "text": "M: TRUMP : I'm a year ahead of schedule",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254125",
+            "text": "that's what this country should be doing",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254126",
+            "text": "M: TRUMP : TRUMP : Under budget, ahead of schedule, saved tremendous money",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254127",
+            "text": "TRUMP : that's what this country should be doing",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:41"
+        },
+        {
+            "nodeID": "254129",
+            "text": "M: TRUMP : that's what this country should be doing",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:42"
+        },
+        {
+            "nodeID": "254131",
+            "text": "TRUMP : We build roads",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:42"
+        },
+        {
+            "nodeID": "254133",
+            "text": "we build roads",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:42"
+        },
+        {
+            "nodeID": "254134",
+            "text": "M: TRUMP : We build roads",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:42"
+        },
+        {
+            "nodeID": "254136",
+            "text": "TRUMP : they cost two and three and four times what they're supposed to cost",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:42"
+        },
+        {
+            "nodeID": "254138",
+            "text": "the roads cost two and three and four times what they're supposed to cost",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:43"
+        },
+        {
+            "nodeID": "254139",
+            "text": "M: TRUMP : they cost two and three and four times what they're supposed to cost",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:43"
+        },
+        {
+            "nodeID": "254141",
+            "text": "TRUMP : We buy products for our military",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:43"
+        },
+        {
+            "nodeID": "254143",
+            "text": "we buy products for our military",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:43"
+        },
+        {
+            "nodeID": "254144",
+            "text": "M: TRUMP : We buy products for our military",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:43"
+        },
+        {
+            "nodeID": "254146",
+            "text": "TRUMP : they come in at costs that are so far above what they were supposed to be",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254148",
+            "text": "products for military come in at costs that are so far above what they were supposed to be",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254149",
+            "text": "M: TRUMP : they come in at costs that are so far above what they were supposed to be",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254151",
+            "text": "TRUMP : we don't have people that know what they're doing",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254153",
+            "text": "we don't have people that know what they're doing",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254154",
+            "text": "M: TRUMP : we don't have people that know what they're doing",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:44"
+        },
+        {
+            "nodeID": "254158",
+            "text": "TRUMP : When we look at the budget, the budget is bad to a large extent",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:45"
+        },
+        {
+            "nodeID": "254160",
+            "text": "when we look at the budget, the budget is bad to a large extent",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:45"
+        },
+        {
+            "nodeID": "254161",
+            "text": "M: TRUMP : When we look at the budget, the budget is bad to a large extent",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:45"
+        },
+        {
+            "nodeID": "254163",
+            "text": "TRUMP : we have people that have no idea as to what to do and how to buy",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:45"
+        },
+        {
+            "nodeID": "254165",
+            "text": "we have people that have no idea as to what to do and how to buy",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:46"
+        },
+        {
+            "nodeID": "254166",
+            "text": "M: TRUMP : we have people that have no idea as to what to do and how to buy",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:46"
+        },
+        {
+            "nodeID": "254170",
+            "text": "TRUMP : The Trump International is way under budget",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:46"
+        },
+        {
+            "nodeID": "254172",
+            "text": "the Trump International is way under budget",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254173",
+            "text": "M: TRUMP : The Trump International is way under budget",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254175",
+            "text": "TRUMP : way ahead of schedule",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254177",
+            "text": "the Trump International is way ahead of schedule",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254178",
+            "text": "M: TRUMP : way ahead of schedule",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254179",
+            "text": "TRUMP : we should be able to do that for our country",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:47"
+        },
+        {
+            "nodeID": "254181",
+            "text": "we should be able to do that for the USA",
+            "type": "I",
+            "timestamp": "2016-12-21 17:58:48"
+        },
+        {
+            "nodeID": "254182",
+            "text": "M: TRUMP : we should be able to do that for our country",
+            "type": "L",
+            "timestamp": "2016-12-21 17:58:48"
+        },
+        {
+            "nodeID": "357577",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:06"
+        },
+        {
+            "nodeID": "357578",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:06"
+        },
+        {
+            "nodeID": "357579",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:06"
+        },
+        {
+            "nodeID": "357580",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:06"
+        },
+        {
+            "nodeID": "357581",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:06"
+        },
+        {
+            "nodeID": "357582",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357583",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357584",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357585",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357586",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357587",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357588",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:07"
+        },
+        {
+            "nodeID": "357589",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357590",
+            "text": "Assertive Questioning",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357591",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357592",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357593",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357594",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357595",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:08"
+        },
+        {
+            "nodeID": "357596",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357597",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357598",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357599",
+            "text": "Pragmatic argument from alternatives",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:09",
+            "scheme": "PragmaticArgumentFromAlternatives",
+            "schemeID": "252"
+        },
+        {
+            "nodeID": "357600",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357601",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357602",
+            "text": "Argument from values",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:09",
+            "scheme": "Values",
+            "schemeID": "247"
+        },
+        {
+            "nodeID": "357603",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357604",
+            "text": "Argument from example",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:09",
+            "scheme": "Example",
+            "schemeID": "14"
+        },
+        {
+            "nodeID": "357605",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:09"
+        },
+        {
+            "nodeID": "357606",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357607",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357608",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357609",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357610",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357611",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:10"
+        },
+        {
+            "nodeID": "357612",
+            "text": "Argument from sign",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:11",
+            "scheme": "Sign",
+            "schemeID": "30"
+        },
+        {
+            "nodeID": "357613",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357614",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357615",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357616",
+            "text": "Default Conflict",
+            "type": "CA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357617",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357618",
+            "text": "Disagreeing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357619",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357620",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357621",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:11"
+        },
+        {
+            "nodeID": "357622",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357623",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357624",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357625",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357626",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357627",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357628",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:12"
+        },
+        {
+            "nodeID": "357629",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357630",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357631",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357632",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357633",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357634",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357635",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:13"
+        },
+        {
+            "nodeID": "357636",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357637",
+            "text": "Argument from example",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:14",
+            "scheme": "Example",
+            "schemeID": "14"
+        },
+        {
+            "nodeID": "357638",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357639",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357640",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357641",
+            "text": "Default Rephrase",
+            "type": "MA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357642",
+            "text": "Restating",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357643",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357644",
+            "text": "Argument from example",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:14",
+            "scheme": "Example",
+            "schemeID": "14"
+        },
+        {
+            "nodeID": "357645",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357646",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:14"
+        },
+        {
+            "nodeID": "357647",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357648",
+            "text": "Default Rephrase",
+            "type": "MA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357649",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357650",
+            "text": "Restating",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357651",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357652",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357653",
+            "text": "Argument from example",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:15",
+            "scheme": "Example",
+            "schemeID": "14"
+        },
+        {
+            "nodeID": "357654",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:15"
+        },
+        {
+            "nodeID": "357655",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357656",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357657",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357658",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357659",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357660",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357661",
+            "text": "Generic ad hominem",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:16",
+            "scheme": "GenericAdHominem",
+            "schemeID": "250"
+        },
+        {
+            "nodeID": "357662",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357663",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:16"
+        },
+        {
+            "nodeID": "357664",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357665",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357666",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357667",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357668",
+            "text": "Practical reasoning",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:17",
+            "scheme": "PracticalReasoning",
+            "schemeID": "28"
+        },
+        {
+            "nodeID": "357669",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357670",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357671",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:17"
+        },
+        {
+            "nodeID": "357672",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357673",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357674",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357675",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357676",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357677",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:18"
+        },
+        {
+            "nodeID": "357678",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357679",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357680",
+            "text": "Default Inference",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357681",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357682",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357683",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357684",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:19"
+        },
+        {
+            "nodeID": "357685",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357686",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357687",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357688",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357689",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357690",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:20"
+        },
+        {
+            "nodeID": "357691",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357692",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357693",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357694",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357695",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357696",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357697",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:21"
+        },
+        {
+            "nodeID": "357698",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357699",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357700",
+            "text": "Argument from cause to effect",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:22",
+            "scheme": "CauseToEffect",
+            "schemeID": "4"
+        },
+        {
+            "nodeID": "357701",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357702",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357703",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357704",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:22"
+        },
+        {
+            "nodeID": "357705",
+            "text": "Argument from cause to effect",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:22",
+            "scheme": "CauseToEffect",
+            "schemeID": "4"
+        },
+        {
+            "nodeID": "357706",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357707",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357708",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357709",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357710",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357711",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357712",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357713",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:23"
+        },
+        {
+            "nodeID": "357714",
+            "text": "Argument from analogy",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:24",
+            "scheme": "Analogy",
+            "schemeID": "1"
+        },
+        {
+            "nodeID": "357715",
+            "text": "Argument from analogy",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:55:24",
+            "scheme": "Analogy",
+            "schemeID": "1"
+        },
+        {
+            "nodeID": "357716",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:24"
+        },
+        {
+            "nodeID": "357717",
+            "text": "Default Rephrase",
+            "type": "MA",
+            "timestamp": "2018-09-27 22:55:24"
+        },
+        {
+            "nodeID": "357718",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:55:24"
+        },
+        {
+            "nodeID": "357719",
+            "text": "Restating",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:55:24"
+        }
+    ],
+    "edges": [
+        {
+            "edgeID": "452172",
+            "fromID": "357577",
+            "toID": "253885",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452173",
+            "fromID": "253883",
+            "toID": "357577",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452174",
+            "fromID": "357578",
+            "toID": "253889",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452175",
+            "fromID": "253887",
+            "toID": "357578",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452176",
+            "fromID": "253883",
+            "toID": "357579",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452177",
+            "fromID": "357579",
+            "toID": "253887",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452178",
+            "fromID": "357580",
+            "toID": "253894",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452179",
+            "fromID": "253892",
+            "toID": "357580",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452180",
+            "fromID": "253887",
+            "toID": "357581",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452181",
+            "fromID": "357581",
+            "toID": "253892",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452182",
+            "fromID": "357582",
+            "toID": "253899",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452183",
+            "fromID": "253897",
+            "toID": "357582",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452184",
+            "fromID": "253892",
+            "toID": "357583",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452185",
+            "fromID": "357583",
+            "toID": "253897",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452186",
+            "fromID": "357584",
+            "toID": "253904",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452187",
+            "fromID": "253902",
+            "toID": "357584",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452188",
+            "fromID": "253897",
+            "toID": "357585",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452189",
+            "fromID": "357585",
+            "toID": "253902",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452190",
+            "fromID": "357586",
+            "toID": "253909",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452191",
+            "fromID": "253907",
+            "toID": "357586",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452192",
+            "fromID": "253902",
+            "toID": "357587",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452193",
+            "fromID": "357587",
+            "toID": "253907",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452194",
+            "fromID": "357588",
+            "toID": "253914",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452195",
+            "fromID": "253912",
+            "toID": "357588",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452196",
+            "fromID": "253907",
+            "toID": "357589",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452197",
+            "fromID": "357589",
+            "toID": "253912",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452198",
+            "fromID": "357590",
+            "toID": "253919",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452199",
+            "fromID": "253917",
+            "toID": "357590",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452200",
+            "fromID": "253912",
+            "toID": "357591",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452201",
+            "fromID": "357591",
+            "toID": "253917",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452202",
+            "fromID": "357592",
+            "toID": "253924",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452203",
+            "fromID": "253922",
+            "toID": "357592",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452204",
+            "fromID": "253917",
+            "toID": "357593",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452205",
+            "fromID": "357593",
+            "toID": "253922",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452206",
+            "fromID": "357594",
+            "toID": "253929",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452207",
+            "fromID": "253927",
+            "toID": "357594",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452208",
+            "fromID": "253922",
+            "toID": "357595",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452209",
+            "fromID": "357595",
+            "toID": "253927",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452210",
+            "fromID": "357596",
+            "toID": "253934",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452211",
+            "fromID": "253932",
+            "toID": "357596",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452212",
+            "fromID": "253927",
+            "toID": "357597",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452213",
+            "fromID": "357597",
+            "toID": "253932",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452214",
+            "fromID": "357598",
+            "toID": "253940",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452215",
+            "fromID": "253938",
+            "toID": "357598",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452216",
+            "fromID": "253940",
+            "toID": "357599",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452217",
+            "fromID": "357599",
+            "toID": "253924",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452218",
+            "fromID": "253922",
+            "toID": "357600",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452219",
+            "fromID": "357600",
+            "toID": "253938",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452220",
+            "fromID": "357600",
+            "toID": "357601",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452221",
+            "fromID": "357601",
+            "toID": "357599",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452222",
+            "fromID": "253919",
+            "toID": "357602",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452223",
+            "fromID": "357602",
+            "toID": "253924",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452224",
+            "fromID": "357593",
+            "toID": "357603",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452225",
+            "fromID": "357603",
+            "toID": "357602",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452226",
+            "fromID": "253899",
+            "toID": "357604",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452227",
+            "fromID": "357604",
+            "toID": "253924",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452228",
+            "fromID": "253897",
+            "toID": "357605",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452229",
+            "fromID": "357605",
+            "toID": "253922",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452230",
+            "fromID": "357605",
+            "toID": "357606",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452231",
+            "fromID": "357606",
+            "toID": "357604",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452232",
+            "fromID": "357607",
+            "toID": "253952",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452233",
+            "fromID": "253950",
+            "toID": "357607",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452234",
+            "fromID": "253952",
+            "toID": "357599",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452235",
+            "fromID": "357600",
+            "toID": "253950",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452236",
+            "fromID": "357608",
+            "toID": "253956",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452237",
+            "fromID": "253954",
+            "toID": "357608",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452238",
+            "fromID": "253950",
+            "toID": "357609",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452239",
+            "fromID": "357609",
+            "toID": "253954",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452240",
+            "fromID": "357610",
+            "toID": "253961",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452241",
+            "fromID": "253959",
+            "toID": "357610",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452242",
+            "fromID": "357611",
+            "toID": "253965",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452243",
+            "fromID": "253963",
+            "toID": "357611",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452244",
+            "fromID": "253956",
+            "toID": "357612",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452245",
+            "fromID": "357612",
+            "toID": "253924",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452246",
+            "fromID": "253954",
+            "toID": "357613",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452247",
+            "fromID": "357613",
+            "toID": "253922",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452248",
+            "fromID": "357613",
+            "toID": "357614",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452249",
+            "fromID": "357614",
+            "toID": "357612",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452250",
+            "fromID": "253965",
+            "toID": "357612",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452251",
+            "fromID": "357613",
+            "toID": "253963",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452252",
+            "fromID": "357615",
+            "toID": "253972",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452253",
+            "fromID": "253970",
+            "toID": "357615",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452254",
+            "fromID": "253972",
+            "toID": "357616",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452255",
+            "fromID": "357616",
+            "toID": "253965",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452256",
+            "fromID": "253963",
+            "toID": "357617",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452257",
+            "fromID": "357617",
+            "toID": "253970",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452258",
+            "fromID": "357617",
+            "toID": "357618",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452259",
+            "fromID": "357618",
+            "toID": "253965",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452260",
+            "fromID": "357619",
+            "toID": "253979",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452261",
+            "fromID": "253977",
+            "toID": "357619",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452262",
+            "fromID": "253970",
+            "toID": "357620",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452263",
+            "fromID": "357620",
+            "toID": "253977",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452264",
+            "fromID": "253938",
+            "toID": "357621",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452265",
+            "fromID": "357621",
+            "toID": "253950",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452266",
+            "fromID": "253954",
+            "toID": "357622",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452267",
+            "fromID": "357622",
+            "toID": "253959",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452268",
+            "fromID": "357623",
+            "toID": "253986",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452269",
+            "fromID": "253984",
+            "toID": "357623",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452270",
+            "fromID": "253977",
+            "toID": "357624",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452271",
+            "fromID": "357624",
+            "toID": "253984",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452272",
+            "fromID": "357625",
+            "toID": "253991",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452273",
+            "fromID": "253989",
+            "toID": "357625",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452274",
+            "fromID": "253984",
+            "toID": "357626",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452275",
+            "fromID": "357626",
+            "toID": "253989",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452276",
+            "fromID": "357627",
+            "toID": "253996",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452277",
+            "fromID": "253994",
+            "toID": "357627",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452278",
+            "fromID": "253989",
+            "toID": "357628",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452279",
+            "fromID": "357628",
+            "toID": "253994",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452280",
+            "fromID": "357629",
+            "toID": "254001",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452281",
+            "fromID": "253999",
+            "toID": "357629",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452282",
+            "fromID": "253994",
+            "toID": "357630",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452283",
+            "fromID": "357630",
+            "toID": "253999",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452284",
+            "fromID": "357631",
+            "toID": "254006",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452285",
+            "fromID": "254004",
+            "toID": "357631",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452286",
+            "fromID": "253999",
+            "toID": "357632",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452287",
+            "fromID": "357632",
+            "toID": "254004",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452288",
+            "fromID": "357633",
+            "toID": "254011",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452289",
+            "fromID": "254009",
+            "toID": "357633",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452290",
+            "fromID": "254004",
+            "toID": "357634",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452291",
+            "fromID": "357634",
+            "toID": "254009",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452292",
+            "fromID": "357635",
+            "toID": "254016",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452293",
+            "fromID": "254014",
+            "toID": "357635",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452294",
+            "fromID": "254009",
+            "toID": "357636",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452295",
+            "fromID": "357636",
+            "toID": "254014",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452296",
+            "fromID": "254016",
+            "toID": "357637",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452297",
+            "fromID": "357637",
+            "toID": "254011",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452298",
+            "fromID": "357636",
+            "toID": "357638",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452299",
+            "fromID": "357638",
+            "toID": "357637",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452300",
+            "fromID": "357639",
+            "toID": "254023",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452301",
+            "fromID": "254021",
+            "toID": "357639",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452302",
+            "fromID": "254014",
+            "toID": "357640",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452303",
+            "fromID": "357640",
+            "toID": "254021",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452304",
+            "fromID": "254023",
+            "toID": "357641",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452305",
+            "fromID": "357641",
+            "toID": "254016",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452306",
+            "fromID": "357640",
+            "toID": "357642",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452307",
+            "fromID": "357642",
+            "toID": "357641",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452308",
+            "fromID": "357643",
+            "toID": "254030",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452309",
+            "fromID": "254028",
+            "toID": "357643",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452310",
+            "fromID": "254030",
+            "toID": "357644",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452311",
+            "fromID": "357644",
+            "toID": "254011",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452312",
+            "fromID": "254009",
+            "toID": "357645",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452313",
+            "fromID": "357645",
+            "toID": "254028",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452314",
+            "fromID": "357645",
+            "toID": "357646",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452315",
+            "fromID": "357646",
+            "toID": "357644",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452316",
+            "fromID": "357647",
+            "toID": "254037",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452317",
+            "fromID": "254035",
+            "toID": "357647",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452318",
+            "fromID": "254037",
+            "toID": "357648",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452319",
+            "fromID": "357648",
+            "toID": "254011",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452320",
+            "fromID": "254009",
+            "toID": "357649",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452321",
+            "fromID": "357649",
+            "toID": "254035",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452322",
+            "fromID": "357649",
+            "toID": "357650",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452323",
+            "fromID": "357650",
+            "toID": "357648",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452324",
+            "fromID": "357651",
+            "toID": "254044",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452325",
+            "fromID": "254042",
+            "toID": "357651",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452326",
+            "fromID": "254035",
+            "toID": "357652",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452327",
+            "fromID": "357652",
+            "toID": "254042",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452328",
+            "fromID": "254044",
+            "toID": "357653",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452329",
+            "fromID": "357653",
+            "toID": "254047",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452330",
+            "fromID": "357654",
+            "toID": "254047",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452331",
+            "fromID": "254050",
+            "toID": "357654",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452332",
+            "fromID": "254042",
+            "toID": "357655",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452333",
+            "fromID": "357655",
+            "toID": "254050",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452334",
+            "fromID": "357655",
+            "toID": "357656",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452335",
+            "fromID": "357656",
+            "toID": "357653",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452336",
+            "fromID": "357657",
+            "toID": "254056",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452337",
+            "fromID": "254054",
+            "toID": "357657",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452338",
+            "fromID": "357658",
+            "toID": "254060",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452339",
+            "fromID": "254058",
+            "toID": "357658",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452340",
+            "fromID": "254050",
+            "toID": "357659",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452341",
+            "fromID": "357659",
+            "toID": "254054",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452342",
+            "fromID": "254054",
+            "toID": "357660",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452343",
+            "fromID": "357660",
+            "toID": "254058",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452344",
+            "fromID": "254060",
+            "toID": "357661",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452345",
+            "fromID": "357661",
+            "toID": "254056",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452346",
+            "fromID": "357660",
+            "toID": "357662",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452347",
+            "fromID": "357662",
+            "toID": "357661",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452348",
+            "fromID": "357663",
+            "toID": "254068",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452349",
+            "fromID": "254066",
+            "toID": "357663",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452350",
+            "fromID": "254058",
+            "toID": "357664",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452351",
+            "fromID": "357664",
+            "toID": "254066",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452352",
+            "fromID": "357665",
+            "toID": "254073",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452353",
+            "fromID": "254071",
+            "toID": "357665",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452354",
+            "fromID": "254066",
+            "toID": "357666",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452355",
+            "fromID": "357666",
+            "toID": "254071",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452356",
+            "fromID": "357667",
+            "toID": "254078",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452357",
+            "fromID": "254076",
+            "toID": "357667",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452358",
+            "fromID": "254073",
+            "toID": "357668",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452359",
+            "fromID": "357668",
+            "toID": "254068",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452360",
+            "fromID": "357666",
+            "toID": "357669",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452361",
+            "fromID": "357669",
+            "toID": "357668",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452362",
+            "fromID": "254078",
+            "toID": "357668",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452363",
+            "fromID": "357666",
+            "toID": "254076",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452364",
+            "fromID": "357670",
+            "toID": "254084",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452365",
+            "fromID": "254082",
+            "toID": "357670",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452366",
+            "fromID": "254076",
+            "toID": "357671",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452367",
+            "fromID": "357671",
+            "toID": "254082",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452368",
+            "fromID": "357672",
+            "toID": "254089",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452369",
+            "fromID": "254087",
+            "toID": "357672",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452370",
+            "fromID": "254082",
+            "toID": "357673",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452371",
+            "fromID": "357673",
+            "toID": "254087",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452372",
+            "fromID": "357674",
+            "toID": "254094",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452373",
+            "fromID": "254092",
+            "toID": "357674",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452374",
+            "fromID": "254087",
+            "toID": "357675",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452375",
+            "fromID": "357675",
+            "toID": "254092",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452376",
+            "fromID": "357676",
+            "toID": "254099",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452377",
+            "fromID": "254097",
+            "toID": "357676",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452378",
+            "fromID": "254092",
+            "toID": "357677",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452379",
+            "fromID": "357677",
+            "toID": "254097",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452380",
+            "fromID": "357678",
+            "toID": "254105",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452381",
+            "fromID": "254103",
+            "toID": "357678",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452382",
+            "fromID": "254097",
+            "toID": "357679",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452383",
+            "fromID": "357679",
+            "toID": "254103",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452384",
+            "fromID": "254099",
+            "toID": "357680",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452385",
+            "fromID": "357680",
+            "toID": "254105",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452386",
+            "fromID": "357679",
+            "toID": "357681",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452387",
+            "fromID": "357681",
+            "toID": "357680",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452388",
+            "fromID": "357682",
+            "toID": "254112",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452389",
+            "fromID": "254110",
+            "toID": "357682",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452390",
+            "fromID": "254103",
+            "toID": "357683",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452391",
+            "fromID": "357683",
+            "toID": "254110",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452392",
+            "fromID": "357684",
+            "toID": "254117",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452393",
+            "fromID": "254115",
+            "toID": "357684",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452394",
+            "fromID": "254110",
+            "toID": "357685",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452395",
+            "fromID": "357685",
+            "toID": "254115",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452396",
+            "fromID": "357686",
+            "toID": "254122",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452397",
+            "fromID": "254120",
+            "toID": "357686",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452398",
+            "fromID": "254115",
+            "toID": "357687",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452399",
+            "fromID": "357687",
+            "toID": "254120",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452400",
+            "fromID": "357688",
+            "toID": "254125",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452401",
+            "fromID": "254127",
+            "toID": "357688",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452402",
+            "fromID": "254120",
+            "toID": "357689",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452403",
+            "fromID": "357689",
+            "toID": "254127",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452404",
+            "fromID": "357690",
+            "toID": "254133",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452405",
+            "fromID": "254131",
+            "toID": "357690",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452406",
+            "fromID": "254127",
+            "toID": "357691",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452407",
+            "fromID": "357691",
+            "toID": "254131",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452408",
+            "fromID": "357692",
+            "toID": "254138",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452409",
+            "fromID": "254136",
+            "toID": "357692",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452410",
+            "fromID": "254131",
+            "toID": "357693",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452411",
+            "fromID": "357693",
+            "toID": "254136",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452412",
+            "fromID": "357694",
+            "toID": "254143",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452413",
+            "fromID": "254141",
+            "toID": "357694",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452414",
+            "fromID": "254136",
+            "toID": "357695",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452415",
+            "fromID": "357695",
+            "toID": "254141",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452416",
+            "fromID": "357696",
+            "toID": "254148",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452417",
+            "fromID": "254146",
+            "toID": "357696",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452418",
+            "fromID": "254141",
+            "toID": "357697",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452419",
+            "fromID": "357697",
+            "toID": "254146",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452420",
+            "fromID": "357698",
+            "toID": "254153",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452421",
+            "fromID": "254151",
+            "toID": "357698",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452422",
+            "fromID": "254146",
+            "toID": "357699",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452423",
+            "fromID": "357699",
+            "toID": "254151",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452424",
+            "fromID": "254153",
+            "toID": "357700",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452425",
+            "fromID": "357700",
+            "toID": "254148",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452426",
+            "fromID": "357699",
+            "toID": "357701",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452427",
+            "fromID": "357701",
+            "toID": "357700",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452428",
+            "fromID": "357702",
+            "toID": "254160",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452429",
+            "fromID": "254158",
+            "toID": "357702",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452430",
+            "fromID": "254151",
+            "toID": "357703",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452431",
+            "fromID": "357703",
+            "toID": "254158",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452432",
+            "fromID": "357704",
+            "toID": "254165",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452433",
+            "fromID": "254163",
+            "toID": "357704",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452434",
+            "fromID": "254165",
+            "toID": "357705",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452435",
+            "fromID": "357705",
+            "toID": "254160",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452436",
+            "fromID": "254158",
+            "toID": "357706",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452437",
+            "fromID": "357706",
+            "toID": "254163",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452438",
+            "fromID": "357706",
+            "toID": "357707",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452439",
+            "fromID": "357707",
+            "toID": "357705",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452440",
+            "fromID": "357708",
+            "toID": "254172",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452441",
+            "fromID": "254170",
+            "toID": "357708",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452442",
+            "fromID": "254163",
+            "toID": "357709",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452443",
+            "fromID": "357709",
+            "toID": "254170",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452444",
+            "fromID": "357710",
+            "toID": "254177",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452445",
+            "fromID": "254175",
+            "toID": "357710",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452446",
+            "fromID": "357711",
+            "toID": "254181",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452447",
+            "fromID": "254179",
+            "toID": "357711",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452448",
+            "fromID": "254175",
+            "toID": "357712",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452449",
+            "fromID": "357712",
+            "toID": "254179",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452450",
+            "fromID": "254170",
+            "toID": "357713",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452451",
+            "fromID": "357713",
+            "toID": "254179",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452452",
+            "fromID": "254177",
+            "toID": "357714",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452453",
+            "fromID": "357714",
+            "toID": "254181",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452454",
+            "fromID": "254172",
+            "toID": "357715",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452455",
+            "fromID": "357715",
+            "toID": "254181",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452456",
+            "fromID": "357712",
+            "toID": "357716",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452457",
+            "fromID": "357716",
+            "toID": "357714",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452458",
+            "fromID": "254181",
+            "toID": "357717",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452459",
+            "fromID": "357717",
+            "toID": "254125",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452460",
+            "fromID": "254127",
+            "toID": "357718",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452461",
+            "fromID": "357718",
+            "toID": "254179",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452462",
+            "fromID": "357718",
+            "toID": "357719",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "452463",
+            "fromID": "357719",
+            "toID": "357717",
+            "formEdgeID": null
+        }
+    ],
+    "locutions": [
+        {
+            "nodeID": "254050",
+            "personID": "1602",
+            "timestamp": "2016-12-21 17:59:08",
+            "start": null,
+            "end": null,
+            "source": null
+        },
+        {
+            "nodeID": "254050",
+            "personID": "3731",
+            "timestamp": "2019-04-02 13:16:52",
+            "start": null,
+            "end": null,
+            "source": null
+        },
+        {
+            "nodeID": "254050",
+            "personID": "3731",
+            "timestamp": "2019-04-09 21:54:56",
+            "start": null,
+            "end": null,
+            "source": null
+        },
+        {
+            "nodeID": "254050",
+            "personID": "3731",
+            "timestamp": "2022-03-10 10:48:42",
+            "start": null,
+            "end": null,
+            "source": null
+        }
+    ]
+}

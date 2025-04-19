@@ -1,0 +1,60 @@
+{
+    "dialogs": [
+        "HOLT : Mr. Trump , could we just take 10 seconds and then we ask the final question. ",
+        "TRUMP : Hillary is hitting me with tremendous commercials. Some of it 's said in entertainment. Some of it 's said. Somebody who 's been very vicious to me , Rosie O'Donnell. I said very tough things to her. Everybody would agree that she deserves it. Nobody feels sorry for her. You want to know the truth ?. I was going to say something. "
+    ],
+    "CLINTON": {
+        "Argument from example": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        }
+    },
+    "TRUMP": {
+        "Argument from example": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        }
+    }
+}

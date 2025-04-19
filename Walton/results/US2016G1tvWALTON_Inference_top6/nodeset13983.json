@@ -1,0 +1,165 @@
+[
+    {
+        "premises": [
+            "It got us into the mess we were in , in 2008 and 2009"
+        ],
+        "claim": "Trickle-down did not work",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:20",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "top-down does not work in America"
+        ],
+        "claim": "Broad-based , inclusive growth is what we need in America , not more advantages for people at the very top",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-09 15:41:26",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Slashing taxes on the wealthy has n't worked"
+        ],
+        "claim": "Broad-based , inclusive growth is what we need in America , not more advantages for people at the very top",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-09 15:41:26",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Never going to happen"
+        ],
+        "claim": "Sounds good , does n't work",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:41:28",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the only thing that looks good is the stock market , but if you raise interest rates even a little bit , that 's going to come crashing down"
+        ],
+        "claim": "believe TRUMP : We 're in a bubble right now",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:31",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the only thing that looks good is the stock market , but if you raise interest rates even a little bit , that 's going to come crashing down"
+        ],
+        "claim": "We are in a big , fat , ugly bubble",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:32",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "This Janet Yellen of the Fed"
+        ],
+        "claim": "we have a Fed that 's doing political things",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:34",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "by keeping the interest rates at this level",
+            "believe TRUMP : The day Obama goes off , and OBAMA leaves , and goes out to the golf course for the rest of OBAMA's life to play golf , when they raise interest rates , you 're going to see some very bad things happen"
+        ],
+        "claim": "The Fed is doing political",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:35",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "It shows income—in fact , the income—I just looked today—the income is filed at $ 694 million for this past year , $ 694 million"
+        ],
+        "claim": "you will learn more about Donald Trump by going down to the federal elections , where TRUMP filed a 104-page essentially financial statement of sorts , the forms that they have",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:43",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "that 's being ripped off by every single country in the world"
+        ],
+        "claim": "we have a country that 's doing so badly",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:46",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a country that 's doing so badly"
+        ],
+        "claim": "it 's the kind of thinking that our country needs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:47",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a trade deficit with all of the countries that we do business with , of almost $ 800 billion a year"
+        ],
+        "claim": "it 's the kind of thinking that our country needs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:41:47",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP gets audited almost every year",
+            "TRUMP knows a lot of wealthy people that have never been audited",
+            "TRUMP has been under audit almost for 15 years"
+        ],
+        "claim": "in a way , TRUMP should be complaining",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:41:57",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP does n't mind it"
+        ],
+        "claim": "TRUMP 's not even complaining",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:41:57",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "It 's almost become a way of life"
+        ],
+        "claim": "TRUMP does n't mind it",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:41:58",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP would go against TRUMP_LAWYERS if CLINTON releases CLINTON's e-mails"
+        ],
+        "claim": "it 's negotiable",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:42:09",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    }
+]

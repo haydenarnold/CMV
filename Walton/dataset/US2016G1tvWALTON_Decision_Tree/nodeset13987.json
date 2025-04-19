@@ -1,0 +1,137 @@
+[
+    {
+        "premises": [
+            "If we don't have it, we're not going to have a country"
+        ],
+        "claim": "we need law and order",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-21 18:01:18"
+    },
+    {
+        "premises": [
+            "TRUMP just got today the, as you know, the endorsement of the Fraternal Order of Police, we just—just came in",
+            "We have endorsements from, I think, almost every police group, very—I mean, a large percentage of them in the United States"
+        ],
+        "claim": "we need law and order",
+        "scheme": "Argument from expert opinion",
+        "timestamp": "2016-12-21 18:01:18"
+    },
+    {
+        "premises": [
+            "We have a situation where we have our inner cities, African- Americans, Hispanics are living in hell"
+        ],
+        "claim": "we need law and order",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-21 18:01:18"
+    },
+    {
+        "premises": [
+            "when I look at what's going on in Charlotte, a city I love, a city where I have investments, when I look at what's going on throughout various parts of our country, whether it's—I mean, I can just keep naming them all day long"
+        ],
+        "claim": "If we don't have it, we're not going to have a country",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-21 18:01:19"
+    },
+    {
+        "premises": [
+            "it's so dangerous"
+        ],
+        "claim": "We have a situation where we have our inner cities, African- Americans, Hispanics are living in hell",
+        "scheme": "Argument from sign",
+        "timestamp": "2016-12-21 18:01:23"
+    },
+    {
+        "premises": [
+            "You walk down the street, you get shot"
+        ],
+        "claim": "it's so dangerous",
+        "scheme": "Argument from sign",
+        "timestamp": "2016-12-21 18:01:23"
+    },
+    {
+        "premises": [
+            "In Chicago, they've had thousands of shootings, thousands since January 1st"
+        ],
+        "claim": "You walk down the street, you get shot",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-21 18:01:24"
+    },
+    {
+        "premises": [
+            "In Chicago, they've had thousands of shootings, thousands since January 1st"
+        ],
+        "claim": "we have to stop the violence",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-21 18:01:28"
+    },
+    {
+        "premises": [
+            "almost 4,000 have been killed since OBAMA became president"
+        ],
+        "claim": "In a place like Chicago, where thousands of people have been killed, thousands over the last number of years",
+        "scheme": "Argument from verbal classification",
+        "timestamp": "2016-12-21 18:01:29"
+    },
+    {
+        "premises": [
+            "It brought the crime rate way down"
+        ],
+        "claim": "whether or not in a place like Chicago you do stop and frisk, which worked very well, Mayor Giuliani is here, worked very well in New York",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-12-21 18:01:32"
+    },
+    {
+        "premises": [
+            "you take the gun away from criminals that shouldn't be having it"
+        ],
+        "claim": "whether or not in a place like Chicago you do stop and frisk, which worked very well, Mayor Giuliani is here, worked very well in New York",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-12-21 18:01:32"
+    },
+    {
+        "premises": [
+            "We have gangs roaming the street"
+        ],
+        "claim": "you take the gun away from criminals that shouldn't be having it",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-21 18:01:33"
+    },
+    {
+        "premises": [
+            "they shoot people",
+            "they have guns",
+            "in many cases, they're illegally here, illegal immigrants"
+        ],
+        "claim": "we have to be very strong",
+        "scheme": "Argument from danger appeal",
+        "timestamp": "2016-12-21 18:01:36"
+    },
+    {
+        "premises": [
+            "they have guns",
+            "in many cases, they're illegally here, illegal immigrants",
+            "they shoot people"
+        ],
+        "claim": "we have to be very vigilant",
+        "scheme": "Argument from danger appeal",
+        "timestamp": "2016-12-21 18:01:37"
+    },
+    {
+        "premises": [
+            "in many cases, they're illegally here, illegal immigrants",
+            "they have guns",
+            "they shoot people"
+        ],
+        "claim": "We have to be—we have to know what we're doing",
+        "scheme": "Argument from danger appeal",
+        "timestamp": "2016-12-21 18:01:37"
+    },
+    {
+        "premises": [
+            "African-American communities are being decimated by crime, decimated"
+        ],
+        "claim": "We have to protect our inner cities",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-21 18:01:38"
+    }
+]

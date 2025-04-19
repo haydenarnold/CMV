@@ -1,0 +1,72 @@
+[
+    {
+        "premises": [
+            "when I look at what's going on in Charlotte, a city I love, a city where I have investments, when I look at what's going on throughout various parts of our country, whether it's—I mean, I can just keep naming them all day long"
+        ],
+        "claim": "If we don't have it, we're not going to have a country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 18:01:19",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "it's so dangerous"
+        ],
+        "claim": "We have a situation where we have our inner cities, African- Americans, Hispanics are living in hell",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-21 18:01:23",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You walk down the street, you get shot"
+        ],
+        "claim": "it's so dangerous",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-21 18:01:23",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "In Chicago, they've had thousands of shootings, thousands since January 1st"
+        ],
+        "claim": "You walk down the street, you get shot",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 18:01:24",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "almost 4,000 have been killed since OBAMA became president"
+        ],
+        "claim": "In a place like Chicago, where thousands of people have been killed, thousands over the last number of years",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-12-21 18:01:29",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "It brought the crime rate way down"
+        ],
+        "claim": "whether or not in a place like Chicago you do stop and frisk, which worked very well, Mayor Giuliani is here, worked very well in New York",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-12-21 18:01:32",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "you take the gun away from criminals that shouldn't be having it"
+        ],
+        "claim": "whether or not in a place like Chicago you do stop and frisk, which worked very well, Mayor Giuliani is here, worked very well in New York",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-12-21 18:01:32",
+        "answer": "Argument from example",
+        "correct": false
+    }
+]

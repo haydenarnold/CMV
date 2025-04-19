@@ -1,0 +1,76 @@
+[
+    {
+        "premises": [
+            "we 're at the final question now"
+        ],
+        "claim": "Very quickly",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:13:38",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You have so many different things you have to be able to do , and TRUMP does n't believe that CLINTON has the stamina"
+        ],
+        "claim": "CLINTON does n't have the stamina",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-11 13:16:38",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON 's got no business ability"
+        ],
+        "claim": "CLINTON does n't say that",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-12 01:00:05",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "All of the things that CLINTON 's talking about could have been taken care of during the last 10 years , let 's say , while CLINTON had great power",
+            "they were n't taken care of",
+            "if CLINTON ever wins this race , they wo n't be taken care of"
+        ],
+        "claim": "sadly , CLINTON does n't have that",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-12 01:00:07",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "it 's the Iran deal that CLINTON 's so in love with , where we gave them $ 150 billion back",
+            "it 's anything you can—name",
+            "you almost ca n't name a good deal"
+        ],
+        "claim": "it 's bad , bad experience",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-12 01:00:26",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has experience , but it 's bad experience"
+        ],
+        "claim": "this country ca n't afford to have another four years of that kind of experience",
+        "scheme_text": "Pragmatic argument from alternatives",
+        "timestamp": "2016-11-12 01:00:30",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "she was Latina"
+        ],
+        "claim": "TRUMP : Miss Housekeeping",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-12 01:00:40",
+        "answer": "Argument from verbal classification",
+        "correct": false
+    }
+]

@@ -1,0 +1,109 @@
+[
+    {
+        "premises": [
+            "The record shows that TRUMP's right"
+        ],
+        "claim": "The record does not show that",
+        "scheme": "Argument from verbal classification",
+        "timestamp": "2016-11-05 14:58:51",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "When TRUMP did an interview with Howard Stern , very lightly , first time anyone 's asked TRUMP that , TRUMP said , very lightly , TRUMP do n't know , maybe , who knows",
+            "TRUMP then did an interview with Neil Cavuto",
+            "TRUMP then spoke to Sean Hannity , which everybody refuses to call Sean Hannity",
+            "HANNITY : you were totally against the war",
+            "they did an article which had TRUMP totally against the war in Iraq"
+        ],
+        "claim": "The record shows that TRUMP's right",
+        "scheme": "Argument from example",
+        "timestamp": "2016-11-05 14:58:52",
+        "scheme_answer": "Ethotic argument",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "TRUMP used to have fights with HANNITY",
+            "HANNITY was in favor of the war"
+        ],
+        "claim": "TRUMP was against the war",
+        "scheme": "Argument from oppositions",
+        "timestamp": "2016-11-05 14:58:58",
+        "scheme_answer": "Argument from alternatives",
+        "scheme_correct": false,
+        "iteration": 11
+    },
+    {
+        "premises": [
+            "if you read this article , there 's no doubt"
+        ],
+        "claim": "one of your compatriots said , you know , whether it was before or right after , Trump was definitely",
+        "scheme": "Argument from position to know",
+        "timestamp": "2016-11-05 14:59:05",
+        "scheme_answer": "Argument from ignorance",
+        "scheme_correct": false,
+        "iteration": 9
+    },
+    {
+        "premises": [
+            "It 's going to destabilize the Middle East"
+        ],
+        "claim": "it 's a terrible and a stupid thing",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-11-05 14:59:07",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "There 's no question about that"
+        ],
+        "claim": "TRUMP has much better judgment than CLINTON does",
+        "scheme": "Argument from popular opinion",
+        "timestamp": "2016-11-09 16:07:48",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "TRUMP's strongest asset , maybe by far , is TRUMP's temperament",
+            "CLINTON does not have a"
+        ],
+        "claim": "TRUMP also has a much better temperament than CLINTON has",
+        "scheme": "Argument from verbal classification",
+        "timestamp": "2016-11-09 16:07:50",
+        "scheme_answer": "Argumentation from interaction of act and person",
+        "scheme_correct": false,
+        "iteration": 3
+    },
+    {
+        "premises": [
+            "CLINTON puts names",
+            "CLINTON gets Madison Avenue into a room",
+            "CLINTON spent hundreds of millions of dollars on an advertising"
+        ],
+        "claim": "temperament , let 's go after",
+        "scheme": "Argument from correlation to cause",
+        "timestamp": "2016-11-09 16:07:52",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "TRUMP has a winning temperament"
+        ],
+        "claim": "TRUMP's strongest asset , maybe by far , is TRUMP's temperament",
+        "scheme": "Argument from sign",
+        "timestamp": "2016-11-09 16:07:52",
+        "scheme_answer": "Argument from commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    }
+]

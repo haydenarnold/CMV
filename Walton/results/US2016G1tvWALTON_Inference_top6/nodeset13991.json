@@ -1,0 +1,55 @@
+[
+    {
+        "premises": [
+            "clearly we're facing at this point two different kinds of adversaries"
+        ],
+        "claim": "cyber security, cyber warfare will be one of the biggest challenges facing the next president",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-21 18:14:25",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there are the independent hacking groups that do it mostly for commercial reasons to try to steal information that they can use to make money",
+            "increasingly, we are seeing cyber attacks coming from states, organs of states"
+        ],
+        "claim": "clearly we're facing at this point two different kinds of adversaries",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 18:14:26",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "there's no doubt now that Russia has used cyber attacks against all kinds of organizations in our country",
+            "the most recent and troubling of cyber attacks coming from states has been Russia"
+        ],
+        "claim": "increasingly, we are seeing cyber attacks coming from states, organs of states",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 18:14:28",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "PUTIN is playing a really tough, long game here"
+        ],
+        "claim": "there's no doubt now that Russia has used cyber attacks against all kinds of organizations in our country",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-12-21 18:14:29",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "one of the things PUTIN has done is to let loose cyber attackers to hack into government files, to hack into personal files, hack into the Democratic National Committee",
+            "we recently have learned that, you know, that this is one of their preferred methods of trying to wreak havoc and collect information"
+        ],
+        "claim": "PUTIN is playing a really tough, long game here",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 18:14:30",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    }
+]

@@ -1,0 +1,77 @@
+{
+    "dialogs": [
+        "HOLT : I 'll let her answer that. Let me just admonish the audience one more time. There was an agreement. We did ask you to be silent. It would be helpful for us. ",
+        "CLINTON : I think you 've seen another example of bait-and- switch here. For 40 years , everyone running for president has released their tax returns. You can go and see nearly , I think , 39 , 40 years of our tax returns. Everyone has done it. We know the IRS has made clear there is no prohibition on releasing it when you 're under audit. You 've got to ask yourself , why wo n't he release his tax returns ?. There may be a couple of reasons. First , maybe he 's not as rich as he says he is. Second , maybe he 's not as charitable as he claims to be. Maybe he does n't want the American people , all of you watching tonight , to know that he 's paid nothing in federal taxes. The only years that anybody 's ever seen were a couple of years when he had to turn them over to state authorities when he was trying to get a casino license. They showed he did n't pay any federal income tax. ",
+        "TRUMP : That makes me smart. ",
+        "CLINTON : If he 's paid zero , that means zero for troops , zero for vets , zero for schools or health. Probably he 's not all that enthusiastic about having the rest of our country see what the real reasons are. ",
+        "TRUMP : It must be something really important , even terrible , that he 's trying to hide. ",
+        "CLINTON : The financial disclosure statements , they do n't give you the tax rate. They do n't give you all the details that tax returns would. This is something that the American people deserve to see. I have no reason to believe that he 's ever going to release his tax returns. There 's something he 's hiding. We 'll guess. We 'll keep guessing at what it might be that he 's hiding. Were he ever to get near the White House , what would be those conflicts ?. Who does he owe money to ?. He owes you the answers to that. He should provide them. ",
+        "HOLT : He also raised the issue of your e-mails. Do you want to respond to that ?. ",
+        "CLINTON : I do. I made a mistake using a private e- mail. ",
+        "TRUMP : That 's for sure. ",
+        "CLINTON : If I had to do it over again , I would , obviously , do it differently. I 'm not going to make any excuses. I take responsibility for that. It was a mistake. ",
+        "TRUMP : That was more than a mistake. That was done purposely. That was not a mistake. When you have your staff taking the Fifth Amendment , taking the Fifth so they 're not prosecuted. When you have the man that set up the illegal server taking the Fifth. It 's disgraceful. This country thinks it's—really thinks it 's disgraceful , also. As far as my tax returns , you do n't learn that much from tax returns. ",
+        "CLINTON : We do n't know all of his business dealings. ",
+        "TRUMP : We have been told through investigative reporting that he owes about $ 650 million to Wall Street and foreign banks. You learn a lot from financial disclosure. That I can tell you. You should go down and take a look at that. I 'm extremely underleveraged. The report that said $ 650. ",
+        "TRUMP'S FRIENDS : Boy , that 's really not a lot of money. ",
+        "TRUMP : A lot of friends of mine that know my business. It 's not a lot of money relative to what I had. The buildings that were in question , they said in the same report , which was—actually , it was n't even a bad story , to be honest with you , but the buildings are worth $ 3.9 billion. The $ 650 is n't even on that. It 's not $ 650. It 's much less than that. I could give you a list of banks. I would—if that would help you , I would give you a list of banks. These are very fine institutions. Very fine banks. I could do that very quickly. I am very underleveraged. I have a great company. I have a tremendous income. The reason I say that is not in a braggadocios way. It 's because it 's about time that this country had somebody running it that has an idea about money. We have $ 20 trillion in debt. Our country 's a mess. It 's one thing to have $ 20 trillion in debt. Our airports are like from a third world country. You land at LaGuardia , you land at Kennedy , you land at LAX , you land at Newark , and you come in from Dubai and Qatar and you see these incredible—you come in from China , you see these incredible airports. We 've become a third world country. Our bridges are good. Everything 's in great shape. Our airports. The worst of all things has happened. We owe $ 20 trillion. We 're a mess. We have n't even started. We 've spent $ 6 trillion in the Middle East. According to a report that I just saw. Whether it 's 6 or 5. It looks like it 's 6. $ 6 trillion in the Middle East. We could have rebuilt our country twice. It 's really a shame. It 's politicians like Secretary Clinton that have caused this problem. Our country has tremendous problems. We 're a debtor nation. We 're a serious debtor nation. We have a country that needs new roads , new tunnels , new bridges , new airports , new schools , new hospitals. We don't have the money. It 's been squandered on so many of your ideas. ",
+        "HOLT : We 'll let you respond and we 'll move on to the next segment. ",
+        "CLINTON : Maybe because you have n't paid any federal income tax for a lot of years. It would be squandered , too , believe me. If your main claim to be president of the United States is your business , then I think we should talk about that. ",
+        "TRUMP'S CAMPAIGN MANAGER : You built a lot of businesses on the backs of little guys. ",
+        "CLINTON : I have met a lot of the people who were stiffed by you and your businesses. I 've met dishwashers , painters , architects , glass installers , marble installers , drapery installers , like my dad was , who you refused to pay when they finished the work that you asked them to do. "
+    ],
+    "CLINTON": {
+        "Argument from example": {
+            "answer": true,
+            "reason": "CLINTON adopts an Argument from example when she mentions that 'I have met a lot of the people who were stiffed by you and your businesses. I 've met dishwashers, painters, architects... who you refused to pay.' This structure indicates that her experience with these individuals serves as a particular case to draw a conclusion about Trump's business practices in general.",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": true,
+            "reason": "CLINTON implies that failing to release tax returns will lead to bad consequences for public trust and accountability, which satisfies the structure of an Argument from consequences. Specifically, her premise concerns the bad consequences of not releasing tax returns (reduced funding for troops, vets, schools, and health) and concludes that therefore, he should release them.",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": true,
+            "reason": "CLINTON clearly articulates a goal of transparency regarding Trump's tax returns (Goal G: The American people deserve to see Trump's tax records). She argues that releasing the tax returns is a necessary action to achieve this goal (Action A: Releasing tax returns), thus adopting practical reasoning. Specifically: \n- Major Premise: The American people deserve to see Trump's tax records.\n- Minor Premise: Releasing tax returns is a means to achieve transparency and accountability.\n- Conclusion: Therefore, we ought to pressure Trump to release his tax returns.",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": true,
+            "reason": "CLINTON adopts an Argument from cause to effect when she suggests that Trump's potential lack of tax returns (Cause) could lead to several negative implications (Effect), such as the possibility that he isn't as charitable or as wealthy as he claims, and that his non-payment of taxes affects funding for public services (e.g., 'zero for troops, zero for vets, zero for schools or health'). The structure matches: Major Premise: If he hasn’t paid taxes, then it impacts public services. Minor Premise: In this case, he hasn’t paid taxes. Conclusion: Therefore, it impacts public services.",
+            "ground": false
+        },
+        "Argument from sign": {
+            "answer": true,
+            "reason": "Clinton suggests that Trump's failure to release his tax returns is indicative of him hiding something significant, which fits the Argument from sign structure. Specifically, she premises that since Trump hasn't released his tax returns (A), it suggests he might be hiding something negative (B), leading to her conclusion that he is likely concealing financial details that the public deserves to know.",
+            "ground": false
+        }
+    },
+    "TRUMP": {
+        "Argument from example": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        },
+        "Argument from consequences": {
+            "answer": true,
+            "reason": "TRUMP implies that the consequences of not electing him will be bad for the country by stating the issues regarding the national debt and failing infrastructure, which supports his argument that A (his election) should occur to avoid these bad consequences. The premise would be that if he is not elected, then terrible financial and infrastructural consequences will continue, thus A (his election) should be brought about to prevent these outcomes.",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": true,
+            "reason": "TRUMP expresses a goal of improving the country's infrastructure and financial situation, claiming effective management is crucial. He weighs the problems of national debt and poor infrastructure as reasons to advocate for his understanding of money and business practices to lead the country. The premise about the need for effective management (goal G) connects to his argument that his business experience enables him to address these issues (means A). Thus, he concludes that he ought to lead because of his qualifications.",
+            "ground": true
+        },
+        "Argument from cause to effect": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        }
+    }
+}

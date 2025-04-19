@@ -1,0 +1,362 @@
+[
+    {
+        "premises": [
+            "TRUMP has a tremendous income"
+        ],
+        "claim": "TRUMP has a great company",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-01 15:06:40",
+        "answer": "Argument from verbal classification",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there may be a couple of reasons why TRUMP won't release his tax returns"
+        ],
+        "claim": "TRUMP won't release his tax returns because of X",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:55:59",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have been told through investigative reporting that he owes about $ 650 million to Wall Street and foreign banks"
+        ],
+        "claim": "maybe TRUMP is not as rich as he says he is",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:56:00",
+        "answer": "Argument from position to know",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the only years that anybody 's ever seen were a couple of years when he had to turn them over to state authorities when he was trying to get a casino license"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:01",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "they showed he did n't pay any federal income tax"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:01",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have been told through investigative reporting that he owes about $ 650 million to Wall Street and foreign banks"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:56:01",
+        "answer": "Argument from position to know",
+        "correct": false
+    },
+    {
+        "premises": [
+            "it must be something really important , even terrible , that he 's trying to hide"
+        ],
+        "claim": "probably TRUMP is not all that enthusiastic about having the rest of our country see what the real reasons are",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:04",
+        "answer": "Argument from sign",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the financial disclosure statements don't give the tax rate"
+        ],
+        "claim": "probably TRUMP is not all that enthusiastic about having the rest of our country see what the real reasons are",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:04",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "CLINTON has no reason to believe that TRUMP is ever going to release his tax returns",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:56:07",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "were TRUMP ever to get near the White House, those conflicts would be X",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:56:10",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "TRUMP owes money to X",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:56:10",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP owes the audience the answers to that questions"
+        ],
+        "claim": "TRUMP should provide the answers to that questions",
+        "scheme_text": "Argument from values",
+        "timestamp": "2016-11-09 15:56:11",
+        "answer": "Pragmatic argument from alternatives",
+        "correct": false
+    },
+    {
+        "premises": [
+            "that was done purposely"
+        ],
+        "claim": "it was more than a mistake to use private e-mail",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:17",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "that was done purposely"
+        ],
+        "claim": "that was not a mistake",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:19",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has her staff taking the Fifth Amendment, so they 're not prosecuted"
+        ],
+        "claim": "it 's disgraceful",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:21",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has the man that set up the illegal server taking the Fifth Amendment"
+        ],
+        "claim": "it 's disgraceful",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:21",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "$ 650 is really not a lot of money"
+        ],
+        "claim": "TRUMP is extremely underleveraged",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:56:27",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "in the same report they said that the buildings are worth $ 3.9 billion"
+        ],
+        "claim": "TRUMP is extremely underleveraged",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:56:27",
+        "answer": "Argument from position to know",
+        "correct": false
+    },
+    {
+        "premises": [
+            "a lot of friends of mine that know my business say that $ 650 is not a lot of money"
+        ],
+        "claim": "$ 650 is really not a lot of money",
+        "scheme_text": "Argument from position to know",
+        "timestamp": "2016-11-09 15:56:29",
+        "answer": "Argument from popular opinion",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP has a great company"
+        ],
+        "claim": "TRUMP is very underleveraged",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:56:37",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "you land at LaGuardia , you land at Kennedy , you land at LAX , you land at Newark , and you come in from Dubai and Qatar and you see these incredible—you come in from China , you see these incredible airports"
+        ],
+        "claim": "our airports are like from a third world country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:56:41",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "our airports are like from a third world country"
+        ],
+        "claim": "we've become a third world country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:56:42",
+        "answer": "Argument from analogy",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we've become a third world country"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:46",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we haven't even started"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:46",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we 've spent $ 6 trillion in the Middle East"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:46",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "it's politicians like CLINTON that have caused this problem"
+        ],
+        "claim": "we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:56:52",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East"
+        ],
+        "claim": "it 's really a shame that we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:56:52",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "it's politicians like CLINTON that have caused this problem"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:56:54",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we're a debtor nation"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:56:54",
+        "answer": "Argument from sign",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a country that needs new roads , new tunnels , new bridges , new airports , new schools , new hospitals"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:56:54",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we don't have the money"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:56:54",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the money has been squandered on so many of CLINTON's ideas"
+        ],
+        "claim": "we don't have the money",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:57",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP hasn't paid any federal income tax for a lot of years"
+        ],
+        "claim": "we don't have the money",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:57",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the money has been squandered on so many of CLINTON's ideas"
+        ],
+        "claim": "if TRUMP has paid federal income tax, this money would be squandered too",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:56:59",
+        "answer": "Argument from analogy",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has met a lot of the people who were stiffed by TRUMP and TRUMP's businesses"
+        ],
+        "claim": "TRUMP built a lot of businesses on the backs of little guys",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-09 15:57:01",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON has met dishwashers , painters , architects , glass installers , marble installers , drapery installers , like her dad was , who TRUMP refused to pay when they finished the work that TRUMP asked them to do"
+        ],
+        "claim": "CLINTON has met a lot of the people who were stiffed by TRUMP and TRUMP's businesses",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-09 15:57:01",
+        "answer": "Argument from example",
+        "correct": false
+    }
+]

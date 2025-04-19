@@ -1,0 +1,233 @@
+[
+    {
+        "premises": [
+            "CLINTON is telling the enemy everything she wants to do"
+        ],
+        "claim": "TRUMP doesn't think General Douglas MacArthur would like that too much",
+        "scheme": "Argument from position to know",
+        "timestamp": "2016-11-09 15:38:54",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "the wealthy are going create tremendous jobs"
+        ],
+        "claim": "TRUMP is really calling for major jobs",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:03",
+        "scheme_answer": "Two-person practical reasoning",
+        "scheme_correct": false,
+        "iteration": 9
+    },
+    {
+        "premises": [
+            "the wealthy are going to expand their companies"
+        ],
+        "claim": "the wealthy are going create tremendous jobs",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:04",
+        "scheme_answer": "Argument from need for help",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "the wealthy are going to expand their companies"
+        ],
+        "claim": "the wealthy are going to do a tremendous job",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:05",
+        "scheme_answer": "Argument from popular opinion",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "tax is really not a great thing for the wealthy"
+        ],
+        "claim": "if you really look , it 's not a tax",
+        "scheme": "Argument from vagueness of verbal classification",
+        "timestamp": "2016-11-09 15:39:07",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "politicians like Secretary Clinton won't allow them to bring the money back"
+        ],
+        "claim": "they can't bring the money back from the overseas",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:10",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "the taxes are so onerous"
+        ],
+        "claim": "politicians like Secretary Clinton won't allow them to bring the money back",
+        "scheme": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:39:11",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "there is the bureaucratic red tape"
+        ],
+        "claim": "politicians like Secretary Clinton won't allow them to bring the money back",
+        "scheme": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:39:11",
+        "scheme_answer": "Argumentation from interaction of act and person",
+        "scheme_correct": false,
+        "iteration": 3
+    },
+    {
+        "premises": [
+            "they can't bring the money back from the overseas"
+        ],
+        "claim": "is so bad",
+        "scheme": "Argument from example",
+        "timestamp": "2016-11-09 15:39:13",
+        "scheme_answer": "Generic ad hominem",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "is so bad"
+        ],
+        "claim": "what they 're doing is they 're leaving our country",
+        "scheme": "Argument from fear appeal",
+        "timestamp": "2016-11-09 15:39:14",
+        "scheme_answer": "Argument from popular opinion",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "taxes are too high"
+        ],
+        "claim": "they're leaving",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:15",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "some of them have lots of money outside of our country"
+        ],
+        "claim": "they're leaving",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:15",
+        "scheme_answer": "Slippery slope argument",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "they can't work out a deal"
+        ],
+        "claim": "they're leaving instead of bringing the money back and putting the money to work",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:17",
+        "scheme_answer": "Slippery slope argument",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "they can't bring their money back into our country"
+        ],
+        "claim": "instead of bringing money back , they're leaving our country to get their money",
+        "scheme": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:39:19",
+        "scheme_answer": "Slippery slope argument",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "because of bureaucratic red tape"
+        ],
+        "claim": "they can't bring their money back into our country",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:19",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "they ca n't get together"
+        ],
+        "claim": "they can't bring their money back into our country",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:19",
+        "scheme_answer": "Argument from ignorance",
+        "scheme_correct": false,
+        "iteration": 9
+    },
+    {
+        "premises": [
+            "we have a president that ca n't sit them around a table and get them to approve something"
+        ],
+        "claim": "they ca n't get together",
+        "scheme": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:39:21",
+        "scheme_answer": "Argument from evidence to a hypothesis",
+        "scheme_correct": false,
+        "iteration": 10
+    },
+    {
+        "premises": [
+            "Republicans and Democrats agree that it is $ 2.5 trillion that we can't bring to our country"
+        ],
+        "claim": "Republicans and Democrats agree that this should be done",
+        "scheme": "Argument from example",
+        "timestamp": "2016-11-09 15:39:23",
+        "scheme_answer": "Practical reasoning",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "that starts with Secretary Clinton"
+        ],
+        "claim": "we have no leadership",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:26",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "CLINTON doesn't see changes in the corporate tax rates or the kinds of proposals TRUMP is referring to that would cause the repatriation , bringing back of money that 's stranded overseas"
+        ],
+        "claim": "I happen to support that",
+        "scheme": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:39:34",
+        "scheme_answer": "Argument from perception",
+        "scheme_correct": false,
+        "iteration": 8
+    },
+    {
+        "premises": [
+            "TRUMP's tax proposal would so advantage TRUMP and the business TRUMP does"
+        ],
+        "claim": "when CLINTON looks at what TRUMP has proposed , you have what is called now the Trump loophole",
+        "scheme": "Argument from bias",
+        "timestamp": "2016-11-09 15:39:36",
+        "scheme_answer": "Argument from bias",
+        "scheme_correct": true,
+        "iteration": 6
+    }
+]

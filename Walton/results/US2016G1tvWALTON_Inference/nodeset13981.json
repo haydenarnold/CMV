@@ -1,0 +1,104 @@
+[
+    {
+        "premises": [
+            "We also have to look at how we help families balance the responsibilities at home and the responsibilities at business"
+        ],
+        "claim": "CLINTON has a very robust set of plans",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:36:56",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we need to have strong growth , fair growth , sustained growth"
+        ],
+        "claim": "CLINTON has a very robust set of plans",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:36:56",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON is going to approve one of the biggest tax cuts in history"
+        ],
+        "claim": "CLINTON is going to drive business out",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:36:59",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON is going to approve one of the biggest tax increases in history"
+        ],
+        "claim": "CLINTON is going to drive business out",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:36:59",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON's regulations are a disaster , and CLINTON is going to increase regulations all over the place"
+        ],
+        "claim": "CLINTON is going to drive business out",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:36:59",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP's tax cut is the biggest since Ronald Reagan"
+        ],
+        "claim": "It will create tremendous numbers of new jobs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:37:02",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "new companies can not form and old companies are going out of business",
+            "CLINTON wants to increase the regulations and make them even worse"
+        ],
+        "claim": "CLINTON is going to regulate these businesses out of existence",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:37:03",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You have regulations on top of regulations"
+        ],
+        "claim": "new companies can not form and old companies are going out of business",
+        "scheme_text": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:37:06",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON 's going to raise taxes big league",
+            "TRUMP 's going to cut taxes big league"
+        ],
+        "claim": "end of story",
+        "scheme_text": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:37:10",
+        "answer": "Argument from popular opinion",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON kind of assumed that there would be a lot of these charges and claims"
+        ],
+        "claim": "CLINTON has taken the home page of CLINTON's website , HillaryClinton.com , and CLINTON has turned it into a fact-checker",
+        "scheme_text": "Pragmatic argument from alternatives",
+        "timestamp": "2016-11-09 15:37:14",
+        "answer": "Default Inference",
+        "correct": false
+    }
+]

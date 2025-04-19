@@ -1,0 +1,57 @@
+[
+    {
+        "premises": [
+            "The record shows that TRUMP's right"
+        ],
+        "claim": "The record does not show that",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-05 14:58:51",
+        "answer": "Argument from verbal classification",
+        "correct": true
+    },
+    {
+        "premises": [
+            "When TRUMP did an interview with Howard Stern , very lightly , first time anyone 's asked TRUMP that , TRUMP said , very lightly , TRUMP do n't know , maybe , who knows",
+            "TRUMP then did an interview with Neil Cavuto",
+            "TRUMP then spoke to Sean Hannity , which everybody refuses to call Sean Hannity",
+            "HANNITY : you were totally against the war",
+            "they did an article which had TRUMP totally against the war in Iraq"
+        ],
+        "claim": "The record shows that TRUMP's right",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-05 14:58:52",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "It 's going to destabilize the Middle East"
+        ],
+        "claim": "it 's a terrible and a stupid thing",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-05 14:59:07",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "TRUMP's strongest asset , maybe by far , is TRUMP's temperament",
+            "CLINTON does not have a"
+        ],
+        "claim": "TRUMP also has a much better temperament than CLINTON has",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 16:07:50",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP has a winning temperament"
+        ],
+        "claim": "TRUMP's strongest asset , maybe by far , is TRUMP's temperament",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 16:07:52",
+        "answer": "Argument from example",
+        "correct": false
+    }
+]

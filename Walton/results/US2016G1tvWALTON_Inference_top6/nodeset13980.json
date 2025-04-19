@@ -1,0 +1,54 @@
+[
+    {
+        "premises": [
+            "CLINTON holds the same standards as she looks at all of these trade deals"
+        ],
+        "claim": "CLINTON voted against the biggest one, a multinational one known as CAFTA,",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-12-21 17:54:33",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "when CLINTON was secretary of state, we actually increased American exports globally 30 percent",
+            "we increased them to China 50 percent"
+        ],
+        "claim": "CLINTON knows how to really work to get new jobs and to get exports that helped to create more new jobs",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:54:37",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON has been a senator",
+            "CLINTON has been a secretary of state"
+        ],
+        "claim": "CLINTON has done a lot",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:54:42",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "you go to New England, you go to Ohio, Pennsylvania, you go anywhere you want, Secretary Clinton, and you will see devastation where manufacture is down 30, 40, sometimes 50 percent"
+        ],
+        "claim": "NAFTA is the worst trade deal maybe ever signed anywhere, but certainly ever signed in this country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-12-21 17:54:46",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON was against Trans-Pacific Partnership once it was finally negotiated and the terms were laid out"
+        ],
+        "claim": "that is just not accurate",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-12-21 17:54:52",
+        "answer": "Argument from example",
+        "correct": false
+    }
+]

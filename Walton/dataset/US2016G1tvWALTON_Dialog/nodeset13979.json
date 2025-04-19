@@ -1,0 +1,54 @@
+{
+    "dialogs": [
+        "TRUMP : We have to stop them from leaving. ",
+        "HOLT : Let me interrupt just a moment. ",
+        "TRUMP : Secretary Clinton and others , politicians , should have been doing this for years , not right now. We 've created a movement. They should have been doing this for years. What 's happened to our jobs and our country and our economy generally is—look , we owe $ 20 trillion. We can not do it any longer , Lester. ",
+        "HOLT : Back to the question , though. How do you bring back—specifically bring back jobs , American manufacturers ?. How do you make them bring the jobs back ?. ",
+        "TRUMP : The first thing you do is do n't let the jobs leave. The companies are leaving. I could name. There are thousands of them. They 're leaving. They 're leaving in bigger numbers than ever. Good luck. We wish you a lot of luck. If you think you 're going to make your air conditioners or your cars or your cookies or whatever you make and bring them into our country without a tax , you 're wrong. Once you say you 're going to have to tax them coming in. The special interests want those companies to leave. In many cases , they own the companies. Our politicians never do this. They have special interests. What I 'm saying is , we can stop them from leaving. That 's a big , big factor. ",
+        "HOLT : Let me let Secretary Clinton get in here. ",
+        "CLINTON : Let 's stop for a second and remember where we were eight years ago. We had the worst financial crisis , the Great Recession. The worst since the 1930s. Slashed taxes on the wealthy. Failed to invest in the middle class. Took their eyes off of Wall Street. Created a perfect storm. Was in large part because of tax policies. Donald was one of the people who rooted for the housing crisis. ",
+        "TRUMP : Gee , I hope it does collapse, because then I can go in and buy some and make some money. ",
+        "CLINTON : It did collapse. ",
+        "TRUMP : That 's called business , by the way. ",
+        "CLINTON : Nine million people lost their jobs. Five million people lost their homes. $ 13 trillion in family wealth was wiped out. Now , we have come back from that abyss. It has not been easy. We 're now on the precipice of having a potentially much better economy. The last thing we need to do is to go back to the policies that failed us in the first place. Independent experts have looked at what I 've proposed. Looked at what Donald 's proposed. ",
+        "EXPERTS : If TRUMP'S tax plan , which would blow up the debt by over $ 5 trillion and would in some instances disadvantage middle-class families compared to the wealthy , were to go into effect , we would lose 3.5 million jobs and maybe have another recession. OK , if we can do this we will have 10 million more new jobs , because we will be making investments where we can grow the economy. ",
+        "CLINTON : I intend to get it done. Take clean energy. Some country is going to be the clean- energy superpower of the 21st century. Donald thinks that climate change is a hoax perpetrated by the Chinese. I think it 's real. ",
+        "TRUMP : I did not. ",
+        "CLINTON : Science is real. ",
+        "TRUMP : I do not say that. ",
+        "CLINTON : It 's important that we grip this and deal with it , both at home and abroad. Here 's what we can do. We can deploy a half a billion more solar panels. We can have enough clean energy to power every home. We can build a new modern electric grid. That 's a lot of jobs. That 's a lot of new economic activity. I 've tried to be very specific about what we can and should do. I am determined that we 're going to get the economy really moving again , building on the progress we 've made over the last eight years , but never going back to what got us in trouble in the first place. ",
+        "TRUMP : She talks about solar panels. We invested in a solar company , our country. That was a disaster. They lost plenty of money on that one. I 'm a great believer in all forms of energy. We 're putting a lot of people out of work. Our energy policies are a disaster. Our country is losing so much in terms of energy. In terms of paying off our debt. You ca n't do what you 're looking to do with $ 20 trillion in debt. The Obama administration , from the time they 've come in , is over 230 years ' worth of debt. He 's topped it. He 's doubled it in a course of almost eight years. Seven-and-a-half years , to be semi- exact. We have to do a much better job at keeping our jobs. We have to do a much better job at giving companies incentives to build new companies or to expand. They 're not doing it. All you have to do is look at Michigan and look at Ohio and look at all of these places where so many of their jobs and their companies are just leaving. They 're gone. You 've been doing this for 30 years. Why are you just thinking about these solutions right now ?. For 30 years , you 've been doing it. Now you 're just starting to think of solutions. I will bring back jobs. You ca n't bring back jobs. ",
+        "CLINTON : Actually , I have thought about this quite a bit. ",
+        "TRUMP : Yeah , for 30 years. ",
+        "CLINTON : Not quite that long. My husband did a pretty good job in the 1990s. I think a lot about what worked and how we can make it work again. ",
+        "TRUMP : He approved NAFTA. ",
+        "CLINTON : A balanced budget. Million new jobs. ",
+        "TRUMP : Which is the single worst trade deal ever approved in this country. ",
+        "CLINTON : Incomes went up for everybody. Manufacturing jobs went up also in the 1990s , if we 're actually going to look at the facts. When I was in the Senate , I had a number of trade deals that came before me. I held them all to the same test. Will they create jobs in America ?. Will they raise incomes in America ?. Are they good for our national security ?. "
+    ],
+    "schemes": {
+        "TRUMP": [
+            "Argument from waste",
+            "Argument from verbal classification",
+            "Argument from sign",
+            "Argument from example",
+            "Generic ad hominem",
+            "Argument from fear appeal",
+            "Argument from alternatives",
+            "Argument from bias",
+            "Argument from consequences",
+            "Circumstantial ad hominem"
+        ],
+        "HOLT": [],
+        "CLINTON": [
+            "Argument from waste",
+            "Default Inference",
+            "Argument from consequences",
+            "Argument from sign",
+            "Argument from example",
+            "Argument from cause to effect",
+            "Argument from analogy"
+        ],
+        "EXPERTS": []
+    }
+}

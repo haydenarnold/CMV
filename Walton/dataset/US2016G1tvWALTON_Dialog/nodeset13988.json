@@ -1,0 +1,36 @@
+{
+    "dialogs": [
+        "TRUMP : No. ",
+        "HOLT : Stop-and-frisk was ruled unconstitutional in New York. It largely singled out black and Hispanic young men. ",
+        "TRUMP : You're wrong. It went before a judge, who was a very against-police judge. It was taken away from her. Our mayor, our new mayor, refused to go forward with the case. They would have won an appeal. If you look at it, throughout the country, there are many places where it's allowed. ",
+        "HOLT : The argument is that it's a form of racial profiling. ",
+        "TRUMP : The argument is that we have to take the guns away from these people that have them. They are bad people that shouldn't have them. These are felons. These are people that are bad people that shouldn't be. When you have 3,000 shootings in Chicago from January 1st. When you have 4,000 people killed in Chicago by guns, from the beginning of the presidency of Barack Obama, his hometown. You have to have stop-and-frisk. You need more police. You need a better community. Relation. You don't have good community relations in Chicago. It's terrible. I have property there. It's terrible what's going on in Chicago. When you look—and Chicago's not the only. You go to Ferguson. You go to so many different places. You need better relationships. I agree with Secretary Clinton on this. You need better relationships between the communities and the police. In some cases, it's not good. You look at Dallas, where the relationships were really studied. The relationships were really a beautiful thing. Then five police officers were killed one night very violently. There's some bad things going on. Some really bad things. We need—Lester, we need law and order. We need law and order in the inner cities. The people that are most affected by what's happening are African-American and Hispanic people. It's very unfair to them what our politicians are allowing to happen. ",
+        "CLINTON : I've heard Donald say this at his rallies. It's really unfortunate that he paints such a dire negative picture of black communities in our country. The vibrancy of the black church. The black businesses that employ so many people. The opportunities that so many families are working to provide for their kids. There's a lot that we should be proud of and we should be supporting and lifting up. We do always have to make sure we keep people safe. There are the right ways of doing it. Then there are ways that are ineffective. Stop-and-frisk was found to be unconstitutional. In part, because it was ineffective. It did not do what it needed to do. I believe in community policing. In fact, violent crime is one-half of what it was in 1991. Property crime is down 40 percent. We just don't want to see it creep back up. We've had 25 years of very good cooperation. There were some problems. Some unintended consequences. Too many young African-American and Latino men ended up in jail for nonviolent offenses. It's just a fact that if you're a young African-American man and you do the same thing as a young white man, you are more likely to be arrested, charged, convicted, and incarcerated. We've got to address the systemic racism in our criminal justice system. We cannot just say law and order. We have to come forward with a plan that is going to divert people from the criminal justice system. Deal with mandatory minimum sentences, which have put too many people away for too long for doing too little. We need to have more second chance programs. I'm glad that we're ending private prisons in the federal system. I want to see them ended in the state system. You shouldn't have a profit motivation to fill prison cells with young Americans. Here are some positive ways we can work on this. I believe strongly that commonsense gun safety measures would assist us. Right now—and this is something Donald has supported, along with the gun lobby—right now, we've got too many military- style weapons on the streets. This is something Donald has supported, along with the gun lobby. In a lot of places, our police are outgunned. We need comprehensive background checks. We need to keep guns out of the hands of those who will do harm. We finally need to pass a prohibition on anyone who's on the terrorist watch list from being able to buy a gun in our country. If you're too dangerous to fly, you are too dangerous to buy a gun. There are things we can do. We ought to do it in a bipartisan way. "
+    ],
+    "schemes": {
+        "TRUMP": [
+            "Practical reasoning",
+            "Argument from verbal classification",
+            "Argument from example",
+            "Argument from fear appeal",
+            "Argument from bias",
+            "Argument from consequences",
+            "Argument from analogy"
+        ],
+        "HOLT": [
+            "Argument from consequences"
+        ],
+        "CLINTON": [
+            "Practical reasoning",
+            "Pragmatic argument from alternatives",
+            "Argument from verbal classification",
+            "Argument from sign",
+            "Argument from rules",
+            "Practical reasoning from analogy",
+            "Argument from example",
+            "Argument from cause to effect",
+            "Argument from alternatives",
+            "Argument from consequences"
+        ]
+    }
+}

@@ -1,0 +1,191 @@
+[
+    {
+        "premises": [
+            "Today is my granddaughter 's second birthday"
+        ],
+        "claim": "CLINTON thinks about this a lot",
+        "scheme_text": "Default Inference",
+        "timestamp": "2016-11-03 17:09:10",
+        "answer": "Default Inference",
+        "correct": true
+    },
+    {
+        "premises": [
+            "most of the new jobs will come from small business"
+        ],
+        "claim": "jobs in infrastructure , in advanced manufacturing , innovation and technology , clean , renewable energy , and small business",
+        "scheme_text": "Argument from popular practice",
+        "timestamp": "2016-11-03 17:09:13",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "If you help create the profits , you should be able to share in them , not just the executives at the top"
+        ],
+        "claim": "CLINTON also wants to see more companies do profit-sharing",
+        "scheme_text": "Argument from values",
+        "timestamp": "2016-11-03 17:09:17",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON 's heard from so many of you about the difficult choices you face and the stresses that you 're under"
+        ],
+        "claim": "CLINTON wants us to do more to support people who are struggling to balance family and work",
+        "scheme_text": "Argument from popular opinion",
+        "timestamp": "2016-11-03 17:09:18",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "They 're going to Mexico",
+            "They 're going to many other countries"
+        ],
+        "claim": "Our jobs are fleeing the country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:27",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You look at what China is doing to our country in terms of making our product",
+            "They 're devaluing their currency"
+        ],
+        "claim": "They 're going to many other countries",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-03 17:09:28",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there 's nobody in our government to fight them",
+            "we have a very good fight",
+            "we have a winning fight"
+        ],
+        "claim": "They 're devaluing their currency",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-03 17:09:29",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "When you look at what 's happening in Mexico , a friend of mine who builds plants said it 's the eighth wonder of the world"
+        ],
+        "claim": "we 're losing our good jobs , so many of them",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-03 17:09:32",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Thousands of jobs leaving Michigan , leaving Ohio"
+        ],
+        "claim": "we 're losing our good jobs , so many of them",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:32",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "They 're building some of the biggest plants anywhere in the world , some of the most sophisticated , some of the best plants"
+        ],
+        "claim": "When you look at what 's happening in Mexico , a friend of mine who builds plants said it 's the eighth wonder of the world",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-03 17:09:33",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "With the United States , as he said , not so much"
+        ],
+        "claim": "So Ford is leaving",
+        "scheme_text": "Default Inference",
+        "timestamp": "2016-11-03 17:09:35",
+        "answer": "Default Inference",
+        "correct": true
+    },
+    {
+        "premises": [
+            "You see that , their small car division leaving"
+        ],
+        "claim": "So Ford is leaving",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:35",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "So Ford is leaving"
+        ],
+        "claim": "Thousands of jobs leaving Michigan , leaving Ohio",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:37",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "All you have to do is take a look at Carrier air conditioning in Indianapolis",
+            "They left—fired 1,400 people",
+            "They 're going to Mexico",
+            "So many hundreds and hundreds of companies are doing this"
+        ],
+        "claim": "We have to stop our companies from leaving the United States and , with it , firing all of their people",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:41",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "it would be the most extreme version , the biggest tax cuts for the top percent of the people in this country than we 've ever had"
+        ],
+        "claim": "the kind of plan that TRUMP has put forth would be trickle-down economics all over again",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-03 17:09:53",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we come at it from somewhat different perspectives"
+        ],
+        "claim": "We just have a different view about what 's best for growing the economy , how we make investments that will actually produce jobs and rising incomes",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-03 17:09:54",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP was very fortunate in TRUMP's life , and that 's all to TRUMP's benefit",
+            "TRUMP really believes that the more you help wealthy people , the better off we 'll be and that everything will work out from there",
+            "CLINTON doesn't buy that"
+        ],
+        "claim": "we come at it from somewhat different perspectives",
+        "scheme_text": "Argument from bias",
+        "timestamp": "2016-11-03 17:09:56",
+        "answer": "Circumstantial ad hominem",
+        "correct": false
+    },
+    {
+        "premises": [
+            "He started his business with $ 14 million , borrowed from his father"
+        ],
+        "claim": "TRUMP was very fortunate in TRUMP's life , and that 's all to TRUMP's benefit",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:57",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    }
+]

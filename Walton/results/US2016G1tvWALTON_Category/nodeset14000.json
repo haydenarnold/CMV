@@ -1,0 +1,28 @@
+[
+    {
+        "premises": [
+            "it's inappropriate"
+        ],
+        "claim": "TRUMP just can't say anything extremely rough to CLINTON and to her family",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-12-21 18:20:08",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it's not nice"
+        ],
+        "claim": "TRUMP just can't say anything extremely rough to CLINTON and to her family",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-12-21 18:20:08",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": true,
+        "scheme_correct": false
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "premises": [
+            "we 've created a movement"
+        ],
+        "claim": "CLINTON and others , politicians , should have been doing this for years , not right now",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:33:15",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there are thousands of these companies"
+        ],
+        "claim": "the companies are leaving in bigger numbers than ever",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-09 15:33:23",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "tax policies took their eyes off of Wall Street"
+        ],
+        "claim": "tax policies created a perfect storm",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:33:35",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "tax policies failed to invest in the middle class"
+        ],
+        "claim": "tax policies created a perfect storm",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:33:35",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "tax policies slashed taxes on the wealthy"
+        ],
+        "claim": "tax policies created a perfect storm",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:33:35",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "tax policies created a perfect storm"
+        ],
+        "claim": "the Great Recession was in large part because of tax policies",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:33:36",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "housing did collapse"
+        ],
+        "claim": "TRUMP was one of the people who rooted for the housing crisis",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:33:37",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we can deploy a half a billion more solar panels"
+        ],
+        "claim": "we can have enough clean energy to power every home",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:33:53",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we can build a new modern electric grid"
+        ],
+        "claim": "we can have enough clean energy to power every home",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:33:53",
+        "answer": "Practical reasoning",
+        "correct": false
+    },
+    {
+        "premises": [
+            "that 's a lot of jobs"
+        ],
+        "claim": "we can build a new modern electric grid",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:33:53",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "that 's a lot of new economic activity"
+        ],
+        "claim": "we can build a new modern electric grid",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:33:53",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we 're putting a lot of people out of work"
+        ],
+        "claim": "our energy policies are a disaster",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:34:00",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "our country is losing so much in terms of energy"
+        ],
+        "claim": "our energy policies are a disaster",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:34:00",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "our country is losing so much in terms of paying off our debt"
+        ],
+        "claim": "our energy policies are a disaster",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:34:00",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "they 're not doing it"
+        ],
+        "claim": "we have to do a much better job at giving companies incentives to build new companies or to expand",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:34:06",
+        "answer": "Practical reasoning",
+        "correct": false
+    },
+    {
+        "premises": [
+            "all you have to do is look at Michigan and look at Ohio and look at all of these places where so many of their jobs and their companies are just leaving"
+        ],
+        "claim": "they 're not doing it",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:34:06",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON thinks a lot about what worked and how we can make it work again"
+        ],
+        "claim": "CLINTON has thought about bringing back jobs quite a bit",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:34:13",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "incomes went up for everybody"
+        ],
+        "claim": "Bill Clinton did a pretty good job in the 1990s",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:34:14",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "manufacturing jobs went up also in the 1990s , if we 're actually going to look at the facts"
+        ],
+        "claim": "Bill Clinton did a pretty good job in the 1990s",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-09 15:34:14",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON thinks a lot about million new jobs"
+        ],
+        "claim": "CLINTON thinks a lot about what worked and how we can make it work again",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:34:15",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON thinks a lot about a balanced budget"
+        ],
+        "claim": "CLINTON thinks a lot about what worked and how we can make it work again",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:34:15",
+        "answer": "Argument from example",
+        "correct": true
+    }
+]

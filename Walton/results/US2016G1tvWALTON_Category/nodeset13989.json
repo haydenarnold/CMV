@@ -1,0 +1,259 @@
+[
+    {
+        "premises": [
+            "implicit bias is a problem for everyone, not just police",
+            "too many of us in our great country jump to conclusions about each other"
+        ],
+        "claim": "we need all of us to be asking hard questions about, you know, why am I feeling this way",
+        "scheme": "Argument from bias",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:00",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from values",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "implicit bias in policing can have literally fatal consequences"
+        ],
+        "claim": "in CLINTON's first budget, we would put money into that budget to help us deal with implicit bias by retraining a lot of our police officers",
+        "scheme": "Pragmatic argument from alternatives",
+        "category": "Practical reasoning",
+        "timestamp": "2016-12-21 18:06:01",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "the police want support, they want more training, they want more assistance",
+            "the federal government could be in a position where we would offer and provide that"
+        ],
+        "claim": "in CLINTON's first budget, we would put money into that budget to help us deal with implicit bias by retraining a lot of our police officers",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-12-21 18:06:01",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "now police are having to handle a lot of really difficult mental health problems on the street"
+        ],
+        "claim": "mental health is one of the biggest concerns",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-12-21 18:06:03",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "the police got a lot of concerns",
+            "CLINTON met with a group of very distinguished, experienced police chiefs a few weeks ago"
+        ],
+        "claim": "the police want support, they want more training, they want more assistance",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:04",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": true,
+        "scheme_correct": true
+    },
+    {
+        "premises": [
+            "NRA is protecting the Second Amendment",
+            "NRA are very, very good people"
+        ],
+        "claim": "TRUMP is very proud of the endorsement of the NRA",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-12-21 18:06:11",
+        "category_answer": "Source-based arguments",
+        "scheme_answer": "Argument from position to know",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "in New York City, stop-and-frisk, we had 2,200 murders, and stop-and-frisk brought it down to 500 murders"
+        ],
+        "claim": "TRUMP is talking about taking guns away from gangs and people that use them",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-12-21 18:06:16",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "five hundred murders is a lot of murders"
+        ],
+        "claim": "It's hard to believe, 500 is like supposed to be good",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-12-21 18:06:18",
+        "category_answer": "Default Category",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "in New York City, stop-and-frisk, we had 2,200 murders, and stop-and-frisk brought it down to 500 murders"
+        ],
+        "claim": "stop-and- frisk had a tremendous impact on the safety of New York City",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-12-21 18:06:20",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "under the current mayor, crime has not continued to drop, including murders"
+        ],
+        "claim": "CLINTON is wrong",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-12-21 18:06:29",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it has worked"
+        ],
+        "claim": "CLINTON gives credit across the board going back two mayors, two police chiefs",
+        "scheme": "Argument from consequences",
+        "category": "Practical reasoning",
+        "timestamp": "2016-12-21 18:06:34",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "one murder is too many"
+        ],
+        "claim": "it is important that we learn about what has been effective",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-12-21 18:06:37",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from values",
+        "category_correct": true,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "it is important that we learn about what has been effective",
+            "we should not go to things that sound good that really did not have the kind of impact that we would want"
+        ],
+        "claim": "we need to do a better job of working, again, with the communities, faith communities, business communities, as well as the police to try to deal with this problem",
+        "scheme": "Argument from popular practice",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:39",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from consequences",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "no one disagrees with keeping neighborhoods safe",
+            "no one should disagree about respecting the rights of young men who live in those neighborhoods"
+        ],
+        "claim": "we need to do a better job of working, again, with the communities, faith communities, business communities, as well as the police to try to deal with this problem",
+        "scheme": "Argument from popular opinion",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:39",
+        "category_answer": "Practical reasoning",
+        "scheme_answer": "Argument from values",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "after the election, poiticians said, see ya later, I'll see you in four years",
+            "politicians talk good around election time, like right now"
+        ],
+        "claim": "the African-American community has been let down by our politicians",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-12-21 18:06:45",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "African-American within the inner cities has been so badly treated"
+        ],
+        "claim": "the African-American community has been let down by our politicians",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-12-21 18:06:45",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "African-American community has been abused and used in order to get votes by Democrat politicians"
+        ],
+        "claim": "the African-American community has been let down by our politicians",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-12-21 18:06:45",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "you look at the inner cities",
+            "TRUMP just left Detroit, TRUMP just left Philadelphia, and TRUMP has been all over the place",
+            "they are very, very upset with what their politicians have told them and what their politicians have done",
+            "TRUMP has met some of the greatest people I'll ever meet within these communities"
+        ],
+        "claim": "the African-American community has been let down by our politicians",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:45",
+        "category_answer": "Arguments applying rules to case",
+        "scheme_answer": "Argument from cause to effect",
+        "category_correct": false,
+        "scheme_correct": false
+    },
+    {
+        "premises": [
+            "that's what it is"
+        ],
+        "claim": "African-American community has been abused and used in order to get votes by Democrat politicians",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-12-21 18:06:47",
+        "category_answer": "Discovery arguments",
+        "scheme_answer": "Default Inference",
+        "category_correct": false,
+        "scheme_correct": false
+    }
+]

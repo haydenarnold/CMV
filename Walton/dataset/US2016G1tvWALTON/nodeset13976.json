@@ -1,0 +1,521 @@
+{
+    "nodes": [
+        {
+            "nodeID": "256082",
+            "text": "CLINTON : I have a different experience",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:54"
+        },
+        {
+            "nodeID": "256084",
+            "text": "CLINTON has a different experience",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:54"
+        },
+        {
+            "nodeID": "256085",
+            "text": "M: CLINTON : I have a different experience",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:54"
+        },
+        {
+            "nodeID": "256086",
+            "text": "CLINTON : My father was a small-businessman",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:54"
+        },
+        {
+            "nodeID": "256088",
+            "text": "CLINTON's father was a small-businessman",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256089",
+            "text": "M: CLINTON : My father was a small-businessman",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256091",
+            "text": "CLINTON : He worked really hard",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256093",
+            "text": "CLINTON's father worked really hard",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256094",
+            "text": "M: CLINTON : He worked really hard",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256096",
+            "text": "M: CLINTON : He printed drapery fabrics on long tables",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:55"
+        },
+        {
+            "nodeID": "256097",
+            "text": "M: CLINTON : where he pulled out those fabrics",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256098",
+            "text": "M: CLINTON : he went down with a silkscreen",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256099",
+            "text": "dump",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256100",
+            "text": "CLINTON : He printed drapery fabrics on long tables, where he pulled out those fabrics and he went down with a silkscreen and dumped the paint in and took the squeegee and kept going",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256102",
+            "text": "CLINTON's father printed drapery fabrics on long tables, where he pulled out those fabrics and he went down with a silkscreen and dumped the paint in and took the squeegee and kept going",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256103",
+            "text": "M: CLINTON : He printed drapery fabrics on long tables, where he pulled out those fabrics and he went down with a silkscreen and dumped the paint in and took the squeegee and kept going",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:56"
+        },
+        {
+            "nodeID": "256107",
+            "text": "M: CLINTON : what I believe is the more we can do for the middle class, the more we can invest in you, your education, your skills, your future, the better we will be off and the better we'll grow",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256108",
+            "text": "CLINTON : what I believe is the more we can do for the middle class, the more we can invest in you, your education, your skills, your future",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256110",
+            "text": "what CLINTON believes is the more we can do for the middle class, the more we can invest in people, their education, their skills, their future",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256111",
+            "text": "M: CLINTON : what I believe is the more we can do for the middle class, the more we can invest in you, your education, your skills, your future",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256112",
+            "text": "CLINTON : the better we will be off and the better we'll grow",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256114",
+            "text": "the better we will be off and the better we'll grow",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:57"
+        },
+        {
+            "nodeID": "256115",
+            "text": "M: CLINTON : the better we will be off and the better we'll grow",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:58"
+        },
+        {
+            "nodeID": "256116",
+            "text": "CLINTON : That's the kind of economy I want us to see again",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:58"
+        },
+        {
+            "nodeID": "256118",
+            "text": "that's the kind of economy CLINTON wants to see again",
+            "type": "I",
+            "timestamp": "2016-12-22 13:05:58"
+        },
+        {
+            "nodeID": "256119",
+            "text": "M: CLINTON : That's the kind of economy I want us to see again",
+            "type": "L",
+            "timestamp": "2016-12-22 13:05:58"
+        },
+        {
+            "nodeID": "355743",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:29"
+        },
+        {
+            "nodeID": "355744",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:29"
+        },
+        {
+            "nodeID": "355745",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355746",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355747",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355748",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355749",
+            "text": "Argument from verbal classification",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:39:30",
+            "scheme": "VerbalClassification",
+            "schemeID": "31"
+        },
+        {
+            "nodeID": "355750",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355751",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:30"
+        },
+        {
+            "nodeID": "355752",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355753",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355754",
+            "text": "Asserting",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355755",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355756",
+            "text": "Practical reasoning",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:39:31",
+            "scheme": "PracticalReasoning",
+            "schemeID": "28"
+        },
+        {
+            "nodeID": "355757",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355758",
+            "text": "Default Inference",
+            "type": "RA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355759",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:31"
+        },
+        {
+            "nodeID": "355760",
+            "text": "Arguing",
+            "type": "YA",
+            "timestamp": "2018-09-27 22:39:32"
+        },
+        {
+            "nodeID": "355761",
+            "text": "Default Transition",
+            "type": "TA",
+            "timestamp": "2018-09-27 22:39:32"
+        }
+    ],
+    "edges": [
+        {
+            "edgeID": "448475",
+            "fromID": "355743",
+            "toID": "256084",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448476",
+            "fromID": "256082",
+            "toID": "355743",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448477",
+            "fromID": "355744",
+            "toID": "256088",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448478",
+            "fromID": "256086",
+            "toID": "355744",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448479",
+            "fromID": "256082",
+            "toID": "355745",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448480",
+            "fromID": "355745",
+            "toID": "256086",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448481",
+            "fromID": "355746",
+            "toID": "256093",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448482",
+            "fromID": "256091",
+            "toID": "355746",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448483",
+            "fromID": "256086",
+            "toID": "355747",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448484",
+            "fromID": "355747",
+            "toID": "256091",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448485",
+            "fromID": "355748",
+            "toID": "256102",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448486",
+            "fromID": "256100",
+            "toID": "355748",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448487",
+            "fromID": "256102",
+            "toID": "355749",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448488",
+            "fromID": "355749",
+            "toID": "256093",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448489",
+            "fromID": "256091",
+            "toID": "355750",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448490",
+            "fromID": "355750",
+            "toID": "256100",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448491",
+            "fromID": "355750",
+            "toID": "355751",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448492",
+            "fromID": "355751",
+            "toID": "355749",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448493",
+            "fromID": "355752",
+            "toID": "256110",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448494",
+            "fromID": "256108",
+            "toID": "355752",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448495",
+            "fromID": "355753",
+            "toID": "256114",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448496",
+            "fromID": "256112",
+            "toID": "355753",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448497",
+            "fromID": "355754",
+            "toID": "256118",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448498",
+            "fromID": "256116",
+            "toID": "355754",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448499",
+            "fromID": "256108",
+            "toID": "355755",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448500",
+            "fromID": "355755",
+            "toID": "256112",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448501",
+            "fromID": "256114",
+            "toID": "355756",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448502",
+            "fromID": "355756",
+            "toID": "256110",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448503",
+            "fromID": "355755",
+            "toID": "355757",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448504",
+            "fromID": "355757",
+            "toID": "355756",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448505",
+            "fromID": "256093",
+            "toID": "355758",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448506",
+            "fromID": "355758",
+            "toID": "256110",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448507",
+            "fromID": "256091",
+            "toID": "355759",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448508",
+            "fromID": "355759",
+            "toID": "256108",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448509",
+            "fromID": "355759",
+            "toID": "355760",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448510",
+            "fromID": "355760",
+            "toID": "355758",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448511",
+            "fromID": "256088",
+            "toID": "355758",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448512",
+            "fromID": "256086",
+            "toID": "355759",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448513",
+            "fromID": "256112",
+            "toID": "355761",
+            "formEdgeID": null
+        },
+        {
+            "edgeID": "448514",
+            "fromID": "355761",
+            "toID": "256116",
+            "formEdgeID": null
+        }
+    ],
+    "locutions": []
+}

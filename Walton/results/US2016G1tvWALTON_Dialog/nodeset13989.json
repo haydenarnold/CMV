@@ -1,0 +1,86 @@
+{
+    "dialogs": [
+        "TRUMP : No. ",
+        "CLINTON : No. ",
+        "TRUMP : I agree. You're wrong. ",
+        "CLINTON : We've got to do everything possible to improve policing, to go right at implicit bias. ",
+        "HOLT : Do you believe that police are implicitly biased against black people. ",
+        "CLINTON : Implicit bias is a problem for everyone, not just police. Too many of us in our great country jump to conclusions about each other. We need all of us to be asking hard questions about, you know, why am I feeling this way. When it comes to policing, since it can have literally fatal consequences. In my first budget, we would put money into that budget to help us deal with implicit bias by retraining a lot of our police officers. Met with a group of very distinguished, experienced police chiefs a few weeks ago. They admit it's an issue. They've got a lot of concerns. Mental health is one of the biggest concerns. Now police are having to handle a lot of really difficult mental health problems on the street. They want support, they want more training, they want more assistance. The federal government could be in a position where we would offer and provide that. ",
+        "HOLT : Mr. Trump. ",
+        "TRUMP : I'd like to respond to that. ",
+        "HOLT : Please. ",
+        "TRUMP : A lot of people even within my own party want to give certain rights to people on watch lists and no- fly lists. I agree with you. When a person is on a watch list or a no-fly list. These are very, very good people. They're protecting the Second Amendment. I have the endorsement of the NRA. I'm very proud of. We have to look very strongly at no-fly lists and watch lists. When people are on there, even if they shouldn't be on there, we'll help them, we'll help them legally, we'll help them get off. I tend to agree with that quite strongly. You were the one that brought up the words super-predator about young black youth. That's a term that I think was a—it's—it's been horribly met. You've apologized for it. It was a terrible thing to say. When it comes to stop-and-frisk, you know, you're talking about takes guns away. I'm talking about taking guns away from gangs and people that use them. I really don't think you disagree with me on this. Maybe there's a political reason why you can't say it. In New York City, stop-and-frisk, we had 2,200 murders, and stop-and-frisk brought it down to 500 murders. Five hundred murders is a lot of murders. It's hard to believe, 500 is like supposed to be good. We went from 2,200 to 500. It was continued on by Mayor Bloomberg. It was terminated by current mayor. Stop-and- frisk had a tremendous impact on the safety of New York City. Tremendous beyond belief. ",
+        "CLINTON : It has no impact. ",
+        "TRUMP : It really did. It had a very, very big impact. ",
+        "CLINTON : If we're going to talk about mayors, that under the current mayor, crime has continued to drop, including murders. ",
+        "TRUMP : Murders are up. ",
+        "CLINTON : I'm not. ",
+        "TRUMP : You check it. ",
+        "CLINTON : New York has done an excellent job. I give credit across the board going back two mayors, two police chiefs. It has worked. Other communities need to come together to do what will work. One murder is too many. It is important that we learn about what has been effective. Not go to things that sound good that really did not have the kind of impact that we would want. Who disagrees with keeping neighborhoods safe. No one should disagree about respecting the rights of young men who live in those neighborhoods. We need to do a better job of working, again, with the communities, faith communities, business communities, as well as the police to try to deal with this problem. ",
+        "HOLT : This conversation is about race. Mr. Trump, I have to ask you for five. ",
+        "TRUMP : I'd like to just respond, if I might. ",
+        "HOLT : Please—20 second. ",
+        "TRUMP : I'd just like to respond. ",
+        "HOLT : Please respond, then I've got a quick follow-up for you. ",
+        "TRUMP : I will. The African-American community has been let down by our politicians. They talk good around election time, like right now. After the election, they said, see ya later, I'll see you in four years. African-American community—because—look, the community within the inner cities has been so badly treated. They've been abused and used in order to get votes by Democrat politicians. That's what it is. They've controlled these communities for up to 100 years. ",
+        "HOLT : Mr. Trump, let me. ",
+        "CLINTON : Well, I—I do think. ",
+        "TRUMP : You look at the inner cities. Just left Detroit, and I just left Philadelphia, and I just—you know, you've seen me, I've been all over the place. You decided to stay home, and that's OK. I've been all over. I've met some of the greatest people I'll ever meet within these communities. They are very, very upset with what their politicians have told them and what their politicians have done. ",
+        "HOLT : Mr. Trump, I. ",
+        "CLINTON : Donald just criticized me for preparing for this debate. Yes, I did. You know what else I prepared for. I prepared to be president. That's a good thing. "
+    ],
+    "CLINTON": {
+        "Argument from example": {
+            "answer": true,
+            "reason": "In the statement, CLINTON mentions that 'It has worked' regarding the efforts of mayors and police chiefs over time in reducing crime to illustrate a general principle about effective crime prevention strategies. This follows the structure of an 'Argument from example'. The premise is that under current and past mayors and police chiefs, crime has decreased, and the claim is that effective methods should be recognized and adopted more broadly in other communities. The connection is made that if these individuals in New York City have led to success in crime reduction, then similar approaches may work elsewhere as well.",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        },
+        "Practical reasoning": {
+            "answer": true,
+            "reason": "CLINTON employs practical reasoning by outlining a goal of improving policing and addressing implicit bias, and she proposes specific actions, such as allocating budget for retraining police officers, as a means to achieve this goal.",
+            "ground": true
+        },
+        "Argument from cause to effect": {
+            "answer": true,
+            "reason": "CLINTON states that implicit bias is a problem and asserts that retraining police officers could help address it, indicating a relationship between the cause (retraining police officers) and effect (reducing implicit bias and improving policing outcomes). The structure of the argument aligns with a cause-and-effect format: retraining police will address a problem (implicit bias), leading to better policing outcomes. This satisfies the Argument from cause to effect structure, where the major premise is the effectiveness of retraining in addressing bias, the minor premise is the action of retraining police, and the conclusion is the implication that it will improve policing outcomes.",
+            "ground": false
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        }
+    },
+    "TRUMP": {
+        "Argument from example": {
+            "answer": true,
+            "reason": "In his statements, Trump uses the specific case of New York City's stop-and-frisk policy, detailing how it decreased murders from 2,200 to 500, as an example to support a broader conclusion about the effectiveness of stop-and-frisk in improving safety. Therefore, he adopts an Argument from example structure by drawing a general conclusion from this specific case, indicating that if stop-and-frisk was effective in New York, it could similarly be effective in other communities as well by preventing crime overall.",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": true,
+            "reason": "TRUMP suggests that because the African-American community has been poorly treated by politicians in their own party, it leads to the conclusion that they are disillusioned and upset, which corresponds to the argument structure of cause (politicians not serving them) leading to effect (disillusionment).",
+            "ground": true
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        }
+    }
+}

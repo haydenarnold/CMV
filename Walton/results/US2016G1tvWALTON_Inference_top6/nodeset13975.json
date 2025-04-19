@@ -1,0 +1,239 @@
+[
+    {
+        "premises": [
+            "we have to build an economy that works for everyone , not just those at the top"
+        ],
+        "claim": "we need new jobs , good jobs , with rising incomes",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:11",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we need new jobs , good jobs , with rising incomes"
+        ],
+        "claim": "CLINTON wants us to invest in you",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:12",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON wants us to invest in you"
+        ],
+        "claim": "jobs in infrastructure , in advanced manufacturing , innovation and technology , clean , renewable energy , and small business",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:13",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON wants us to invest in your future"
+        ],
+        "claim": "jobs in infrastructure , in advanced manufacturing , innovation and technology , clean , renewable energy , and small business",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:13",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we need new jobs , good jobs , with rising incomes"
+        ],
+        "claim": "CLINTON wants us to invest in your future",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:13",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "We also have to make the economy fairer"
+        ],
+        "claim": "That starts with raising the national minimum wage and also guarantee , finally , equal pay for women 's work",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:16",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "We also have to make the economy fairer"
+        ],
+        "claim": "CLINTON also wants to see more companies do profit-sharing",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:17",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON wants us to do more to support people who are struggling to balance family and work"
+        ],
+        "claim": "let 's have paid family leave , earned sick days",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:19",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "CLINTON wants us to do more to support people who are struggling to balance family and work"
+        ],
+        "claim": "Let 's be sure we have affordable child care and debt-free college",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:19",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "They 're going to Mexico",
+            "They 're going to many other countries"
+        ],
+        "claim": "Our jobs are fleeing the country",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:27",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You look at what China is doing to our country in terms of making our product",
+            "They 're devaluing their currency"
+        ],
+        "claim": "They 're going to many other countries",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-03 17:09:28",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there 's nobody in our government to fight them",
+            "we have a very good fight",
+            "we have a winning fight"
+        ],
+        "claim": "They 're devaluing their currency",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-03 17:09:29",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "When you look at what 's happening in Mexico , a friend of mine who builds plants said it 's the eighth wonder of the world"
+        ],
+        "claim": "we 're losing our good jobs , so many of them",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-03 17:09:32",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Thousands of jobs leaving Michigan , leaving Ohio"
+        ],
+        "claim": "we 're losing our good jobs , so many of them",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:32",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "They 're building some of the biggest plants anywhere in the world , some of the most sophisticated , some of the best plants"
+        ],
+        "claim": "When you look at what 's happening in Mexico , a friend of mine who builds plants said it 's the eighth wonder of the world",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-03 17:09:33",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "You see that , their small car division leaving"
+        ],
+        "claim": "So Ford is leaving",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:35",
+        "answer": "Argument from sign",
+        "correct": false
+    },
+    {
+        "premises": [
+            "So Ford is leaving"
+        ],
+        "claim": "Thousands of jobs leaving Michigan , leaving Ohio",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:37",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "All you have to do is take a look at Carrier air conditioning in Indianapolis",
+            "They left—fired 1,400 people",
+            "They 're going to Mexico",
+            "So many hundreds and hundreds of companies are doing this"
+        ],
+        "claim": "We have to stop our companies from leaving the United States and , with it , firing all of their people",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:41",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "That 's going to be a job creator like we have n't seen since Ronald Reagan"
+        ],
+        "claim": "Under TRUMP's plan , TRUMP 'll be reducing taxes tremendously , from 35 percent to 15 percent for companies , small and big businesses",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:44",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we are 5 percent of the world 's population ; we have to trade with the other 95 percent"
+        ],
+        "claim": "we need to have smart , fair trade deals",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-03 17:09:52",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "it would be the most extreme version , the biggest tax cuts for the top percent of the people in this country than we 've ever had"
+        ],
+        "claim": "the kind of plan that TRUMP has put forth would be trickle-down economics all over again",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-03 17:09:53",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "we come at it from somewhat different perspectives"
+        ],
+        "claim": "We just have a different view about what 's best for growing the economy , how we make investments that will actually produce jobs and rising incomes",
+        "scheme_text": "Argument from verbal classification",
+        "timestamp": "2016-11-03 17:09:54",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "He started his business with $ 14 million , borrowed from his father"
+        ],
+        "claim": "TRUMP was very fortunate in TRUMP's life , and that 's all to TRUMP's benefit",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-03 17:09:57",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    }
+]

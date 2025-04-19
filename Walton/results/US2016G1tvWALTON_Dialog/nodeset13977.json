@@ -1,0 +1,63 @@
+{
+    "dialogs": [
+        "TRUMP : We have to renegotiate our trade deals. ",
+        "HOLT : You've talked about creating 25 million jobs. You've promised to bring back millions of jobs for Americans. How are you going to bring back the industries that have left this country for cheaper labor overseas?. How, specifically, are you going to tell American manufacturers that you have to come back?. ",
+        "TRUMP : My father gave me a very small loan in 1975. I built it into a company that's worth many, many billions of dollars, with some of the greatest assets in the world. I say that only because that's the kind of thinking that our country needs. Our country's in deep trouble. We don't know what we're doing when it comes to devaluations and all of these countries all over the world, especially China. The best ever at it. What they're doing to us is a very, very sad thing. We have to do that. They're the best. They're taking our jobs. They're giving incentives. They're doing things that, frankly, we don't do. Let me give you the example of Mexico. They have a VAT tax. We're on a different system. When we sell into Mexico, there's a tax. Automatic, 16 percent, approximately. When they sell into us, there's no tax. It's a defective agreement. It's been defective for a long time, many years, but the politicians haven't done anything about it. In all fairness to Secretary Clinton, when she started talking about this, it was really very recently. She's been doing this for 30 years. Why hasn't she made the agreements better?. ",
+        "CLINTON : The NAFTA agreement is defective. ",
+        "TRUMP : Just because of the tax and many other reasons. "
+    ],
+    "CLINTON": {
+        "Argument from example": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": false,
+            "reason": "",
+            "ground": true
+        },
+        "Argument from sign": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        }
+    },
+    "TRUMP": {
+        "Argument from example": {
+            "answer": true,
+            "reason": "TRUMP presents a specific case about Mexico having a VAT tax which creates an unfair trade situation. This premise leads to a general conclusion about the nature of trade agreements and their impact, suggesting that if a country has such tax advantages, it results in defective agreements, thus inferring that generally, if any country has a VAT tax in trade with the US, it will create an unfair advantage, leading to job loss and a trade imbalance. This follows the argument from example structure where the specific situation of Mexico leads to a general claim about trade agreements with countries that operate under such tax systems.",
+            "ground": true
+        },
+        "Argument from consequences": {
+            "answer": false,
+            "reason": "",
+            "ground": false
+        },
+        "Practical reasoning": {
+            "answer": true,
+            "reason": "TRUMP expresses a goal of renegotiating trade deals to bring back jobs. He identifies that carrying out this action is necessary to address the issues with current trade agreements, leading to the conclusion that he ought to renegotiate trade deals to achieve his goal of job creation.",
+            "ground": false
+        },
+        "Argument from cause to effect": {
+            "answer": true,
+            "reason": "TRUMP states that the current trade deal structure (A) causes negative effects like job loss (B). He argues that renegotiating trade deals is necessary to improve the situation (from A to B). This follows the Argument from cause to effect format: if we renegotiate trade deals, then jobs will be brought back, since the current deals are causing job losses. The premise is that the current trade agreements are defective and causing problems, leading to the conclusion that we need to renegotiate them to resolve these issues and bring back jobs. Specifically, the pair could be: Premise: 'Current trade agreements (like NAFTA) are defective and cause job losses.' Claim: 'Renegotiating trade agreements will bring back jobs.'",
+            "ground": true
+        },
+        "Argument from sign": {
+            "answer": true,
+            "reason": "In the dialog, TRUMP implies that the defective nature of trade agreements, specifically regarding the VAT tax when selling into Mexico, indicates a larger problem with how trade deals have been negotiated, showing a pattern where negative implications for American jobs follow from these trade conditions. The specific premise would be that the agreement with Mexico is defective, and the general premise would be that defective trade agreements lead to loss of jobs, so the conclusion is that America is losing jobs because of the defective agreement with Mexico.",
+            "ground": true
+        }
+    }
+}

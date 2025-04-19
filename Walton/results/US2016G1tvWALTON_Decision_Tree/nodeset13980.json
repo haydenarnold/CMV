@@ -1,0 +1,130 @@
+[
+    {
+        "premises": [
+            "CLINTON holds the same standards as she looks at all of these trade deals"
+        ],
+        "claim": "CLINTON voted against the biggest one, a multinational one known as CAFTA,",
+        "scheme": "Practical reasoning",
+        "timestamp": "2016-12-21 17:54:33",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "trade is a part of economy"
+        ],
+        "claim": "let's not assume that trade is the only challenge we have in the economy",
+        "scheme": "Argument from composition",
+        "timestamp": "2016-12-21 17:54:34",
+        "scheme_answer": "Argument from ignorance",
+        "scheme_correct": false,
+        "iteration": 9
+    },
+    {
+        "premises": [
+            "when CLINTON was secretary of state, we actually increased American exports globally 30 percent",
+            "we increased them to China 50 percent"
+        ],
+        "claim": "CLINTON knows how to really work to get new jobs and to get exports that helped to create more new jobs",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-21 17:54:37",
+        "scheme_answer": "Argument from commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "CLINTON has been a senator",
+            "CLINTON has been a secretary of state"
+        ],
+        "claim": "CLINTON has done a lot",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-21 17:54:42",
+        "scheme_answer": "Argument from gradualism",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "you go to New England, you go to Ohio, Pennsylvania, you go anywhere you want, Secretary Clinton, and you will see devastation where manufacture is down 30, 40, sometimes 50 percent"
+        ],
+        "claim": "NAFTA is the worst trade deal maybe ever signed anywhere, but certainly ever signed in this country",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-21 17:54:46",
+        "scheme_answer": "Argument from inconsistent commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    },
+    {
+        "premises": [
+            "CLINTON heard what TRUMP was saying, how bad Trans-Pacific Partnership is",
+            "CLINTON was totally in favor of Trans-Pacific Partnership",
+            "now CLINTON wants to approve Trans-Pacific Partnership"
+        ],
+        "claim": "CLINTON can't win that debate",
+        "scheme": "Argument from gradualism",
+        "timestamp": "2016-12-21 17:54:48",
+        "scheme_answer": "Circumstantial ad hominem",
+        "scheme_correct": false,
+        "iteration": 7
+    },
+    {
+        "premises": [
+            "CLINTON was against Trans-Pacific Partnership once it was finally negotiated and the terms were laid out"
+        ],
+        "claim": "that is just not accurate",
+        "scheme": "Argument from sign",
+        "timestamp": "2016-12-21 17:54:52",
+        "scheme_answer": "Pragmatic inconsistency",
+        "scheme_correct": false,
+        "iteration": 7
+    },
+    {
+        "premises": [
+            "CLINTON concluded it wasn't",
+            "the facts are—CLINTON did say she hoped it would be a good deal",
+            "CLINTON wrote about that in her book before TRUMP even announced"
+        ],
+        "claim": "that is not the facts",
+        "scheme": "Argument from oppositions",
+        "timestamp": "2016-12-21 17:54:58",
+        "scheme_answer": "Pull slippery slope argument",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "OBAMA is pushing Trans-Pacific Partnership"
+        ],
+        "claim": "this is President OBAMAa's fault",
+        "scheme": "Generic ad hominem",
+        "timestamp": "2016-12-21 17:55:00",
+        "scheme_answer": "Argumentation from interaction of act and person",
+        "scheme_correct": false,
+        "iteration": 3
+    },
+    {
+        "premises": [
+            "it's important to look at what we need to do to get the economy going again",
+            "there are different views about what's good for our country, our economy, and our leadership in the world"
+        ],
+        "claim": "we need new jobs with rising incomes, investments, not in more tax cuts that would add $5 trillion to the debt",
+        "scheme": "Argument from values",
+        "timestamp": "2016-12-21 17:55:04",
+        "scheme_answer": "Argument from need for help",
+        "scheme_correct": false,
+        "iteration": 6
+    },
+    {
+        "premises": [
+            "CLINTON has written a book about it, it's called \"Stronger Together.\""
+        ],
+        "claim": "CLINTON does have a plan",
+        "scheme": "Ethotic argument",
+        "timestamp": "2016-12-21 17:55:06",
+        "scheme_answer": "Argument from commitment",
+        "scheme_correct": false,
+        "iteration": 4
+    }
+]

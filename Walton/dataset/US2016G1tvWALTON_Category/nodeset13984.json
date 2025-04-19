@@ -1,0 +1,371 @@
+[
+    {
+        "premises": [
+            "TRUMP has a tremendous income"
+        ],
+        "claim": "TRUMP has a great company",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-01 15:06:40"
+    },
+    {
+        "premises": [
+            "there may be a couple of reasons why TRUMP won't release his tax returns"
+        ],
+        "claim": "TRUMP won't release his tax returns because of X",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:55:59"
+    },
+    {
+        "premises": [
+            "we have been told through investigative reporting that he owes about $ 650 million to Wall Street and foreign banks"
+        ],
+        "claim": "maybe TRUMP is not as rich as he says he is",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 15:56:00"
+    },
+    {
+        "premises": [
+            "the only years that anybody 's ever seen were a couple of years when he had to turn them over to state authorities when he was trying to get a casino license"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:01"
+    },
+    {
+        "premises": [
+            "they showed he did n't pay any federal income tax"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:01"
+    },
+    {
+        "premises": [
+            "we have been told through investigative reporting that he owes about $ 650 million to Wall Street and foreign banks"
+        ],
+        "claim": "maybe TRUMP doesn't want the American people and all people watching tonight , to know that he 's paid nothing in federal taxes",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 15:56:01"
+    },
+    {
+        "premises": [
+            "it must be something really important , even terrible , that he 's trying to hide"
+        ],
+        "claim": "probably TRUMP is not all that enthusiastic about having the rest of our country see what the real reasons are",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:04"
+    },
+    {
+        "premises": [
+            "the financial disclosure statements don't give the tax rate"
+        ],
+        "claim": "probably TRUMP is not all that enthusiastic about having the rest of our country see what the real reasons are",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:04"
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "CLINTON has no reason to believe that TRUMP is ever going to release his tax returns",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:07"
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "were TRUMP ever to get near the White House, those conflicts would be X",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:10"
+    },
+    {
+        "premises": [
+            "there's something TRUMP is hiding"
+        ],
+        "claim": "TRUMP owes money to X",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:10"
+    },
+    {
+        "premises": [
+            "TRUMP owes the audience the answers to that questions"
+        ],
+        "claim": "TRUMP should provide the answers to that questions",
+        "scheme": "Argument from values",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 15:56:11"
+    },
+    {
+        "premises": [
+            "that was done purposely"
+        ],
+        "claim": "it was more than a mistake to use private e-mail",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:17"
+    },
+    {
+        "premises": [
+            "that was done purposely"
+        ],
+        "claim": "that was not a mistake",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:19"
+    },
+    {
+        "premises": [
+            "CLINTON has her staff taking the Fifth Amendment, so they 're not prosecuted"
+        ],
+        "claim": "it 's disgraceful",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:21"
+    },
+    {
+        "premises": [
+            "CLINTON has the man that set up the illegal server taking the Fifth Amendment"
+        ],
+        "claim": "it 's disgraceful",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:21"
+    },
+    {
+        "premises": [
+            "CLINTON learns a lot from financial disclosure"
+        ],
+        "claim": "CLINTON should go down and take a look at financial disclosure",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 15:56:27"
+    },
+    {
+        "premises": [
+            "$ 650 is really not a lot of money"
+        ],
+        "claim": "TRUMP is extremely underleveraged",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 15:56:27"
+    },
+    {
+        "premises": [
+            "in the same report they said that the buildings are worth $ 3.9 billion"
+        ],
+        "claim": "TRUMP is extremely underleveraged",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 15:56:27"
+    },
+    {
+        "premises": [
+            "a lot of friends of mine that know my business say that $ 650 is not a lot of money"
+        ],
+        "claim": "$ 650 is really not a lot of money",
+        "scheme": "Argument from position to know",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:29"
+    },
+    {
+        "premises": [
+            "TRUMP has a great company"
+        ],
+        "claim": "TRUMP is very underleveraged",
+        "scheme": "Argument from sign",
+        "category": "Discovery arguments",
+        "timestamp": "2016-11-09 15:56:37"
+    },
+    {
+        "premises": [
+            "TRUMP says that because it's about time that this country had somebody running it that has an idea about money"
+        ],
+        "claim": "the reason TRUMP says that is not in a braggadocios way",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 15:56:39"
+    },
+    {
+        "premises": [
+            "we have $ 20 trillion in debt"
+        ],
+        "claim": "TRUMP says that because it's about time that this country had somebody running it that has an idea about money",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 15:56:39"
+    },
+    {
+        "premises": [
+            "our country 's a mess"
+        ],
+        "claim": "TRUMP says that because it's about time that this country had somebody running it that has an idea about money",
+        "scheme": "Default Inference",
+        "category": "Practical reasoning",
+        "timestamp": "2016-11-09 15:56:39"
+    },
+    {
+        "premises": [
+            "you land at LaGuardia , you land at Kennedy , you land at LAX , you land at Newark , and you come in from Dubai and Qatar and you see these incredible—you come in from China , you see these incredible airports"
+        ],
+        "claim": "our airports are like from a third world country",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:41"
+    },
+    {
+        "premises": [
+            "our airports are like from a third world country"
+        ],
+        "claim": "we've become a third world country",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:42"
+    },
+    {
+        "premises": [
+            "we've become a third world country"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:46"
+    },
+    {
+        "premises": [
+            "we haven't even started"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:46"
+    },
+    {
+        "premises": [
+            "we 've spent $ 6 trillion in the Middle East"
+        ],
+        "claim": "the worst of all things has happened",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:46"
+    },
+    {
+        "premises": [
+            "according to a report that I just saw"
+        ],
+        "claim": "we 've spent $ 6 trillion in the Middle East",
+        "scheme": "Default Inference",
+        "category": "Default Category",
+        "timestamp": "2016-11-09 15:56:49"
+    },
+    {
+        "premises": [
+            "it's politicians like CLINTON that have caused this problem"
+        ],
+        "claim": "we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:52"
+    },
+    {
+        "premises": [
+            "we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East"
+        ],
+        "claim": "it 's really a shame that we could have rebuilt our country twice if we haven't spent $ 6 trillion in the Middle East",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:52"
+    },
+    {
+        "premises": [
+            "it's politicians like CLINTON that have caused this problem"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:54"
+    },
+    {
+        "premises": [
+            "we're a debtor nation"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:54"
+    },
+    {
+        "premises": [
+            "we have a country that needs new roads , new tunnels , new bridges , new airports , new schools , new hospitals"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:54"
+    },
+    {
+        "premises": [
+            "we don't have the money"
+        ],
+        "claim": "our country has tremendous problems",
+        "scheme": "Argument from example",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-09 15:56:54"
+    },
+    {
+        "premises": [
+            "the money has been squandered on so many of CLINTON's ideas"
+        ],
+        "claim": "we don't have the money",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:57"
+    },
+    {
+        "premises": [
+            "TRUMP hasn't paid any federal income tax for a lot of years"
+        ],
+        "claim": "we don't have the money",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:57"
+    },
+    {
+        "premises": [
+            "the money has been squandered on so many of CLINTON's ideas"
+        ],
+        "claim": "if TRUMP has paid federal income tax, this money would be squandered too",
+        "scheme": "Circumstantial ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:56:59"
+    },
+    {
+        "premises": [
+            "CLINTON has met a lot of the people who were stiffed by TRUMP and TRUMP's businesses"
+        ],
+        "claim": "TRUMP built a lot of businesses on the backs of little guys",
+        "scheme": "Argument from popular opinion",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:57:01"
+    },
+    {
+        "premises": [
+            "CLINTON has met dishwashers , painters , architects , glass installers , marble installers , drapery installers , like her dad was , who TRUMP refused to pay when they finished the work that TRUMP asked them to do"
+        ],
+        "claim": "CLINTON has met a lot of the people who were stiffed by TRUMP and TRUMP's businesses",
+        "scheme": "Argument from popular opinion",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-09 15:57:01"
+    }
+]

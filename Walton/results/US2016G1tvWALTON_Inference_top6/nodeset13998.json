@@ -1,0 +1,34 @@
+[
+    {
+        "premises": [
+            "we 're at the final question now"
+        ],
+        "claim": "Very quickly",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:13:38",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "it 's the Iran deal that CLINTON 's so in love with , where we gave them $ 150 billion back",
+            "it 's anything you can—name",
+            "you almost ca n't name a good deal"
+        ],
+        "claim": "it 's bad , bad experience",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-12 01:00:26",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "she was Latina"
+        ],
+        "claim": "TRUMP : Miss Housekeeping",
+        "scheme_text": "Argument from sign",
+        "timestamp": "2016-11-12 01:00:40",
+        "answer": "Argument from verbal classification",
+        "correct": false
+    }
+]

@@ -1,0 +1,192 @@
+[
+    {
+        "premises": [
+            "CLINTON is telling the enemy everything she wants to do"
+        ],
+        "claim": "TRUMP doesn't think General Douglas MacArthur would like that too much",
+        "scheme_text": "Argument from position to know",
+        "timestamp": "2016-11-09 15:38:54",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the wealthy are going create tremendous jobs"
+        ],
+        "claim": "TRUMP is really calling for major jobs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:03",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the wealthy are going to expand their companies"
+        ],
+        "claim": "the wealthy are going create tremendous jobs",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:04",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "the wealthy are going to expand their companies"
+        ],
+        "claim": "the wealthy are going to do a tremendous job",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:05",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "politicians like Secretary Clinton won't allow them to bring the money back"
+        ],
+        "claim": "they can't bring the money back from the overseas",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:10",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "the taxes are so onerous"
+        ],
+        "claim": "politicians like Secretary Clinton won't allow them to bring the money back",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:39:11",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there is the bureaucratic red tape"
+        ],
+        "claim": "politicians like Secretary Clinton won't allow them to bring the money back",
+        "scheme_text": "Circumstantial ad hominem",
+        "timestamp": "2016-11-09 15:39:11",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "they can't bring the money back from the overseas"
+        ],
+        "claim": "is so bad",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:39:13",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "taxes are too high"
+        ],
+        "claim": "they're leaving",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:15",
+        "answer": "Argument from cause to effect",
+        "correct": true
+    },
+    {
+        "premises": [
+            "some of them have lots of money outside of our country"
+        ],
+        "claim": "they're leaving",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:15",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "they can't work out a deal"
+        ],
+        "claim": "they're leaving instead of bringing the money back and putting the money to work",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:17",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "they can't bring their money back into our country"
+        ],
+        "claim": "instead of bringing money back , they're leaving our country to get their money",
+        "scheme_text": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:39:19",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "because of bureaucratic red tape"
+        ],
+        "claim": "they can't bring their money back into our country",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:19",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "they ca n't get together"
+        ],
+        "claim": "they can't bring their money back into our country",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-09 15:39:19",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "we have a president that ca n't sit them around a table and get them to approve something"
+        ],
+        "claim": "they ca n't get together",
+        "scheme_text": "Generic ad hominem",
+        "timestamp": "2016-11-09 15:39:21",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Republicans and Democrats agree that it is $ 2.5 trillion that we can't bring to our country"
+        ],
+        "claim": "Republicans and Democrats agree that this should be done",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-09 15:39:23",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "that starts with Secretary Clinton"
+        ],
+        "claim": "we have no leadership",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-09 15:39:26",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "CLINTON doesn't see changes in the corporate tax rates or the kinds of proposals TRUMP is referring to that would cause the repatriation , bringing back of money that 's stranded overseas"
+        ],
+        "claim": "I happen to support that",
+        "scheme_text": "Argument from alternatives",
+        "timestamp": "2016-11-09 15:39:34",
+        "answer": "Default Inference",
+        "correct": false
+    },
+    {
+        "premises": [
+            "TRUMP's tax proposal would so advantage TRUMP and the business TRUMP does"
+        ],
+        "claim": "when CLINTON looks at what TRUMP has proposed , you have what is called now the Trump loophole",
+        "scheme_text": "Argument from bias",
+        "timestamp": "2016-11-09 15:39:36",
+        "answer": "Argument from bias",
+        "correct": true
+    }
+]

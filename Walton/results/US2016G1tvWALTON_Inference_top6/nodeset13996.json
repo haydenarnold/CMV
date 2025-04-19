@@ -1,0 +1,142 @@
+[
+    {
+        "premises": [
+            "we enter our last segment on the subject of securing America"
+        ],
+        "claim": "what TRUMP said about nuclear weapons leads to HOLT's next question",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-11 13:10:16",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "Russia has been expanding"
+        ],
+        "claim": "Russia has a much newer capability than USA do",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-11 13:10:20",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "USA have not been updating from the new standpoint"
+        ],
+        "claim": "Russia has a much newer capability than USA do",
+        "scheme_text": "Argument from cause to effect",
+        "timestamp": "2016-11-11 13:10:20",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "B-52s are old enough that one's father or grandfather could be flying them"
+        ],
+        "claim": "USA are not keeping up with other countries",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-11 13:10:23",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "when you look at some of these countries such as North Korea, USA are doing nothing there"
+        ],
+        "claim": "TRUMP can't take anything off the table",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-11 13:10:27",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "China should solve that problem for USA"
+        ],
+        "claim": "TRUMP can't take anything off the table",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:10:27",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "China should go into North Korea"
+        ],
+        "claim": "TRUMP can't take anything off the table",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:10:27",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "China is totally powerful as it relates to North Korea"
+        ],
+        "claim": "China should go into North Korea",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-11 13:10:29",
+        "answer": "Practical reasoning",
+        "correct": true
+    },
+    {
+        "premises": [
+            "Iran has power over North Korea"
+        ],
+        "claim": "when OBAMA and CLINTON made that horrible deal with Iran , they should have included the fact that they do something with respect to North Korea",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-11 13:10:33",
+        "answer": "Argument from cause to effect",
+        "correct": false
+    },
+    {
+        "premises": [
+            "that was one of the great giveaways of all time, including $ 400 million in cash"
+        ],
+        "claim": "TRUMP asked KERRY why didn't they add other things into the deal",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:10:35",
+        "answer": "Argument from example",
+        "correct": false
+    },
+    {
+        "premises": [
+            "the deal with Iran will lead to nuclear problems"
+        ],
+        "claim": "this is one of the worst deals ever made by any country in history",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:10:39",
+        "answer": "Argument from consequences",
+        "correct": true
+    },
+    {
+        "premises": [
+            "it is essential that America 's word be good"
+        ],
+        "claim": "CLINTON wants to—on behalf of herself and on behalf of a majority of the American people, say that , USA's word is good",
+        "scheme_text": "Practical reasoning",
+        "timestamp": "2016-11-11 13:10:50",
+        "answer": "Argument from consequences",
+        "correct": false
+    },
+    {
+        "premises": [
+            "there 's no doubt that USA have other problems with Iran"
+        ],
+        "claim": "it 's also important that we look at the entire global situation",
+        "scheme_text": "Argument from example",
+        "timestamp": "2016-11-11 13:10:51",
+        "answer": "Argument from example",
+        "correct": true
+    },
+    {
+        "premises": [
+            "people around the word follow our presidential campaigns so closely , trying to get hints about what candidates will do"
+        ],
+        "claim": "we need to be more precise in how we talk about these issues",
+        "scheme_text": "Argument from consequences",
+        "timestamp": "2016-11-11 13:10:56",
+        "answer": "Argument from consequences",
+        "correct": true
+    }
+]

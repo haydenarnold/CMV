@@ -1,0 +1,56 @@
+[
+    {
+        "premises": [
+            "CLINTON should get going in the first place"
+        ],
+        "claim": "CLINTON could have defeated ISIS by never having information on her website",
+        "scheme": "Generic ad hominem",
+        "category": "Source-based arguments",
+        "timestamp": "2016-11-11 13:13:40"
+    },
+    {
+        "premises": [
+            "ISIS are in more and more places"
+        ],
+        "claim": "right now it 's getting tougher and tougher to defeat ISIS",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-11 13:13:41"
+    },
+    {
+        "premises": [
+            "ISIS are in more and more states"
+        ],
+        "claim": "right now it 's getting tougher and tougher to defeat ISIS",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-11 13:13:41"
+    },
+    {
+        "premises": [
+            "more and more nations"
+        ],
+        "claim": "right now it 's getting tougher and tougher to defeat ISIS",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-11 13:13:41"
+    },
+    {
+        "premises": [
+            "right now it 's getting tougher and tougher to defeat ISIS"
+        ],
+        "claim": "it's a big problem",
+        "scheme": "Argument from verbal classification",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-11 13:13:44"
+    },
+    {
+        "premises": [
+            "USA can not be the policemen of the world"
+        ],
+        "claim": "USA can not protect countries all over the world",
+        "scheme": "Argument from cause to effect",
+        "category": "Arguments applying rules to case",
+        "timestamp": "2016-11-11 13:13:47"
+    }
+]

@@ -1,0 +1,146 @@
+[
+    {
+        "premises": [
+            "much of it amplified by shootings of African-Americans by police"
+        ],
+        "claim": "The share of Americans who say race relations are bad in this country is the highest it's been in decades",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-12-22 15:20:57"
+    },
+    {
+        "premises": [
+            "we've seen recently in Charlotte and Tulsa"
+        ],
+        "claim": "much of it amplified by shootings of African-Americans by police",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-22 15:20:57"
+    },
+    {
+        "premises": [
+            "TRUMP is going to have to bridge a very wide and bitter gap",
+            "Race has been a big issue in this campaign",
+            "The share of Americans who say race relations are bad in this country is the highest it's been in decades"
+        ],
+        "claim": "it is hard to heal the divide",
+        "scheme": "Argument from sign",
+        "timestamp": "2016-12-22 15:21:00"
+    },
+    {
+        "premises": [
+            "Default Transition"
+        ],
+        "claim": "it is hard to heal the divide",
+        "scheme": "Default Inference",
+        "timestamp": "2016-12-22 15:21:00"
+    },
+    {
+        "premises": [
+            "Unfortunately, race still determines too much"
+        ],
+        "claim": "Race remains a significant challenge in our country",
+        "scheme": "Argument from cause to effect",
+        "timestamp": "2016-12-22 15:21:01"
+    },
+    {
+        "premises": [
+            "often determines where people live",
+            "determines what kind of education in their public schools they can get,",
+            "it determines how they're treated in the criminal justice system"
+        ],
+        "claim": "Unfortunately, race still determines too much",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-22 15:21:02"
+    },
+    {
+        "premises": [
+            "We've just seen those two tragic examples in both Tulsa and Charlotte"
+        ],
+        "claim": "it determines how they're treated in the criminal justice system",
+        "scheme": "Argument from example",
+        "timestamp": "2016-12-22 15:21:04"
+    },
+    {
+        "premises": [
+            "Race remains a significant challenge in our country"
+        ],
+        "claim": "we've got to do several things at the same time",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-12-22 15:21:06"
+    },
+    {
+        "premises": [
+            "We have to restore trust between communities and the police",
+            "we've got to get guns out of the hands of people who should not have them"
+        ],
+        "claim": "we've got to do several things at the same time",
+        "scheme": "Argument from composition",
+        "timestamp": "2016-12-22 15:21:06"
+    },
+    {
+        "premises": [
+            "We have to restore trust between communities and the police"
+        ],
+        "claim": "We have to work to make sure that our police are using the best training, the best techniques, that they're well prepared to use force only when necessary",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-12-22 15:21:07"
+    },
+    {
+        "premises": [
+            "Everyone should be respected by the law, and everyone should respect the law",
+            "Right now, that's not the case in a lot of our neighborhoods"
+        ],
+        "claim": "CLINTON has, ever since the first day of CLINTON's campaign, called for criminal justice reform",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-22 15:21:09"
+    },
+    {
+        "premises": [
+            "we also have to recognize, in addition to the challenges that we face with policing, there are so many good, brave police officers who equally want reform",
+            "CLINTON has laid out a platform that would begin to remedy some of the problems we have in the criminal justice system"
+        ],
+        "claim": "we have to bring communities together in order to begin working on that as a mutual goal",
+        "scheme": "Argument from position to know",
+        "timestamp": "2016-12-22 15:21:11"
+    },
+    {
+        "premises": [
+            "The gun epidemic is the leading cause of death of young African- American men, more than the next nine causes put together"
+        ],
+        "claim": "we've got to get guns out of the hands of people who should not have them",
+        "scheme": "Practical reasoning",
+        "timestamp": "2016-12-22 15:21:12"
+    },
+    {
+        "premises": [
+            "We have to restore trust",
+            "we have to tackle the plague of gun violence"
+        ],
+        "claim": "we have to do two things",
+        "scheme": "Argument from composition",
+        "timestamp": "2016-12-22 15:21:13"
+    },
+    {
+        "premises": [
+            "which is a big contributor to a lot of the problems that we're seeing today"
+        ],
+        "claim": "we have to tackle the plague of gun violence",
+        "scheme": "Pragmatic argument from alternatives",
+        "timestamp": "2016-12-22 15:21:15"
+    },
+    {
+        "premises": [
+            "We have to restore trust"
+        ],
+        "claim": "We have to work with the police",
+        "scheme": "Practical reasoning",
+        "timestamp": "2016-12-22 15:21:15"
+    },
+    {
+        "premises": [
+            "We have to restore trust"
+        ],
+        "claim": "We have to make sure they respect the communities and the communities respect them",
+        "scheme": "Argument from consequences",
+        "timestamp": "2016-12-22 15:21:15"
+    }
+]
