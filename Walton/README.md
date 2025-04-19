@@ -56,5 +56,5 @@ OPENAI_APIKEY="YOUR KEY"
 ### Dataset
 * In the US2016 dataset, following schemes are different from the original paper (Walton, 2008).
     * "Argument from interaction of act and person" -> "Argumentation from interaction of act and person"
-    * "Argument from the group and its members" -> "Argumentation from interaction of act and person"
+    * "Argument from the group and its members" -> "Argumentation from the group and its members"
     * "Argument from vagueness of a verbal classification" -> "Argument from vagueness of verbal classification"
