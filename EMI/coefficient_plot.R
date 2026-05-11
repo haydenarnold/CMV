@@ -19,7 +19,7 @@ coef_plot <- function(mod,
                       model_number = NULL,
                       force_prefix = NULL,        # "Comment" or "Post" (모호한 이름 앞에 붙임)
                       file_basename = NULL,
-                      save_png = TRUE, save_pdf = TRUE,
+                      save_png = TRUE, save_pdf = FALSE,
                       png_dpi = 300) {
   
   # 0) 표준화 방식
@@ -50,8 +50,13 @@ coef_plot <- function(mod,
   # 2) 절편 제거
   if (drop_intercept) td <- td %>% filter(term != "(Intercept)")
   
-  # 3) year 통제 제거 (C(yearxxxx) 형태 제거)
-  td <- td %>% filter(!grepl("^C\\(year", term))
+  # 3) year 통제 제거
+  td <- td %>%
+    filter(
+      !grepl("(^|:)C\\(year\\)", term),
+      !grepl("(^|:)year", term),
+      !grepl("(^|:)factor\\(year\\)", term)
+    )
   
   # ✅ 3.6) 특정 변수들 제외(정확히 매칭)
   if (!is.null(terms_drop)) {
@@ -96,7 +101,7 @@ coef_plot <- function(mod,
   }
   
   # === 6) 변수명 표준화 (상호작용 자동 치환) ===
-
+  
   # 단일 항목 매핑 함수
   map_one <- function(x) {
     # Politicality1 -> Politicality 라벨 허용
@@ -167,19 +172,19 @@ coef_plot <- function(mod,
                shape = 10, fill='white', size = 1.3, stroke = 0.5) +
     scale_color_manual(values = colmap) +
     labs(
-      title = ttl,
+      #title = ttl,
       x = if (standardize == "none") "Coefficient (raw)"
       else if (standardize == "beta") expression("Standardized Coefficient ("*beta*"*)")
       else "Standardized Coefficient (by sdX)",
       y = "Variables"
     ) +
-    theme_bw(base_size = 16) +
+    theme_minimal(base_family = 'Arial') +
     theme(
-      plot.title   = element_text(hjust = 0.5, size = 25, face='bold'),
-      axis.title.y = element_text(size = 17, margin = margin(r = 10)),
+      #plot.title   = element_text(hjust = 0.5, size = 25, face='bold'),
+      axis.title.y = element_text(size = 20, margin = margin(r = 10)),
       axis.title.x = element_text(size = 20, margin = margin(t = 10)),
-      axis.text.y  = element_text(size = 17, face='bold'),
-      axis.text.x  = element_text(size = 17, face='bold'),
+      axis.text.y  = element_text(size = 15),#, face='bold'),
+      axis.text.x  = element_text(size = 15),#, face='bold'),
       panel.grid.major.y = element_blank(),
       panel.grid.minor.y = element_blank(),
       panel.grid.major.x = element_line(color = "grey85", linetype = "dotted"),
@@ -189,57 +194,54 @@ coef_plot <- function(mod,
   
   # 저장
   if (!is.null(file_basename)) {
-    if (save_png) ggsave(paste0(file_basename, ".png"), plot = p,
-                         device = ragg::agg_png, width = 10, height = 7, units = "in", dpi = png_dpi)
-    if (save_pdf) ggsave(paste0(file_basename, ".pdf"), plot = p,
-                         device = pdf, width = 10, height = 7)
+    if (save_png) {
+      ggsave(
+        paste0(file_basename, ".png"),
+        plot = p,
+        device = ragg::agg_png,
+        width = plot_width,
+        height = plot_height,
+        units = "in",
+        dpi = png_dpi
+      )
+    }
+    
+    if (save_pdf) {
+      ggsave(
+        paste0(file_basename, ".pdf"),
+        plot = p,
+        device = cairo_pdf,
+        width = plot_width,
+        height = plot_height
+      )
+    }
   }
   
   print(p)
   invisible(list(data = td, plot = p))
+
 }
 
 var_labels <- c('comment_score'="Comment Karma Score", 'delta_ratio' = "Post Author Delta Ratio", 'delta_ratio_c' = "Commenter Delta Ratio",
-                'thread_size' = "Thread Size",'intuition_z_comment:intuition_z_post'='[Comment] Intuition x [Post] Intuition',
-                'evidence_z_comment'='[Comment] Evidence', 'intuition_z_post' = '[Post] Intuition',
-                'evidence_z_comment:Politicality'='[Comment] Evidence x Politicality', 'evidence_z_comment:evidence_z_post'='[Comment] Evidence x [Post] Evidence',
-                'Politicality'='Politicality', 'intuition_z_comment:evidence_z_post'='[Comment] Intuition x [Post] Evidence',
-                'evidence_z_comment:intuition_z_post'='[Comment] Evidence x [Post] Intuition',
-                'intuition_z_comment'='[Comment] Intuition', 'evidence_z_comment:intuition_z_comment'='[Comment] Evidence x [Comment] Intuition',
-                'comment_depth' = 'Comment Depth in Thread', 'evidence_z_post' = '[Post] Evidence')
+                'thread_size' = "Thread Size",'intuition_z_comment:intuition_z_post'='(Comm,Int) x (Post,Int)',
+                'evidence_z_comment'='(Comm,Evi)', 'intuition_z_post' = '(Post,Int)',
+                'evidence_z_comment:Politicality'='(Comm,Evi) x Politicality', 'evidence_z_comment:evidence_z_post'='(Comm,Evi) x (Post,Evi)',
+                'Politicality'='Politicality', 'intuition_z_comment:evidence_z_post'='(Comm,Int) x (Post,Evi)',
+                'evidence_z_comment:intuition_z_post'='(Comm,Evi) x (Post,Int)',
+                'intuition_z_comment'='(Comm,Int)', 'evidence_z_comment:intuition_z_comment'='(Comm,Evi) x (Comm,Int)',
+                'comment_depth' = 'Comment Depth in Thread', 'evidence_z_post' = '(Post,Evi)')
 
 var_labels2 <- c('comment_score'="Comment Karma Score", 'delta_ratio' = "Post Author Delta Ratio",
-                'thread_size' = "Thread Size",
-                'EMI_score_comment'='[Comment] EMI Score', 'EMI_score_post' = '[Post] EMI Score',
-                'evidence_z_comment:Politicality'='[Comment] Evidence x Politicality', 'evidence_z_comment:evidence_z_post'='[Comment] Evidence x [Post] Evidence',
-                'Politicality'='Politicality',   'comment_depth' = 'Comment Depth in Thread')
+                 'thread_size' = "Thread Size",
+                 'EMI_score_comment'='[Comment] EMI Score', 'EMI_score_post' = '[Post] EMI Score',
+                 'evidence_z_comment:Politicality'='[Comment] Evidence x Politicality', 'evidence_z_comment:evidence_z_post'='[Comment] Evidence x [Post] Evidence',
+                 'Politicality'='Politicality',   'comment_depth' = 'Comment Depth in Thread')
 
+options(repr.plot.width = 7, repr.plot.height = 10)
 coef_plot(mod3,
           var_labels = var_labels,
-          terms_drop= c("thread_size", "delta_ratio", "delta_ratio_c", "comment_depth", 'comment_score'),
+          terms_drop= c("thread_size", "delta_ratio", 
+                        "delta_ratio_c", "comment_depth", 'comment_score'),
           model_number = 3,
-          file_basename='coefficient_plot_model3_full')
+          file_basename=NULL)
 
-
-# glm 예시 (binomial, 표준화: sdX만 반영, 자동 선택)
-fit_glm <- glm(am ~ hp + wt + mpg, data = mtcars, family = binomial())
-coef_plot(fit_glm,
-          var_labels = c(hp="Horsepower", wt="Weight", mpg="MPG"),
-          title = "GLM (Logit) Coefficient Plot",
-          file_png = "coef_glm.png")
-
-
-ll_null <- logLik(glm(is_delta ~ 1, data = challenger, family = binomial))
-ll_mod  <- logLik(mod)
-ll_mod2  <- logLik(mod2)
-
-R2_McFadden <- 1 - (as.numeric(ll_mod) / as.numeric(ll_null))
-R2_McFadden <- 1 - (as.numeric(ll_mod2) / as.numeric(ll_null))
-R2_McFadden
-
-
-library(tidyverse)
-library(dotwhisker)
-library(gapminder)
-dwplot(mod4)
-dwplot(list(mod4, mod2)) 
