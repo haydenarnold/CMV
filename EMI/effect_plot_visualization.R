@@ -1,31 +1,128 @@
-# -----------------------------
-# 1. Mean ± 1 SD 계산
-# -----------------------------
-m <- mean(challenger$evidence_z_comment, na.rm = TRUE)
-s <- sd(challenger$evidence_z_comment, na.rm = TRUE)
+
+library(arrow)
+library(dplyr)
+library(ggeffects)
+library(ggplot2)
+library(patchwork)
+
+# ----------------------------------
+# 0. 데이터 및 변수 설정
+# ----------------------------------
+challenger <- read_feather(
+  "/Users/juheechoi/Desktop/CMV/dataset/challenger_3.feather"
+)
+
+challenger <- challenger %>%
+  mutate(
+    year = factor(year),
+    year = relevel(year, ref = "2013"),
+    Politicality = factor(Politicality)
+  )
+
+# ----------------------------------
+# 1. Logistic regression
+# ----------------------------------
+formula_str3 <- is_delta ~
+  evidence_z_comment * Politicality +
+  intuition_z_comment * Politicality +
+  evidence_z_comment * evidence_z_post +
+  intuition_z_comment * intuition_z_post +
+  evidence_z_comment * intuition_z_post +
+  intuition_z_comment * evidence_z_post +
+  evidence_z_comment * intuition_z_comment +
+  thread_size + delta_ratio + delta_ratio_c +
+  year + comment_depth + comment_score
+
+mod3 <- glm(
+  formula_str3,
+  data = challenger,
+  family = binomial(link = "logit")
+)
+
+# 모델에 실제 사용된 factor 수준 확인
+mf <- model.frame(mod3)
+
+print(
+  sapply(
+    mf[c("year", "Politicality")],
+    function(x) nlevels(droplevels(x))
+  )
+)
+
+# ----------------------------------
+# 2. Mean ± 1 SD
+# 모델에 실제 사용된 표본 기준
+# ----------------------------------
+m <- mean(mf$evidence_z_comment)
+s <- sd(mf$evidence_z_comment)
 
 if (!is.finite(s) || s == 0) {
-  qs <- quantile(challenger$evidence_z_comment, c(.16, .50, .84), na.rm = TRUE)
+  qs <- as.numeric(quantile(
+    mf$evidence_z_comment,
+    probs = c(.16, .50, .84)
+  ))
 } else {
   qs <- c(m - s, m, m + s)
 }
 
-# -----------------------------
-# 2. 예측값 데이터 생성
-# -----------------------------
-pdat_evi <- ggpredict(mod3, terms = c("evidence_z_comment [all]", "Politicality"))
-pdat_int <- ggpredict(mod3, terms = c("intuition_z_comment [all]", "Politicality"))
-pdat_mix <- ggpredict(
-  mod3,
-  terms = c(
-    "intuition_z_comment [all]",
-    sprintf("evidence_z_comment [%.4f, %.4f, %.4f]", qs[1], qs[2], qs[3])
-  )
+stopifnot(length(unique(qs)) == 3)
+
+# 전체 관측 범위를 150개 지점으로 표시
+# [all]보다 계산량을 줄이면서 매끄러운 선 생성
+evi_seq <- seq(
+  min(mf$evidence_z_comment),
+  max(mf$evidence_z_comment),
+  length.out = 150
 )
 
-# -----------------------------
-# 3. 공통 y축 범위
-# -----------------------------
+int_seq <- seq(
+  min(mf$intuition_z_comment),
+  max(mf$intuition_z_comment),
+  length.out = 150
+)
+
+# ----------------------------------
+# 3. Predicted probabilities
+# ----------------------------------
+
+# Evidence × Politicality
+pdat_evi <- ggpredict(
+  mod3,
+  terms = list(
+    evidence_z_comment = evi_seq,
+    Politicality = levels(mf$Politicality)
+  ),
+  ci_level = 0.95
+)
+
+# Intuition × Politicality
+pdat_int <- ggpredict(
+  mod3,
+  terms = list(
+    intuition_z_comment = int_seq,
+    Politicality = levels(mf$Politicality)
+  ),
+  ci_level = 0.95
+)
+
+# Evidence × Intuition
+# Evidence: Mean-1SD, Mean, Mean+1SD
+pdat_mix <- ggpredict(
+  mod3,
+  terms = list(
+    intuition_z_comment = int_seq,
+    evidence_z_comment = as.numeric(qs)
+  ),
+  ci_level = 0.95
+)
+
+# 확인
+print(head(pdat_mix))
+print(unique(pdat_mix$group))
+
+# ----------------------------------
+# 4. 공통 Y축
+# ----------------------------------
 y_min <- min(
   pdat_evi$conf.low,
   pdat_int$conf.low,
@@ -45,179 +142,215 @@ y_lim <- c(
   min(1, y_max + 0.01)
 )
 
-# -----------------------------
-# 4. 논문 스타일 색상 정의
-# -----------------------------
-# Politicality: 차분한 블루/브라운 계열
-pol_cols  <- c("0" = "#1B9E77", "1" = "#D95F02")
-pol_fills <- c("0" = "#1B9E77", "1" = "#D95F02")
+# ----------------------------------
+# 5. 색상
+# ----------------------------------
 
-# Evidence level: 같은 계열 안에서 3단계
-mix_cols  <- c(
-  "[-0.9999]" = "#9ECAE1",  # placeholder 방지용 아님, 실제 group 값은 아래에서 scale labels만 씀
-  "[0]"       = "#3182BD",
-  "[0.9999]"  = "#08519C"
+pol_groups <- unique(as.character(pdat_evi$group))
+
+stopifnot(length(pol_groups) == 2)
+
+pol_palette <- setNames(
+  c("#1B9E77", "#D95F02"),
+  pol_groups
 )
 
-# ggpredict group 값이 실제 숫자 문자열로 들어오므로
-# 안전하게 unique 순서 기준으로 매핑
-mix_groups <- unique(pdat_mix$group)
-mix_palette <- setNames(c("#9ECAE1", "#3182BD", "#08519C"), mix_groups)
-mix_fillpal <- setNames(c("#9ECAE1", "#3182BD", "#08519C"), mix_groups)
+pol_labels <- c(
+  "Apolitical (0)",
+  "Political (1)"
+)
 
-# Politicality group도 안전하게 매핑
-pol_groups <- unique(pdat_evi$group)
-pol_palette <- setNames(c("#1B9E77", "#D95F02"), pol_groups)
-pol_fillpal <- setNames(c("#1B9E77", "#D95F02"), pol_groups)
+mix_groups <- unique(as.character(pdat_mix$group))
 
-# -----------------------------
-# 5. 공통 theme
-# -----------------------------
+stopifnot(length(mix_groups) == 3)
+
+mix_palette <- setNames(
+  c("#9ECAE1", "#3182BD", "#08519C"),
+  mix_groups
+)
+
+mix_labels <- c(
+  "Mean - 1 SD",
+  "Mean",
+  "Mean + 1 SD"
+)
+
+# ----------------------------------
+# 6. 공통 테마
+# ----------------------------------
 common_theme <- theme_minimal(base_size = 14) +
   theme(
-    plot.title = element_text(hjust = 0.5, size = 16, face = "bold"),
-    axis.title.x = element_text(size = 13, face = "bold", margin = margin(t = 8)),
-    axis.title.y = element_text(size = 13, face = "bold", margin = margin(r = 8)),
-    axis.text.x  = element_text(size = 11, face = "bold"),
-    axis.text.y  = element_text(size = 11, face = "bold"),
-    panel.grid.major.y = element_line(color = "grey88", linewidth = 0.4),
-    panel.grid.minor.y = element_blank(),
-    panel.grid.major.x = element_line(color = "grey90", linetype = "dotted", linewidth = 0.4),
-    panel.grid.minor.x = element_blank(),
+    plot.title = element_text(
+      hjust = 0.5, size = 16, face = "bold"
+    ),
+    axis.title.x = element_text(
+      size = 13, face = "bold",
+      margin = margin(t = 8)
+    ),
+    axis.title.y = element_text(
+      size = 13, face = "bold",
+      margin = margin(r = 8)
+    ),
+    axis.text.x = element_text(
+      size = 11, face = "bold"
+    ),
+    axis.text.y = element_text(
+      size = 11, face = "bold"
+    ),
+    panel.grid.major.y = element_line(
+      color = "grey88", linewidth = 0.4
+    ),
+    panel.grid.minor = element_blank(),
+    panel.grid.major.x = element_line(
+      color = "grey90",
+      linetype = "dotted",
+      linewidth = 0.4
+    ),
     legend.position = "bottom",
     legend.direction = "horizontal",
-    legend.box = "horizontal",
-    legend.title = element_text(size = 11, face = "bold"),
+    legend.title = element_text(
+      size = 11, face = "bold"
+    ),
     legend.text = element_text(size = 10),
     legend.key.width = unit(1.2, "cm"),
-    legend.spacing.x = unit(0.25, "cm"),
     plot.margin = margin(8, 8, 8, 8)
   )
 
-# -----------------------------
-# 6. p_evi
-# -----------------------------
-p_evi <- ggplot(pdat_evi, aes(x = x, y = predicted, color = group, fill = group)) +
-  geom_ribbon(aes(ymin = conf.low, ymax = conf.high),
-              alpha = 0.14, colour = NA) +
-  geom_line(linewidth = 1.1) +
-  labs(
-    title = "Evidence × Politicality",
-    x = "Comment Evidence Score",
-    y = "Predicted Probability of Receiving Delta",
-    color = "Politicality",
-    fill = "Politicality"
+# ----------------------------------
+# 7. 그래프 생성 함수
+# ----------------------------------
+make_plot <- function(
+    dat, title, xlab, palette,
+    labels, legend_title,
+    show_y = TRUE,
+    show_legend = TRUE
+) {
+  
+  p <- ggplot(
+    dat,
+    aes(
+      x = x,
+      y = predicted,
+      color = group,
+      fill = group
+    )
   ) +
-  scale_color_manual(
-    values = pol_palette,
-    labels = c("Apolitical (0)", "Political (1)")
-  ) +
-  scale_fill_manual(
-    values = pol_fillpal,
-    labels = c("Apolitical (0)", "Political (1)")
-  ) +
-  coord_cartesian(ylim = y_lim) +
-  guides(
-    color = guide_legend(
-      nrow = 1,
-      byrow = TRUE,
-      title.position = "top",
-      label.position = "right"
-    ),
-    fill = "none"
-  ) +
-  common_theme
+    geom_ribbon(
+      aes(ymin = conf.low, ymax = conf.high),
+      alpha = 0.14,
+      colour = NA
+    ) +
+    geom_line(linewidth = 1.1) +
+    scale_color_manual(
+      values = palette,
+      breaks = names(palette),
+      labels = labels
+    ) +
+    scale_fill_manual(
+      values = palette,
+      breaks = names(palette),
+      labels = labels
+    ) +
+    coord_cartesian(ylim = y_lim) +
+    labs(
+      title = title,
+      x = xlab,
+      y = if (show_y) {
+        "Predicted Probability of Receiving Delta"
+      } else {
+        NULL
+      },
+      color = legend_title,
+      fill = legend_title
+    ) +
+    common_theme +
+    guides(
+      color = guide_legend(
+        nrow = 1,
+        byrow = TRUE,
+        title.position = "top"
+      ),
+      fill = "none"
+    )
+  
+  if (!show_legend) {
+    p <- p + theme(legend.position = "none")
+  }
+  
+  return(p)
+}
 
-# -----------------------------
-# 7. p_int
-# -----------------------------
-p_int <- ggplot(pdat_int, aes(x = x, y = predicted, color = group, fill = group)) +
-  geom_ribbon(aes(ymin = conf.low, ymax = conf.high),
-              alpha = 0.14, colour = NA) +
-  geom_line(linewidth = 1.1) +
-  labs(
-    title = "Intuition × Politicality",
-    x = "Comment Intuition Score",
-    y = "Predicted Probability of Receiving Delta",
-    color = "Politicality",
-    fill = "Politicality"
-  ) +
-  scale_color_manual(
-    values = pol_palette,
-    labels = c("Apolitical (0)", "Political (1)")
-  ) +
-  scale_fill_manual(
-    values = pol_fillpal,
-    labels = c("Apolitical (0)", "Political (1)")
-  ) +
-  coord_cartesian(ylim = y_lim) +
-  guides(
-    color = "none",
-    fill  = "none"
-  ) +
-  common_theme +
-  theme(
-    axis.title.y = element_blank()
-  )
+# ----------------------------------
+# 8. 세 개의 Plot
+# ----------------------------------
 
-# -----------------------------
-# 8. p (Evidence × Intuition)
-# -----------------------------
-p <- ggplot(pdat_mix, aes(x = x, y = predicted, color = group, fill = group)) +
-  geom_ribbon(aes(ymin = conf.low, ymax = conf.high),
-              alpha = 0.14, colour = NA) +
-  geom_line(linewidth = 1.1) +
-  labs(
-    title = "Evidence × Intuition",
-    x = "Comment Intuition Score",
-    y = "Predicted Probability of Receiving Delta",
-    color = "Comment Evidence Score",
-    fill = "Comment Evidence Score"
-  ) +
-  scale_color_manual(
-    values = mix_palette,
-    labels = c("Mean - 1 SD", "Mean", "Mean + 1 SD")
-  ) +
-  scale_fill_manual(
-    values = mix_fillpal,
-    labels = c("Mean - 1 SD", "Mean", "Mean + 1 SD")
-  ) +
-  coord_cartesian(ylim = y_lim) +
-  guides(
-    color = guide_legend(
-      nrow = 1,
-      byrow = TRUE,
-      title.position = "top",
-      label.position = "right"
-    ),
-    fill = "none"
-  ) +
-  common_theme +
-  theme(
-    axis.title.y = element_blank()
-  )
+p_evi <- make_plot(
+  pdat_evi,
+  title = "Evidence × Politicality",
+  xlab = "Comment Evidence Score",
+  palette = pol_palette,
+  labels = pol_labels,
+  legend_title = "Politicality",
+  show_y = TRUE,
+  show_legend = TRUE
+)
 
-# -----------------------------
-# 9. 결합
-# -----------------------------
-combined_plot <- (p_evi + p_int + p) +
-  plot_layout(ncol = 3, widths = c(1, 1, 1)) +
+p_int <- make_plot(
+  pdat_int,
+  title = "Intuition × Politicality",
+  xlab = "Comment Intuition Score",
+  palette = pol_palette,
+  labels = pol_labels,
+  legend_title = "Politicality",
+  show_y = FALSE,
+  show_legend = FALSE
+)
+
+p_mix <- make_plot(
+  pdat_mix,
+  title = "Evidence × Intuition",
+  xlab = "Comment Intuition Score",
+  palette = mix_palette,
+  labels = mix_labels,
+  legend_title = "Comment Evidence Score",
+  show_y = FALSE,
+  show_legend = TRUE
+)
+
+# ----------------------------------
+# 9. 그래프 결합
+# ----------------------------------
+combined_plot <- (
+  p_evi + p_int + p_mix
+) +
+  plot_layout(
+    ncol = 3,
+    widths = c(1, 1, 1)
+  ) +
   plot_annotation(
-    #title = "Predicted Probability of Persuasive Success Across Interaction Effects",
     tag_levels = "A",
     theme = theme(
-      plot.title = element_text(size = 19, face = "bold", hjust = 0.5),
-      plot.tag = element_text(size = 15, face = "bold")
+      plot.tag = element_text(
+        size = 15,
+        face = "bold"
+      )
     )
   )
 
-combined_plot
+print(combined_plot)
 
+# ----------------------------------
+# 10. 저장
+# ----------------------------------
 ggsave(
   "interaction_combined_plot.png",
-  combined_plot,
+  plot = combined_plot,
   width = 18,
   height = 6.5,
   dpi = 400,
   bg = "white"
 )
+
+
+
+
