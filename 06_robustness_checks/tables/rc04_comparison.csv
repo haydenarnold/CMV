@@ -1,0 +1,11 @@
+,Main,Main,Main,(a) Full sample,(a) Full sample,(a) Full sample,(b) Without karma,(b) Without karma,(b) Without karma
+,Model 1,Model 2,Model 3,Model 1,Model 2,Model 3,Model 1,Model 2,Model 3
+evidence_z_comment,0.0041***,0.0049***,0.0035***,0.0023***,0.0026***,0.0020***,0.0040***,0.0049***,0.0033**
+intuition_z_comment,-0.0140***,-0.0142***,-0.0134***,-0.0050***,-0.0055***,-0.0053***,-0.0146***,-0.0148***,-0.0137***
+evidence_z_comment:intuition_z_comment,,-0.0059***,-0.0059***,,-0.0032***,-0.0032***,,-0.0062***,-0.0062***
+evidence_z_comment:evidence_z_post,,0.0044***,0.0044***,,0.0020***,0.0020***,,0.0047***,0.0048***
+intuition_z_comment:evidence_z_post,,-0.0022*,-0.0023*,,-0.0013**,-0.0013**,,-0.0024*,-0.0025*
+evidence_z_comment:intuition_z_post,,-0.0021*,-0.0021*,,-0.0007,-0.0008,,-0.0024*,-0.0024*
+intuition_z_comment:intuition_z_post,,0.0073***,0.0073***,,0.0036***,0.0036***,,0.0077***,0.0077***
+evidence_z_comment:Politicality,,,0.0028*,,,0.0012,,,0.0031*
+intuition_z_comment:Politicality,,,-0.0015,,,-0.0006,,,-0.0021

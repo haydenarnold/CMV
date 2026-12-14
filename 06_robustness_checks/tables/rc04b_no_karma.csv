@@ -1,0 +1,32 @@
+,Model 1,Model 2,Model 3
+evidence_z_comment,0.0040***,0.0049***,0.0033**
+,(0.0007),(0.0007),(0.0010)
+intuition_z_comment,-0.0146***,-0.0148***,-0.0137***
+,(0.0008),(0.0008),(0.0011)
+evidence_z_comment:intuition_z_comment,,-0.0062***,-0.0062***
+,,(0.0004),(0.0004)
+evidence_z_comment:evidence_z_post,,0.0047***,0.0048***
+,,(0.0008),(0.0008)
+intuition_z_comment:evidence_z_post,,-0.0024*,-0.0025*
+,,(0.0010),(0.0010)
+evidence_z_comment:intuition_z_post,,-0.0024*,-0.0024*
+,,(0.0009),(0.0009)
+intuition_z_comment:intuition_z_post,,0.0077***,0.0077***
+,,(0.0010),(0.0010)
+evidence_z_comment:Politicality,,,0.0031*
+,,,(0.0014)
+intuition_z_comment:Politicality,,,-0.0021
+,,,(0.0016)
+delta_ratio_c,0.4946***,0.4937***,0.4937***
+,(0.0063),(0.0063),(0.0063)
+thread_size,0.0101***,0.0101***,0.0101***
+,(0.0005),(0.0005),(0.0005)
+comment_depth,-0.0126***,-0.0124***,-0.0124***
+,(0.0005),(0.0005),(0.0005)
+Estimator,LPM + post FE,LPM + post FE,LPM + post FE
+N,"693,840","693,840","693,840"
+Posts,"77,013","77,013","77,013"
+Within R2,0.0478,0.0483,0.0483
+Overall R2 (incl. FE),0.3867,0.3870,0.3870
+Year dummies,absorbed,absorbed,absorbed
+Topic dummies,absorbed,absorbed,absorbed

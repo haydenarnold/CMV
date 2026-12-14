@@ -1,0 +1,11 @@
+,Main: LPM + post FE,Main: LPM + post FE,Main: LPM + post FE,RE (a),RE (a),RE (a),RE (b) + topic,RE (b) + topic,RE (b) + topic
+,Model 1,Model 2,Model 3,Model 1,Model 2,Model 3,Model 1,Model 2,Model 3
+evidence_z_comment,0.0041***,0.0049***,0.0035***,0.0019**,0.0035***,0.0014,0.0028***,0.0039***,0.0022*
+intuition_z_comment,-0.0140***,-0.0142***,-0.0134***,-0.0142***,-0.0175***,-0.0185***,-0.0153***,-0.0175***,-0.0175***
+evidence_z_comment:intuition_z_comment,,-0.0059***,-0.0059***,,-0.0061***,-0.0062***,,-0.0063***,-0.0063***
+evidence_z_comment:evidence_z_post,,0.0044***,0.0044***,,0.0038***,0.0039***,,0.0036***,0.0037***
+intuition_z_comment:evidence_z_post,,-0.0022*,-0.0023*,,-0.0022*,-0.0023*,,-0.0022*,-0.0023*
+evidence_z_comment:intuition_z_post,,-0.0021*,-0.0021*,,-0.0018*,-0.0019*,,-0.0018*,-0.0018*
+intuition_z_comment:intuition_z_post,,0.0073***,0.0073***,,0.0075***,0.0075***,,0.0072***,0.0072***
+evidence_z_comment:Politicality,,,0.0028*,,,0.0044***,,,0.0033*
+intuition_z_comment:Politicality,,,-0.0015,,,0.0018,,,-0.0002

@@ -1,0 +1,44 @@
+,Model 1,Model 2,Model 3
+Intercept,0.0467***,0.0460***,0.0462***
+,(0.0089),(0.0089),(0.0089)
+evidence_z_comment,0.0028***,0.0039***,0.0022*
+,(0.0007),(0.0007),(0.0010)
+intuition_z_comment,-0.0153***,-0.0175***,-0.0175***
+,(0.0007),(0.0008),(0.0011)
+evidence_z_comment:intuition_z_comment,,-0.0063***,-0.0063***
+,,(0.0004),(0.0004)
+evidence_z_comment:evidence_z_post,,0.0036***,0.0037***
+,,(0.0008),(0.0008)
+intuition_z_comment:evidence_z_post,,-0.0022*,-0.0023*
+,,(0.0009),(0.0009)
+evidence_z_comment:intuition_z_post,,-0.0018*,-0.0018*
+,,(0.0009),(0.0009)
+intuition_z_comment:intuition_z_post,,0.0072***,0.0072***
+,,(0.0009),(0.0009)
+evidence_z_comment:Politicality,,,0.0033*
+,,,(0.0013)
+intuition_z_comment:Politicality,,,-0.0002
+,,,(0.0015)
+evidence_z_post,,-0.0014,-0.0013
+,,(0.0012),(0.0012)
+intuition_z_post,,0.0092***,0.0092***
+,,(0.0012),(0.0012)
+delta_ratio,0.0695***,0.0695***,0.0695***
+,(0.0025),(0.0025),(0.0025)
+delta_ratio_c,0.5264***,0.5253***,0.5253***
+,(0.0059),(0.0059),(0.0059)
+thread_size,0.0096***,0.0095***,0.0095***
+,(0.0005),(0.0005),(0.0005)
+comment_depth,-0.0159***,-0.0157***,-0.0157***
+,(0.0006),(0.0006),(0.0006)
+comment_score,0.0008***,0.0008***,0.0008***
+,(0.0000),(0.0000),(0.0000)
+Estimator,LPM + post RE,LPM + post RE,LPM + post RE
+N,"699,616","699,616","699,616"
+Posts,"82,789","82,789","82,789"
+sigma_u (post),0.0876,0.0875,0.0875
+rho,0.0939,0.0937,0.0937
+Within R2,0.0609,0.0613,0.0613
+Overall R2,0.0854,0.0861,0.0861
+Year dummies,Yes,Yes,Yes
+Topic dummies,Yes,Yes,Yes
