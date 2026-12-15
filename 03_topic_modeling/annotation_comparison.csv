@@ -1,0 +1,217 @@
+Topic,Name,Title,Representation,Annotator1_Politicality,Annotator2_Politicality
+-1,-1_cmv_people_women_think,,"['cmv', 'people', 'women', 'think', 'believe', 'men', 'bad', 'good', 'like', 'wrong']",0,0
+0,0_education_school_college_students,Education,"['education', 'school', 'college', 'students', 'schools', 'high', 'teachers', 'university', 'universities', 'colleges']",0,0
+1,1_religion_god_religious_christian,Religion,"['religion', 'god', 'religious', 'christian', 'religions', 'christianity', 'bible', 'afterlife', 'christians', 'faith']",0,0
+2,2_abortion_pro_abortions_fetus,Abortion,"['abortion', 'pro', 'abortions', 'fetus', 'choice', 'pregnancy', 'birth', 'life', 'pregnant', 'murder']",1,1
+3,3_trump_party_republican_donald,Trump and Republican Party,"['trump', 'party', 'republican', 'donald', 'democrats', 'republicans', 'president', 'election', 'clinton', 'hillary']",1,1
+4,4_israel_palestine_hamas_gaza,Israel and Palestine,"['israel', 'palestine', 'hamas', 'gaza', 'palestinians', 'israeli', 'palestinian', 'conflict', 'jews', 'iran']",1,1
+5,5_football_sports_nfl_sport,Football and Sports,"['football', 'sports', 'nfl', 'sport', 'soccer', 'team', 'athletes', 'nba', 'players', 'baseball']",0,0
+6,6_voting_vote_elections_election,Voting and Elections,"['voting', 'vote', 'elections', 'election', 'party', 'presidential', 'candidate', 'candidates', 'voters', 'voter']",1,1
+7,7_cars_car_driving_speed,Cars and Driving,"['cars', 'car', 'driving', 'speed', 'vehicles', 'traffic', 'drivers', 'road', 'lane', 'parking']",0,0
+8,8_music_song_rap_musical,Music,"['music', 'song', 'rap', 'musical', 'rock', 'album', 'hop', 'songs', 'hip', 'kanye']",0,0
+9,9_children_parents_kids_child,Children and Parents,"['children', 'parents', 'kids', 'child', 'parent', 'parenting', 'spanking', 'corporal', 'punishment', 'kid']",0,0
+10,10_gun_guns_control_firearms,Firearms and Gun Control,"['gun', 'guns', 'control', 'firearms', 'carry', 'firearm', 'weapons', 'ownership', 'assault', 'weapon']",1,1
+11,11_games_video_game_gaming,Video Games,"['games', 'video', 'game', 'gaming', 'console', 'pc', 'play', 'consoles', 'xbox', 'playing']",0,0
+12,12_wrong_thing_right_better,Wrong vs Right,"['wrong', 'thing', 'right', 'better', 'things', 'know', 'cmv', 'base', 'number', 'bad']",0,0
+13,13_racism_racist_white_black,Racism,"['racism', 'racist', 'white', 'black', 'racial', 'race', 'systemic', 'people', 'african', 'color']",1,1
+14,14_transgender_trans_gender_transgenderism,Transgenderism,"['transgender', 'trans', 'gender', 'transgenderism', 'dysphoria', 'transphobic', 'mental', 'transgendered', 'surgery', 'disorder']",1,1
+15,15_climate_change_warming_global,Global Warming and Climate,"['climate', 'change', 'warming', 'global', 'carbon', 'emissions', 'fossil', 'pollution', 'co2', 'humanity']",1,1
+16,16_rape_assault_sexual_raped,Rape and Sexual Assault,"['rape', 'assault', 'sexual', 'raped', 'rapists', 'drunk', 'victims', 'rapist', 'allegations', 'accusations']",0,0
+17,17_feminism_feminists_feminist_women,Feminism,"['feminism', 'feminists', 'feminist', 'women', 'equality', 'men', 'movement', 'rights', 'patriarchy', 'gender']",1,1
+18,18_food_pizza_cheese_milk,Food,"['food', 'pizza', 'cheese', 'milk', 'sandwiches', 'sandwich', 'restaurant', 'cereal', 'hot', 'restaurants']",0,0
+19,19_military_war_soldiers_conscription,Military and Conscription,"['military', 'war', 'soldiers', 'conscription', 'service', 'draft', 'veterans', 'troops', 'heroes', 'budget']",1,1
+20,20_healthcare_insurance_health_universal,Healthcare,"['healthcare', 'insurance', 'health', 'universal', 'obamacare', 'care', 'medical', 'payer', 'medicare', 'doctors']",1,1
+21,21_tax_taxes_income_taxed,Taxes,"['tax', 'taxes', 'income', 'taxed', 'gains', 'rich', 'taxation', 'capital', 'pay', 'wealth']",1,1
+22,22_gender_genders_binary_identity,Gender,"['gender', 'genders', 'binary', 'identity', 'roles', 'sex', 'biological', 'construct', 'fluid', 'concept']",1,1
+23,23_drugs_drug_addiction_addicts,Drugs and Addiction,"['drugs', 'drug', 'addiction', 'addicts', 'legalized', 'prescription', 'pharmaceutical', 'cocaine', 'heroin', 'recreational']",0,0
+24,24_moral_morality_objective_ethics,Morality and Ethics,"['moral', 'morality', 'objective', 'ethics', 'morals', 'subjective', 'ethical', 'morally', 'utilitarianism', 'relativism']",0,0
+25,25_movie_movies_film_films,Movies,"['movie', 'movies', 'film', 'films', 'disney', 'tv', 'horror', 'television', 'actors', 'pulp']",0,0
+26,26_immigration_immigrants_illegal_citizenship,Immigration,"['immigration', 'immigrants', 'illegal', 'citizenship', 'border', 'deported', 'immigrant', 'undocumented', 'wall', 'born']",1,1
+27,27_russia_ukraine_russian_putin,Russia and Ukraine,"['russia', 'ukraine', 'russian', 'putin', 'war', 'nato', 'crimea', 'ukrainian', 'russians', 'west']",1,1
+28,28_media_social_facebook_twitter,Social Media and Censorship,"['media', 'social', 'facebook', 'twitter', 'censorship', 'instagram', 'platforms', 'platform', 'google', 'data']",1,1
+29,29_covid_vaccine_vaccines_vaccination,Vaccination,"['covid', 'vaccine', 'vaccines', 'vaccination', 'vaccinated', '19', 'anti', 'vaxxers', 'flu', 'vaccinate']",1,1
+30,30_fat_weight_obesity_obese,Obesity and Fat Acceptance,"['fat', 'weight', 'obesity', 'obese', 'overweight', 'acceptance', 'eating', 'healthy', 'calories', 'unhealthy']",1,0
+31,31_left_conservatives_conservative_wing,Liberalism vs Conservatism,"['left', 'conservatives', 'conservative', 'wing', 'liberals', 'liberal', 'conservatism', 'right', 'liberalism', 'far']",1,1
+32,32_news_media_conspiracy_journalism,Conspiracy Theories and the Media,"['news', 'media', 'conspiracy', 'journalism', 'fox', 'fake', 'theories', 'mainstream', 'bias', 'outlets']",1,1
+33,33_reddit_subreddit_subreddits_mods,Reddit,"['reddit', 'subreddit', 'subreddits', 'mods', 'banned', 'subs', 'moderators', 'sub', 'ban', 'posts']",0,0
+34,34_meat_eating_animals_eat,Morality of Eating Animals,"['meat', 'eating', 'animals', 'eat', 'hunting', 'animal', 'killing', 'dog', 'morally', 'kill']",0,0
+35,35_politics_political_politicians_politician,Politics,"['politics', 'political', 'politicians', 'politician', 'discourse', 'politically', 'views', 'american', 'issues', 'current']",1,1
+36,36_islam_muslims_muslim_islamic,Muslims and Islamophobia,"['islam', 'muslims', 'muslim', 'islamic', 'islamophobia', 'religion', 'muhammad', 'quran', 'terrorism', 'violent']",1,1
+37,37_socialism_communism_capitalism_anarcho,Political Ideologies,"['socialism', 'communism', 'capitalism', 'anarcho', 'socialist', 'communist', 'anarchism', 'work', 'socialists', 'communists']",1,1
+38,38_government_corruption_lobbying_governments,Corruption and Lobbying,"['government', 'corruption', 'lobbying', 'governments', 'corrupt', 'campaign', 'federal', 'money', 'donations', 'power']",1,1
+39,39_democracy_democracies_authoritarian_representative,Democracies and Dictatorships,"['democracy', 'democracies', 'authoritarian', 'representative', 'democratic', 'dictatorship', 'government', 'form', 'technocracy', 'direct']",1,1
+40,40_penalty_death_punishment_murder,Death Penalty,"['penalty', 'death', 'punishment', 'murder', 'capital', 'sentence', 'prison', 'execution', 'life', 'parole']",1,1
+41,41_apple_android_phones_iphone,Phones,"['apple', 'android', 'phones', 'iphone', 'phone', 'smartphone', 'headphones', 'smartphones', 'iphones', 'ios']",0,0
+42,42_country_america_countries_states,United States,"['country', 'america', 'countries', 'states', 'usa', 'united', 'world', 'developed', 'nation', 'rico']",1,1
+43,43_mental_illness_health_mentally,Mental Illness,"['mental', 'illness', 'health', 'mentally', 'disabled', 'illnesses', 'ill', 'psychiatric', 'psychiatry', 'disability']",1,0
+44,44_wage_minimum_15_wages,Minimum Wage,"['wage', 'minimum', '15', 'wages', 'raising', 'workers', 'salary', 'pay', 'hour', 'employees']",1,1
+45,45_porn_pornography_nudity_child,Pornography,"['porn', 'pornography', 'nudity', 'child', 'nude', 'masturbation', 'watching', 'hentai', 'naked', 'loli']",1,0
+46,46_homosexuality_gay_homophobic_homophobia,Homosexuality and Homophobia,"['homosexuality', 'gay', 'homophobic', 'homophobia', 'homosexual', 'orientation', 'straight', 'choice', 'sexuality', 'born']",1,1
+47,47_prison_prisons_crime_punishment,Prisons,"['prison', 'prisons', 'crime', 'punishment', 'criminals', 'crimes', 'prisoners', 'justice', 'rehabilitation', 'violent']",1,1
+48,48_batman_marvel_superhero_superman,Superheroes,"['batman', 'marvel', 'superhero', 'superman', 'joker', 'comic', 'avengers', 'spider', 'movies', 'captain']",0,0
+49,49_marriage_married_divorce_wedding,Marriage and Divorce,"['marriage', 'married', 'divorce', 'wedding', 'marry', 'marriages', 'spouse', 'weddings', 'wife', 'husband']",0,0
+50,50_job_jobs_unemployment_employers,Jobs and Unemployment,"['job', 'jobs', 'unemployment', 'employers', 'employees', 'employee', 'work', 'employment', 'employer', 'quit']",0,0
+51,51_men_women_woman_man,Men and Women,"['men', 'women', 'woman', 'man', 'male', 'privilege', 'inferior', 'equal', 'mansplaining', 'society']",0,0
+52,52_rights_freedom_human_law,Human Rights and Freedom,"['rights', 'freedom', 'human', 'law', 'laws', 'freedoms', 'individual', 'immoral', 'natural', 'legal']",1,1
+53,53_dress_wear_clothing_fashion,Fashion,"['dress', 'wear', 'clothing', 'fashion', 'clothes', 'uniforms', 'wearing', 'shoes', 'pants', 'attire']",0,0
+54,54_housing_rent_landlords_estate,Housing Supply and Pricing,"['housing', 'rent', 'landlords', 'estate', 'cities', 'home', 'prices', 'homes', 'house', 'renting']",1,1
+55,55_police_officers_cops_enforcement,Police Officers and Misconduct,"['police', 'officers', 'cops', 'enforcement', 'officer', 'law', 'arrest', 'immunity', 'force', 'misconduct']",1,1
+56,56_romantic_relationship_relationships_love,Romantic Relationships,"['romantic', 'relationship', 'relationships', 'love', 'partner', 'girlfriend', 'ex', 'romance', 'transactional', 'friend']",0,0
+57,57_christmas_santa_day_holiday,Christmas and Holidays,"['christmas', 'santa', 'day', 'holiday', 'claus', 'holidays', 'gift', 'halloween', 'birthday', 'gifts']",0,0
+58,58_vegan_veganism_vegetarian_vegans,Veganism and Vegetarianism,"['vegan', 'veganism', 'vegetarian', 'vegans', 'diet', 'vegetarianism', 'meat', 'vegetarians', 'eating', 'animal']",0,0
+59,59_books_reading_book_potter,Books and Reading,"['books', 'reading', 'book', 'potter', 'harry', 'fiction', 'lord', 'rings', 'rowling', 'read']",0,0
+60,60_suicide_suicidal_commit_selfish,Suicide,"['suicide', 'suicidal', 'commit', 'selfish', 'suicides', 'option', 'thoughts', 'committing', 'act', 'life']",0,0
+61,61_hitler_holocaust_nazi_nazis,Nazis and the Holocaust,"['hitler', 'holocaust', 'nazi', 'nazis', 'germany', 'german', 'stalin', 'adolf', 'ww2', 'leader']",1,1
+62,62_dating_apps_men_women,Dating Apps,"['dating', 'apps', 'men', 'women', 'online', 'date', 'tinder', 'relationships', 'friends', 'advice']",0,0
+63,63_opinion_argument_opinions_debate,Opinions and Debate,"['opinion', 'argument', 'opinions', 'debate', 'arguments', 'fallacies', 'hominem', 'debates', 'fallacy', 'ad']",0,0
+64,64_speech_free_freedom_hate,Freedom of Speech and Hate Speech,"['speech', 'free', 'freedom', 'hate', 'protected', 'restrictions', 'expression', 'absolute', 'banning', 'limited']",1,1
+65,65_atheism_atheists_atheist_agnostic,Atheism and Agnosticism,"['atheism', 'atheists', 'atheist', 'agnostic', 'agnosticism', 'theists', 'religion', 'religious', 'theism', 'god']",0,0
+66,66_marijuana_weed_cannabis_recreational,Marijuana and Recreational Drugs,"['marijuana', 'weed', 'cannabis', 'recreational', 'legalized', 'alcohol', 'legalization', 'smoking', 'legal', 'smoke']",1,1
+67,67_tipping_tip_tips_waiters,Tipping Culture,"['tipping', 'tip', 'tips', 'waiters', 'restaurants', 'servers', 'service', 'tipped', 'wage', 'restaurant']",1,0
+68,68_selfish_adoption_children_birth,Adoption and Childbirth,"['selfish', 'adoption', 'children', 'birth', 'fertility', 'rates', 'adopt', 'kids', 'child', 'ivf']",0,0
+69,69_currency_bitcoin_cryptocurrency_crypto,Cryptocurrency,"['currency', 'bitcoin', 'cryptocurrency', 'crypto', 'cryptocurrencies', 'banks', 'blockchain', 'bail', 'currencies', 'reserve']",1,0
+70,70_sports_gap_compete_women,Gender Gap in Sports,"['sports', 'gap', 'compete', 'women', 'trans', 'gender', 'athletes', 'tennis', 'female', 'wage']",1,1
+71,71_ai_artificial_intelligence_robots,Artificial Intelligence,"['ai', 'artificial', 'intelligence', 'robots', 'singularity', 'humans', 'robot', 'chatgpt', 'human', 'humanity']",0,0
+72,72_corporations_business_companies_price,Corporations and Pricing,"['corporations', 'business', 'companies', 'price', 'walmart', 'businesses', 'company', 'profit', 'corporate', 'gouging']",1,1
+73,73_dog_dogs_pet_pets,Dogs and Pets,"['dog', 'dogs', 'pet', 'pets', 'breeding', 'breeds', 'owners', 'owning', 'adopting', 'puppy']",0,0
+74,74_china_hong_kong_chinese,China and Hong Kong,"['china', 'hong', 'kong', 'chinese', 'xinjiang', 'trade', 'communist', 'russia', 'superpower', 'threat']",1,1
+75,75_smoking_cigarettes_tobacco_smoke,Smoking,"['smoking', 'cigarettes', 'tobacco', 'smoke', 'smokers', 'vaping', 'cigarette', 'banned', 'nicotine', 'public']",0,0
+76,76_selfish_altruism_selfishness_selfless,Selfishness and Altruism,"['selfish', 'altruism', 'selfishness', 'selfless', 'kindness', 'self', 'inherently', 'altruistic', 'motivation', 'deed']",0,0
+77,77_billionaires_money_rich_wealth,Billionaires and Wealth,"['billionaires', 'money', 'rich', 'wealth', 'billionaire', 'wealthy', 'billion', 'accumulate', 'millionaires', 'dollars']",1,1
+78,78_jokes_comedy_funny_joke,Comedy and Jokes,"['jokes', 'comedy', 'funny', 'joke', 'humor', 'laugh', 'comedians', 'simpsons', 'offensive', 'humour']",0,0
+79,79_animals_animal_humans_zoos,Animal Rights and Zoos,"['animals', 'animal', 'humans', 'zoos', 'wild', 'human', 'cruelty', 'testing', 'captivity', 'life']",1,0
+80,80_syria_iraq_isis_east,Middle East Intervention,"['syria', 'iraq', 'isis', 'east', 'middle', 'war', 'assad', 'vietnam', 'syrian', 'intervention']",1,1
+81,81_protests_protest_riots_protesting,Protesting,"['protests', 'protest', 'riots', 'protesting', 'protesters', 'rioting', 'ferguson', 'peaceful', 'looting', 'protestors']",1,1
+82,82_bathrooms_toilet_toilets_bathroom,Bathrooms,"['bathrooms', 'toilet', 'toilets', 'bathroom', 'restrooms', 'seat', 'shower', 'pee', 'unisex', 'peeing']",0,0
+83,83_life_living_meaningless_meaning,Meaning of Life,"['life', 'living', 'meaningless', 'meaning', 'worth', 'live', 'die', 'point', 'suffering', 'purpose']",0,0
+84,84_beauty_makeup_ugly_attractive,Beauty and Attraction,"['beauty', 'makeup', 'ugly', 'attractive', 'surgery', 'appearance', 'plastic', 'cosmetic', 'unattractive', 'looks']",0,0
+85,85_bernie_sanders_hillary_nomination,Bernie Sanders,"['bernie', 'sanders', 'hillary', 'nomination', 'clinton', 'democratic', 'supporters', 'candidate', 'president', 'vote']",1,1
+86,86_student_loan_loans_debt,Student Loans,"['student', 'loan', 'loans', 'debt', 'forgiveness', 'forgiven', 'forgiving', 'college', 'pay', 'students']",1,1
+87,87_eu_brexit_uk_scotland,Brexit,"['eu', 'brexit', 'uk', 'scotland', 'europe', 'european', 'referendum', 'greece', 'ireland', 'irish']",1,1
+88,88_art_artist_artists_paintings,Art,"['art', 'artist', 'artists', 'paintings', 'modern', 'contemporary', 'painting', 'artistic', 'objectively', 'abstract']",0,0
+89,89_amendment_constitution_2nd_second,2nd Amendment,"['amendment', 'constitution', '2nd', 'second', 'repealed', 'founding', 'unconstitutional', 'fathers', 'constitutional', 'tyranny']",1,1
+90,90_pedophiles_pedophilia_pedophile_offenders,Pedophilia,"['pedophiles', 'pedophilia', 'pedophile', 'offenders', 'molesters', 'sexual', 'sex', 'offender', 'child', 'offending']",0,0
+91,91_ads_advertising_adblock_advertisements,Ad Regulation,"['ads', 'advertising', 'adblock', 'advertisements', 'ad', 'advertisement', 'advertisers', 'adblockers', 'using', 'targeted']",1,0
+92,92_capitalism_capitalist_economic_innovation,Capitalism,"['capitalism', 'capitalist', 'economic', 'innovation', 'market', 'greed', 'cancel', 'faire', 'laissez', 'evil']",1,1
+93,93_star_wars_jedi_prequels,Star Wars,"['star', 'wars', 'jedi', 'prequels', 'trilogy', 'awakens', 'movie', 'empire', 'film', 'episode']",0,0
+94,94_jury_trial_guilty_court,Jury System,"['jury', 'trial', 'guilty', 'court', 'justice', 'criminal', 'lawyers', 'plea', 'innocent', 'defendant']",1,1
+95,95_lgbt_lgbtq_community_asexuality,LGBTQ,"['lgbt', 'lgbtq', 'community', 'asexuality', 'gay', 'lgbtqia', 'rights', 'asexual', 'asexuals', 'queer']",1,1
+96,96_affirmative_action_admissions_race,Affirmative Action,"['affirmative', 'action', 'admissions', 'race', 'based', 'minorities', 'college', 'universities', 'asians', 'colleges']",1,1
+97,97_piracy_pirating_pirate_digital,Digital Piracy,"['piracy', 'pirating', 'pirate', 'digital', 'stealing', 'content', 'morally', 'downloading', 'movies', 'software']",0,0
+98,98_welfare_poverty_stamps_poor,Welfare and Poverty,"['welfare', 'poverty', 'stamps', 'poor', 'food', 'programs', 'assistance', 'benefits', 'snap', 'social']",1,1
+99,99_biden_joe_trump_election,Biden vs Trump,"['biden', 'joe', 'trump', 'election', 'president', '2024', 'vote', 'win', 'candidate', '2020']",1,1
+100,100_water_coffee_drinks_caffeine,Water,"['water', 'coffee', 'drinks', 'caffeine', 'sugar', 'soda', 'tea', 'coke', 'bottles', 'drink']",0,0
+101,101_slavery_reparations_slaves_slave,Slavery and Reparations,"['slavery', 'reparations', 'slaves', 'slave', 'african', 'civil', 'trade', 'war', 'black', 'americans']",1,1
+102,102_consent_sex_sexual_consenting,Sexual Consent,"['consent', 'sex', 'sexual', 'consenting', 'adults', 'underage', 'attracted', 'sexually', 'condoms', 'abstinence']",0,0
+103,103_mars_space_moon_exploration,Space Exploration,"['mars', 'space', 'moon', 'exploration', 'nasa', 'planet', 'colonizing', 'colonize', 'earth', 'solar']",0,0
+104,104_discrimination_stereotypes_races_race,Discrimination and Stereotypes,"['discrimination', 'stereotypes', 'races', 'race', 'iq', 'prejudice', 'differences', 'racial', 'construct', 'groups']",1,1
+105,105_rude_voice_talk_conversations,Rudeness in Conversations,"['rude', 'voice', 'talk', 'conversations', 'phone', 'asshole', 'conversation', 'sound', 'disrespectful', 'speaker']",0,0
+106,106_cancer_therapy_medicine_cure,Cure for Cancer,"['cancer', 'therapy', 'medicine', 'cure', 'homeopathy', 'placebo', 'therapists', 'treatment', 'disease', 'psychotherapy']",0,0
+107,107_alcohol_drinking_beer_drink,Alcohol,"['alcohol', 'drinking', 'beer', 'drink', 'drunk', 'wine', 'alcoholism', 'alcoholics', 'craft', 'alcoholic']",0,0
+108,108_downvote_downvotes_upvote_reddit,Upvotes and Downvotes,"['downvote', 'downvotes', 'upvote', 'reddit', 'comment', 'button', 'downvoting', 'upvotes', 'comments', 'downvoted']",0,0
+109,109_youtube_videos_pewdiepie_video,YouTube and YouTubers,"['youtube', 'videos', 'pewdiepie', 'video', 'youtubers', 'logan', 'content', 'twitch', 'paul', 'youtuber']",0,0
+110,110_appropriation_cultural_culture_dreadlocks,Cultural Appropriation,"['appropriation', 'cultural', 'culture', 'dreadlocks', 'cultures', 'wearing', 'braids', 'hairstyles', 'hair', 'wear']",1,0
+111,111_universe_simulation_bang_theory,Universe Simulations,"['universe', 'simulation', 'bang', 'theory', 'physics', 'quantum', 'intelligent', 'big', 'earth', 'life']",0,0
+112,112_language_english_languages_speak,Languages,"['language', 'english', 'languages', 'speak', 'learn', 'spanish', 'chinese', 'learning', 'speaking', 'mandarin']",0,0
+113,113_privacy_data_information_hide,Privacy and Data,"['privacy', 'data', 'information', 'hide', 'personal', 'google', 'companies', 'online', 'cloud', 'government']",1,1
+114,114_age_consent_18_21,Age of Consent,"['age', 'consent', '18', '21', 'adults', 'adult', 'gaps', 'minors', '16', 'adulthood']",1,1
+115,115_empathy_sociopaths_compassion_psychopaths,Empathy and Narcissism,"['empathy', 'sociopaths', 'compassion', 'psychopaths', 'narcissism', 'narcissists', 'narcissistic', 'sympathy', 'narcissist', 'psychopathy']",0,0
+116,116_spoilers_thrones_game_spoiler,Media Spoilers,"['spoilers', 'thrones', 'game', 'spoiler', 'ending', 'series', 'finale', 'story', 'season', 'daenerys']",0,0
+117,117_culture_cultural_cultures_western,Culture,"['culture', 'cultural', 'cultures', 'western', 'values', 'japanese', 'superior', 'eastern', 'european', 'obsession']",1,1
+118,118_police_brutality_black_profiling,Police Brutality and Racial Profiling,"['police', 'brutality', 'black', 'profiling', 'racial', 'cops', 'blacks', 'wilson', 'brown', 'darren']",1,1
+119,119_privilege_white_privileged_privileges,White Privilege,"['privilege', 'white', 'privileged', 'privileges', 'exists', 'group', 'check', 'concept', 'disadvantage', 'groups']",1,1
+120,120_terrorism_terrorist_terrorists_attacks,Terrorism,"['terrorism', 'terrorist', 'terrorists', 'attacks', 'terror', 'organization', 'domestic', 'threat', 'paris', 'abroad']",1,1
+121,121_trump_impeachment_impeached_mueller,Trump Impeachment,"['trump', 'impeachment', 'impeached', 'mueller', 'pence', 'impeach', 'donald', 'impeaching', 'president', 'investigation']",1,1
+122,122_death_fear_die_dying,Death,"['death', 'fear', 'die', 'dying', 'died', 'terrified', 'tragedy', 'irrational', 'phobias', 'afraid']",0,0
+123,123_toilet_paper_wash_hands,Washing Hands and Toilet Paper,"['toilet', 'paper', 'wash', 'hands', 'washing', 'soap', 'dishes', 'wipe', 'cleaning', 'ply']",0,0
+124,124_depression_anxiety_depressed_antidepressants,Depression and Medication,"['depression', 'anxiety', 'depressed', 'antidepressants', 'depressants', 'medication', 'treating', 'anti', 'sad', 'anxious']",0,0
+125,125_marriage_gay_couples_homosexual,Gay Marriage,"['marriage', 'gay', 'couples', 'homosexual', 'sex', 'marry', 'heterosexual', 'homosexuals', 'straight', 'oppose']",1,1
+126,126_neutrality_net_isps_internet,Internet Neutrality,"['neutrality', 'net', 'isps', 'internet', 'fcc', 'isp', 'bandwidth', 'repealing', 'vpn', 'repeal']",1,1
+127,127_metric_fahrenheit_imperial_sleep,Imperial and Metric Measurement Systems,"['metric', 'fahrenheit', 'imperial', 'sleep', 'celsius', 'temperature', 'cold', 'sleeping', 'weather', 'measurement']",0,0
+128,128_flag_confederate_statues_monuments,Confederate Flag and Statues,"['flag', 'confederate', 'statues', 'monuments', 'flags', 'swastika', 'symbol', 'flying', 'memorials', 'tearing']",1,1
+129,129_polygamy_monogamy_monogamous_polyamory,Monogamy and Polyamory,"['polygamy', 'monogamy', 'monogamous', 'polyamory', 'marriage', 'polygamous', 'polyamorous', 'relationship', 'relationships', 'gay']",0,0
+130,130_sex_casual_sexual_work,Casual Sex,"['sex', 'casual', 'sexual', 'work', 'libido', 'anal', 'orgasms', 'orgasm', 'partners', 'men']",0,0
+131,131_changemyview_view_changed_views,Change My View,"['changemyview', 'view', 'changed', 'views', 'change', 'subreddit', 'post', 'changing', 'posts', 'posting']",0,0
+132,132_nsa_surveillance_spying_scandal,NSA and Government Surveillance,"['nsa', 'surveillance', 'spying', 'scandal', 'spy', 'privacy', 'calls', 'government', 'phone', 'emails']",1,1
+133,133_nuclear_energy_power_solar,Nuclear and Solar Energy,"['nuclear', 'energy', 'power', 'solar', 'renewable', 'wind', 'fossil', 'source', 'renewables', 'sources']",1,1
+134,134_organ_organs_donation_opt,Organ Donations,"['organ', 'organs', 'donation', 'opt', 'donor', 'blood', 'donate', 'donors', 'transplant', 'donating']",0,0
+135,135_electoral_college_popular_winner,Electoral College vs Popular Vote,"['electoral', 'college', 'popular', 'winner', 'votes', 'vote', 'abolished', 'electors', 'presidential', 'outdated']",1,1
+136,136_world_society_place_better,Changing the World,"['world', 'society', 'place', 'better', 'classless', 'problems', 'change', 'worse', 'fix', 'positive']",0,0
+137,137_autism_adhd_autistic_asperger,Autism and ADHD,"['autism', 'adhd', 'autistic', 'asperger', 'diagnosis', 'add', 'diagnosed', 'disorder', 'vaccines', 'diagnoses']",0,0
+138,138_euthanasia_assisted_suicide_legal,Assisted Suicide,"['euthanasia', 'assisted', 'suicide', 'legal', 'terminally', 'physician', 'ill', 'legalized', 'patients', 'voluntary']",1,1
+139,139_friends_friend_friendship_friendships,Friendships,"['friends', 'friend', 'friendship', 'friendships', 'friendzone', 'zoned', 'zone', 'rude', 'relationships', 'relationship']",0,0
+140,140_evil_person_bad_good,Good and Evil People,"['evil', 'person', 'bad', 'good', 'trash', 'excuses', 'people', 'worst', 'things', 'cruel']",0,0
+141,141_mod_post_meta_deltabot,Mods and Delta Comments,"['mod', 'post', 'meta', 'deltabot', 'friday', 'fresh', 'topic', 'deltas', 'delta', 'recruiting']",0,0
+142,142_karma_comments_reddit_comment,Reddit and Karma,"['karma', 'comments', 'reddit', 'comment', 'post', 'commenting', 'posts', 'delete', 'deleted', 'whoring']",0,0
+143,143_nationalism_patriotism_patriotic_pride,Nationalism and Patriotism,"['nationalism', 'patriotism', 'patriotic', 'pride', 'proud', 'patriot', 'nation', 'nationalist', 'national', 'globalism']",1,1
+144,144_spelling_grammar_accent_letter,Spelling and Grammar,"['spelling', 'grammar', 'accent', 'letter', 'english', 'letters', 'language', 'pronunciation', 'grammatical', 'accents']",0,0
+145,145_libertarianism_libertarian_libertarians_ideology,Libertarianism,"['libertarianism', 'libertarian', 'libertarians', 'ideology', 'wing', 'government', 'anarchists', 'party', 'political', 'economic']",1,1
+146,146_genetic_gene_cloning_genetically,Genetics and Cloning,"['genetic', 'gene', 'cloning', 'genetically', 'genes', 'mutants', 'designer', 'editing', 'babies', 'engineering']",0,0
+147,147_pronouns_pronoun_gender_neutral,Gender Pronouns,"['pronouns', 'pronoun', 'gender', 'neutral', 'preferred', 'gendered', 'neopronouns', 'use', 'singular', 'refer']",0,0
+148,148_charity_charities_donations_charitable,Charity and Donations,"['charity', 'charities', 'donations', 'charitable', 'donate', 'donating', 'money', 'giving', 'causes', 'helping']",0,0
+149,149_internet_anonymity_anonymous_utility,Internet and Utilities,"['internet', 'anonymity', 'anonymous', 'utility', 'online', 'details', 'negative', 'strangers', 'wifi', 'broadband']",0,0
+150,150_automation_jobs_ai_unemployment,Jobs and Automation,"['automation', 'jobs', 'ai', 'unemployment', 'basic', 'robots', 'labor', 'income', 'technological', 'replace']",1,1
+151,151_time_travel_daylight_savings,Daylight Savings Time,"['time', 'travel', 'daylight', 'savings', 'clocks', 'light', 'hour', 'clock', 'midnight', 'pm']",0,0
+152,152_copyright_patents_intellectual_property,Copyright and Intellectual Property,"['copyright', 'patents', 'intellectual', 'property', 'patent', 'domain', 'innovation', 'trademark', 'years', 'creator']",0,0
+153,153_offended_offensive_word_retarded,Offensive Language,"['offended', 'offensive', 'word', 'retarded', 'retard', 'insult', 'words', 'slur', 'slurs', 'language']",0,0
+154,154_korea_north_korean_kim,North Korea,"['korea', 'north', 'korean', 'kim', 'jong', 'nuclear', 'south', 'nk', 'japan', 'war']",1,1
+155,155_prostitution_trafficking_legalized_legal,Legalizing Prostitution and Trafficking,"['prostitution', 'trafficking', 'legalized', 'legal', 'prostitutes', 'sex', 'prostitute', 'brothels', 'porn', 'legalizing']",1,1
+156,156_hate_anger_incels_incel,Incels and Hate,"['hate', 'anger', 'incels', 'incel', 'angry', 'hatred', 'group', 'hating', 'bitter', 'hated']",0,0
+157,157_religious_religion_children_schools,Religion in Schools,"['religious', 'religion', 'children', 'schools', 'child', 'abuse', 'taught', 'indoctrination', 'school', 'parents']",1,1
+158,158_plastic_recycling_bags_straws,Recycling,"['plastic', 'recycling', 'bags', 'straws', 'recycle', 'plastics', 'bag', 'environment', 'grocery', 'trash']",0,0
+159,159_mma_boxing_fight_ufc,Boxing,"['mma', 'boxing', 'fight', 'ufc', 'martial', 'fighter', 'mayweather', 'tyson', 'beat', 'street']",0,0
+160,160_airplane_seats_seat_flying,Airplane Seats,"['airplane', 'seats', 'seat', 'flying', 'airlines', 'airline', 'plane', 'flight', 'recline', 'flights']",0,0
+161,161_humanity_doomed_destroy_nature,Humanity and Nihilism,"['humanity', 'doomed', 'destroy', 'nature', 'earth', 'destruction', 'humans', 'future', 'human', 'destruct']",0,0
+162,162_ghosts_paranormal_supernatural_ghosting,Ghost and the Paranormal,"['ghosts', 'paranormal', 'supernatural', 'ghosting', 'magic', 'soul', 'spirits', 'witches', 'ghost', 'real']",0,0
+163,163_supreme_court_justices_immunity,Supreme Court,"['supreme', 'court', 'justices', 'immunity', 'packing', 'senate', 'decision', 'judges', 'garland', 'appoint']",1,1
+164,164_kamala_harris_vp_biden,Kamala Harris,"['kamala', 'harris', 'vp', 'biden', 'trump', 'candidate', 'joe', 'nominee', 'lost', 'win']",1,1
+165,165_bullying_bully_bullies_cyberbullying,Bullying,"['bullying', 'bully', 'bullies', 'cyberbullying', 'bullied', 'cyber', 'kids', 'schools', 'crying', 'school']",0,0
+166,166_blackface_halloween_casting_characters,Blackface,"['blackface', 'halloween', 'casting', 'characters', 'costumes', 'actors', 'costume', 'dressing', 'racist', 'black']",1,1
+167,167_aliens_alien_extraterrestrial_ufos,Aliens,"['aliens', 'alien', 'extraterrestrial', 'ufos', 'ufo', 'contact', 'earth', 'visited', 'extraterrestrials', 'likely']",0,0
+168,168_fascism_fascist_fascists_communism,Fascism,"['fascism', 'fascist', 'fascists', 'communism', 'nazism', 'communists', 'troopers', 'starship', 'far', 'trump']",1,1
+169,169_happiness_happy_life_pleasure,Happiness,"['happiness', 'happy', 'life', 'pleasure', 'pain', 'pursuit', 'happier', 'suffering', 'sadness', 'goal']",0,0
+170,170_nuclear_weapons_proliferation_war,Nuclear Weapons and War,"['nuclear', 'weapons', 'proliferation', 'war', 'nukes', 'disarmament', 'assured', 'countries', 'destruction', 'unilateral']",1,1
+171,171_population_overpopulation_overpopulated_growth,Overpopulation and Population Growth,"['population', 'overpopulation', 'overpopulated', 'growth', 'decline', 'earth', 'world', 'density', 'collapse', 'planet']",1,0
+172,172_shootings_mass_school_shooting,Mass Shootings,"['shootings', 'mass', 'school', 'shooting', 'shooters', 'gun', 'teachers', 'shooter', 'guns', 'armed']",1,1
+173,173_love_unconditional_falling_loved,Love,"['love', 'unconditional', 'falling', 'loved', 'true', 'conditional', 'exist', 'loving', 'feeling', 'emotion']",0,0
+174,174_blm_lives_matter_black,Black Lives Matter,"['blm', 'lives', 'matter', 'black', 'movement', 'protests', 'racist', 'organization', 'white', 'blacks']",1,1
+175,175_philosophy_knowledge_intelligence_field,Philosophy,"['philosophy', 'knowledge', 'intelligence', 'field', 'average', 'philosophical', 'smart', 'study', 'philosophers', 'overestimate']",0,0
+176,176_refugees_asylum_refugee_syrian,Refugees and Asylum,"['refugees', 'asylum', 'refugee', 'syrian', 'countries', 'migrants', 'seekers', 'europe', 'crisis', 'asylums']",1,1
+177,177_sexism_sexist_racism_racist,Sexism and Racism,"['sexism', 'sexist', 'racism', 'racist', 'homophobic', 'homophobia', 'sexists', 'prejudice', 'definitions', 'white']",1,1
+178,178_11_inside_boston_osama,9/11,"['11', 'inside', 'boston', 'osama', 'laden', 'qaeda', 'bin', 'attack', 'demolition', 'al']",1,1
+179,179_words_swear_swearing_profanity,Profanity,"['words', 'swear', 'swearing', 'profanity', 'curse', 'censoring', 'censor', 'censored', 'cursing', 'word']",0,0
+180,180_economy_economics_economic_recession,Economics and Recession,"['economy', 'economics', 'economic', 'recession', 'trump', 'obama', 'macro', 'economically', 'science', 'biden']",1,1
+181,181_olympics_olympic_swimming_paralympics,Olympics and Paralympics,"['olympics', 'olympic', 'swimming', 'paralympics', 'events', 'medal', 'skiing', 'winter', 'host', 'sport']",0,0
+182,182_child_support_custody_pay,Child Support and Custody,"['child', 'support', 'custody', 'pay', 'parental', 'fathers', 'father', 'surrender', 'men', 'payments']",0,0
+183,183_incest_siblings_cousin_incestuous,Incest,"['incest', 'siblings', 'cousin', 'incestuous', 'cousins', 'wrong', 'legal', 'consenting', 'taboo', 'homosexuality']",0,0
+184,184_diversity_hiring_diverse_hire,Diversity Hires,"['diversity', 'hiring', 'diverse', 'hire', 'quotas', 'racist', 'forced', 'memo', 'qualified', 'initiatives']",1,1
+185,185_homeless_homelessness_panhandlers_money,Homelessness,"['homeless', 'homelessness', 'panhandlers', 'money', 'giving', 'beggars', 'architecture', 'unhoused', 'shelters', 'panhandling']",1,0
+186,186_violence_violent_pinker_answer,Political Violence,"['violence', 'violent', 'pinker', 'answer', 'political', 'angels', 'threat', 'initiation', 'bureaucratic', 'escalates']",1,1
+187,187_domestic_hit_violence_abusive,Domestic Violence,"['domestic', 'hit', 'violence', 'abusive', 'abuse', 'hitting', 'woman', 'women', 'man', 'abusers']",0,0
+188,188_canada_borders_canadian_trudeau,Canada and Borders,"['canada', 'borders', 'canadian', 'trudeau', 'canadians', 'quebec', 'open', 'border', 'merge', 'justin']",1,1
+189,189_civil_war_secede_secession,Civil War and Secession,"['civil', 'war', 'secede', 'secession', 'confederacy', 'lee', 'robert', 'states', 'headed', 'united']",1,1
+190,190_optimism_future_hope_optimistic,Optimism and the Future,"['optimism', 'future', 'hope', 'optimistic', 'pessimism', '2025', 'pessimistic', 'goals', 'predictions', 'end']",0,0
+191,191_truth_reality_subjective_skepticism,Truth and Reality,"['truth', 'reality', 'subjective', 'skepticism', 'belief', 'objective', 'mind', 'epistemological', 'choose', 'irrefutable']",0,0
+192,192_native_americans_indigenous_american,Native Americans,"['native', 'americans', 'indigenous', 'american', 'hispanic', 'tribes', 'land', 'ethnicity', 'latinos', 'genocide']",0,1
+193,193_inequality_wealth_income_economic,Wealth Inequality,"['inequality', 'wealth', 'income', 'economic', 'redistribute', 'disparity', 'problem', 'arg', 'economy', 'redistributing']",1,1
+194,194_science_scientific_studies_peer,Science and Scientific Studies,"['science', 'scientific', 'studies', 'peer', 'research', 'scientists', 'journals', 'causation', 'evidence', 'anecdotal']",0,0
+195,195_circumcision_mutilation_genital_male,Circumcision and Genital Mutilation,"['circumcision', 'mutilation', 'genital', 'male', 'circumcised', 'procedure', 'infant', 'infants', 'fgm', 'circumcise']",1,1
+196,196_word_nigger_nigga_black,Racist Language and the N-Word,"['word', 'nigger', 'nigga', 'black', 'say', 'use', 'white', 'racist', 'faggot', 'saying']",1,1
+197,197_cheating_partner_infidelity_relationship,Cheating and Affairs,"['cheating', 'partner', 'infidelity', 'relationship', 'cheats', 'cheated', 'cheat', 'spouse', 'affair', 'cheater']",0,0
+198,198_gmos_gmo_monsanto_foods,GMOs,"['gmos', 'gmo', 'monsanto', 'foods', 'genetically', 'modified', 'food', 'labeling', 'gm', 'labeled']",1,1
+199,199_cats_cat_dogs_pets,Cats and Dogs,"['cats', 'cat', 'dogs', 'pets', 'pet', 'outside', 'outdoor', 'outdoors', 'roam', 'indoors']",0,0
+200,200_celebrities_celebrity_justin_bieber,Celebrities,"['celebrities', 'celebrity', 'justin', 'bieber', 'crush', 'gossip', 'famous', 'stars', 'miley', 'cyrus']",0,0
+201,201_utopia_dystopia_technology_technological,Utopias and Dystopias,"['utopia', 'dystopia', 'technology', 'technological', 'brave', 'dystopian', 'idiocracy', 'huxley', 'utopian', 'world']",0,0
+202,202_gambling_betting_poker_casino,Gambling,"['gambling', 'betting', 'poker', 'casino', 'casinos', 'sports', 'gamble', 'stock', 'advertisements', 'roulette']",0,0
+203,203_attractive_women_beauty_men,Attraction and Beauty,"['attractive', 'women', 'beauty', 'men', 'standards', 'appearance', 'unattractive', 'looks', 'girl', 'girls']",0,0
+204,204_week_hours_40_hour,40 Hour Work Week,"['week', 'hours', '40', 'hour', 'day', 'work', 'monday', 'sunday', 'workweek', 'working']",1,1
+205,205_ai_art_artists_generative,Generative AI and Art,"['ai', 'art', 'artists', 'generative', 'generated', 'creative', 'creativity', 'generators', 'artwork', 'tool']",1,0
+206,206_income_basic_universal_work,Universal Basic Income,"['income', 'basic', 'universal', 'work', 'implemented', 'guaranteed', 'poverty', 'implement', 'idea', 'expanding']",1,1
+207,207_consciousness_conscious_brain_physicalism,Consciousness,"['consciousness', 'conscious', 'brain', 'physicalism', 'physical', 'mind', 'recreated', 'aware', 'hard', 'properties']",0,0
+208,208_history_bce_bc_ce,History,"['history', 'bce', 'bc', 'ce', 'sociology', 'historical', 'historic', 'ad', 'repeat', 'accuracy']",0,0
+209,209_victim_blaming_blame_todd,Victim Blaming,"['victim', 'blaming', 'blame', 'todd', 'amanda', 'victims', 'fault', 'victimization', 'blamed', 'deserves']",0,0
+210,210_millennials_boomers_generation_gen,Millenials and Boomers,"['millennials', 'boomers', 'generation', 'gen', 'generations', 'baby', 'boomer', 'millennial', 'older', 'younger']",0,0
+211,211_tattoos_tattoo_piercings_ears,Tattoos and Piercings,"['tattoos', 'tattoo', 'piercings', 'ears', 'piercing', 'ear', 'tattooed', 'pierce', 'pierced', 'facial']",0,0
+212,212_equality_equal_opportunity_outcome,Equal Opportunity,"['equality', 'equal', 'opportunity', 'outcome', 'fairness', 'equity', 'true', 'opportunities', 'treating', 'achievable']",1,1
+213,213_age_voting_lowered_vote,Voting Age,"['age', 'voting', 'lowered', 'vote', '16', 'olds', 'allowed', 'limit', 'able', 'upper']",1,1
+214,214_word_words_moist_use,Taboo Language,"['word', 'words', 'moist', 'use', 'context', 'saying', 'language', 'essays', 'wook', 'using']",0,0
